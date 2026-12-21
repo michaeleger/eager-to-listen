@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generatedAt": 1795589013898,
+  "generatedAt": 1797864298677,
   "count": 25000,
   "limit": 25000,
   "source": "podcastindex.org",
   "file": "podcastindex-catalog.tsv.gz",
-  "gzipBytes": 2935545,
-  "uncompressedBytes": 7596627,
-  "sha256": "71ada4c65237e098530c9ce957853d368ca4e5a3a9877402a20acf58bdc02ea1"
+  "gzipBytes": 2934129,
+  "uncompressedBytes": 7570797,
+  "sha256": "8d741d3746b5336b72af02a3faa15b0a6ed5be319e4ffb5b3ea41187e8265cd9"
 }
