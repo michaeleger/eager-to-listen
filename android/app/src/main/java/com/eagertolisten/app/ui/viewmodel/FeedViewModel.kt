@@ -187,7 +187,11 @@ class FeedViewModel(application: Application) : AndroidViewModel(application) {
         }
     }
 
-    fun subscribe(feedUrl: String, priority: Int = 3) {
+    fun showMessage(text: String) {
+        _userMessage.value = text
+    }
+
+    fun subscribe(feedUrl: String, priority: Int = 3, onSubscribed: () -> Unit = {}) {
         val currentSubscribed = subscribedPodcasts.value.any { com.eagertolisten.app.data.model.FeedUrl.sameFeed(it.feedUrl, feedUrl) }
         if (currentSubscribed) {
             _userMessage.value = "Already subscribed to this podcast"
@@ -205,6 +209,7 @@ class FeedViewModel(application: Application) : AndroidViewModel(application) {
                 } else {
                     "Subscribed to ${it.title}!"
                 }
+                onSubscribed()
             }.onFailure {
                 _userMessage.value = "Failed to subscribe: ${it.localizedMessage}"
             }

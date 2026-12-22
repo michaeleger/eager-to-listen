@@ -1,0 +1,5 @@
+• Picked for you (Discover tab): one suggested episode at a time, from shows you don't follow yet. Choose topics, then 👍 or 👎, and it learns what you like
+• Suggestions are worked out on your phone. Your topics and ratings never leave it
+• Play a suggestion, or add it as Play next, without following the show
+• 👍 / 👎 in the player for suggested episodes
+• Fixed: play controls no longer fall off the player on small phones

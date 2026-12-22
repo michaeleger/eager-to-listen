@@ -1,0 +1,1321 @@
+{
+ "now": 8640000000,
+ "topics": [
+  {
+   "name": "history",
+   "keywords": "history, historian*, ancient, civil war"
+  },
+  {
+   "name": "science",
+   "keywords": "science, scientist*, physics"
+  },
+  {
+   "name": "crime",
+   "keywords": "true crime, murder*"
+  },
+  {
+   "name": "food",
+   "keywords": "food, chef*, cooking"
+  }
+ ],
+ "priors": {
+  "topic:history": 0.4,
+  "topic:food": 0.4
+ },
+ "events": [
+  {
+   "pick": "e0-0",
+   "signal": "like",
+   "value": ""
+  },
+  {
+   "pick": "e0-2",
+   "signal": "dislike",
+   "value": ""
+  },
+  {
+   "pick": "e0-4",
+   "signal": "not_topic",
+   "value": ""
+  },
+  {
+   "pick": "e1-1",
+   "signal": "not_show",
+   "value": ""
+  },
+  {
+   "pick": "e1-3",
+   "signal": "too_long",
+   "value": ""
+  },
+  {
+   "pick": "e2-0",
+   "signal": "heard",
+   "value": ""
+  },
+  {
+   "pick": "e2-2",
+   "signal": "follow",
+   "value": ""
+  },
+  {
+   "pick": "e2-4",
+   "signal": "finished",
+   "value": ""
+  },
+  {
+   "pick": "e3-1",
+   "signal": "left",
+   "value": 0.05
+  },
+  {
+   "pick": "e3-3",
+   "signal": "left",
+   "value": 0.4
+  },
+  {
+   "pick": "e4-0",
+   "signal": "like",
+   "value": ""
+  },
+  {
+   "pick": "e4-2",
+   "signal": "left",
+   "value": 0.95
+  },
+  {
+   "pick": "e0-0",
+   "signal": "not_topic",
+   "value": ""
+  },
+  {
+   "pick": "e0-2",
+   "signal": "finished",
+   "value": ""
+  }
+ ],
+ "weights": {
+  "bias": -0.02485438001852175,
+  "topic:history": 0.017084574097182212,
+  "show:h.example/1": -0.29506107968486717,
+  "fmt:listener_supported": -0.019989979240128186,
+  "topic:science": -0.11436862657121603,
+  "topic:food": 0.007874266186863292,
+  "len:under20": 0.06372156728197903,
+  "fmt:interview": -0.03364827955349065,
+  "topic:crime": 0.11008205145959504,
+  "len:20to45": -0.046521582737964605,
+  "len:45to90": 0.06946226606852947,
+  "len:over90": -0.051601421149000036,
+  "show:s.example/2": -0.34892510581835967,
+  "show:c.example/3": 0.4729526339523661,
+  "show:f.example/4": -0.04806510564931785,
+  "show:n.example/5": 0.3433585410055638,
+  "show:m.example/6": 0
+ },
+ "random": [
+  0.6011037519201636,
+  0.44829055899754167,
+  0.8524657934904099,
+  0.6697340414393693,
+  0.17481389874592423,
+  0.5265925421845168,
+  0.2732279943302274,
+  0.6247446539346129,
+  0.8654746483080089,
+  0.4723170551005751,
+  0.24992373422719538,
+  0.8820588334929198,
+  0.7457375649828464,
+  0.3070015134289861,
+  0.19725383794866502,
+  0.5007294877432287,
+  0.6866120179183781,
+  0.6106208984274417,
+  0.003842951962724328,
+  0.47078192373737693,
+  0.8373374259099364,
+  0.05120926629751921,
+  0.5923239905387163,
+  0.03153795562684536,
+  0.2669559868518263,
+  0.06178139243274927,
+  0.18568900716491044,
+  0.7835472931619734,
+  0.530335606308654,
+  0.027123609324917197,
+  0.17300523445010185,
+  0.8426881253253669,
+  0.4877399173565209,
+  0.8090229837689549,
+  0.3194617456756532,
+  0.44989572861231863,
+  0.03743921360000968,
+  0.05139273451641202,
+  0.5565997792873532,
+  0.5967295127920806,
+  0.24517467361874878,
+  0.6456944046076387,
+  0.20951048866845667,
+  0.30362963443621993,
+  0.7386213727295399,
+  0.8587109192740172,
+  0.5079962892923504,
+  0.2041900979820639,
+  0.28420698270201683,
+  0.29299163701944053,
+  0.07469462975859642,
+  0.6598597934935242,
+  0.6807689322158694,
+  0.6930881165899336,
+  0.927839900366962,
+  0.08796802558936179,
+  0.9437352467793971,
+  0.43113749707117677,
+  0.942294550826773,
+  0.13729840773157775,
+  0.11094316560775042,
+  0.015842905268073082,
+  0.3604456859175116,
+  0.48172251763753593,
+  0.611922019161284,
+  0.8995579732581973,
+  0.07758240564726293,
+  0.7195980150718242,
+  0.934867731994018,
+  0.2782514716964215,
+  0.7065853946842253,
+  0.1796227190643549,
+  0.5203163539990783,
+  0.8218917581252754,
+  0.12059257342480123,
+  0.9956386350095272,
+  0.562800214625895,
+  0.9161201647948474,
+  0.4339903697837144,
+  0.5784530241508037,
+  0.3369620821904391,
+  0.5962391037028283,
+  0.3229577951133251,
+  0.7294139908626676,
+  0.2952086783479899,
+  0.4497627364471555,
+  0.8431257682386786,
+  0.6950652054511011,
+  0.9940114878118038,
+  0.8901981303934008,
+  0.431891469983384,
+  0.5452131326310337,
+  0.29592951526865363,
+  0.1008774396032095,
+  0.6967215123586357,
+  0.3133056035730988,
+  0.7859425814822316,
+  0.9047754912171513,
+  0.09364134701900184,
+  0.47539179865270853,
+  0.8219508074689656,
+  0.12997928191907704,
+  0.9727464164607227,
+  0.17839484568685293,
+  0.7094296528957784,
+  0.6996912297327071,
+  0.2231821301393211,
+  0.4128619225230068,
+  0.16343746590428054,
+  0.6546663893386722,
+  0.3359311551321298,
+  0.2069541229866445,
+  0.6289033892098814,
+  0.8868788662366569,
+  0.326377963880077,
+  0.7924273079261184,
+  0.3929457871709019,
+  0.13139280234463513,
+  0.8637021894101053,
+  0.36971038905903697,
+  0.009526386857032776,
+  0.7374224176164716,
+  0.6352638187818229,
+  0.8759233558084816,
+  0.908164479304105,
+  0.2089887810871005,
+  0.6039325492456555,
+  0.48924244521185756,
+  0.1840234447736293,
+  0.04747406439855695,
+  0.7055517891421914,
+  0.7083699631039053,
+  0.29149211617186666,
+  0.27548468415625393,
+  0.33659987594000995,
+  0.029106796951964498,
+  0.2208954244852066,
+  0.9935202330816537,
+  0.5723516652360559,
+  0.9885642686858773,
+  0.16386616230010986,
+  0.1708340651821345,
+  0.5609641501214355,
+  0.2925037075765431,
+  0.39465633244253695,
+  0.4344108561053872,
+  0.41835555131547153,
+  0.6861367903184146,
+  0.39851358463056386,
+  0.33612079988233745,
+  0.8956413997802883,
+  0.3273167491424829,
+  0.495262548327446,
+  0.6108698316384107,
+  0.5463620747905225,
+  0.5892979439813644,
+  0.2354070085566491,
+  0.32536560855805874,
+  0.2987802312709391,
+  0.3205656504724175,
+  0.6692956911865622,
+  0.220891279168427,
+  0.16930459369905293,
+  0.6949861962348223,
+  0.31422443594783545,
+  0.12491216510534286,
+  0.31379480939358473,
+  0.04241511062718928,
+  0.577535840915516,
+  0.20768773625604808,
+  0.4815340982750058,
+  0.3799300773534924,
+  0.7120498463045806,
+  0.9126279500778764,
+  0.8116995377931744,
+  0.4393623252399266,
+  0.15414247452281415,
+  0.8676303522661328,
+  0.5256752204149961,
+  0.8403753668535501,
+  0.8945060151163489,
+  0.4501027949154377,
+  0.1465959409251809,
+  0.6187441770453006,
+  0.8075925302691758,
+  0.20840965653769672,
+  0.3896436111535877,
+  0.5456621272023767,
+  0.9844910413958132,
+  0.4919993488583714,
+  0.8594821768347174,
+  0.8431928174104542,
+  0.743620659224689,
+  0.053544628201052547,
+  0.06934030912816525,
+  0.16930135153234005,
+  0.5065426025539637,
+  0.6766568694729358,
+  0.7607993502169847,
+  0.991456612246111,
+  0.8159773605875671,
+  0.631613785168156,
+  0.8369760557543486,
+  0.8529637337196618,
+  0.5993892117403448,
+  0.35108228237368166,
+  0.4469067242462188,
+  0.8783801675308496,
+  0.6809888621792197,
+  0.34924953151494265,
+  0.9375317494850606,
+  0.6259409356862307,
+  0.3293313514441252,
+  0.8446698528714478,
+  0.15159461623989046,
+  0.365750020602718,
+  0.019970092922449112,
+  0.08550240960903466,
+  0.6476566062774509,
+  0.726364437257871,
+  0.9559418882708997,
+  0.8794647145550698,
+  0.46624769177287817,
+  0.7074775809887797,
+  0.14515250199474394,
+  0.27310105762444437,
+  0.13913862756453454,
+  0.04767578421160579,
+  0.2909845910035074,
+  0.4409842127934098,
+  0.5687639133539051,
+  0.7163710424210876,
+  0.7935714460909367,
+  0.7847909976262599,
+  0.1959251081570983,
+  0.6663568892981857,
+  0.5178047788795084,
+  0.4435437717474997,
+  0.46902791364118457,
+  0.4590600957162678,
+  0.4250535636674613,
+  0.3319217758253217,
+  0.3075952830258757,
+  0.14764547161757946,
+  0.5045972263906151,
+  0.26739989616908133,
+  0.5305573726072907,
+  0.5479571979958564,
+  0.6473744777031243,
+  0.437189310323447,
+  0.13482535374350846,
+  0.003764573484659195,
+  0.14817733434028924,
+  0.9432402313686907,
+  0.06929818983189762,
+  0.8706553091760725,
+  0.4303987587336451,
+  0.5024660127237439,
+  0.09879126981832087,
+  0.8216708614490926,
+  0.05673493118956685,
+  0.3706116669345647,
+  0.22970970324240625,
+  0.7027646386995912,
+  0.5640502437017858,
+  0.09461726783774793,
+  0.9663927073124796,
+  0.7501086879055947,
+  0.6612005271017551,
+  0.796383427688852,
+  0.5488082428928465,
+  0.8048449731431901,
+  0.5270542602520436,
+  0.17683243844658136,
+  0.07808614405803382,
+  0.09587609162554145,
+  0.059574187733232975,
+  0.26277509541250765,
+  0.6721404893323779,
+  0.6683649104088545,
+  0.5610013830009848,
+  0.9766462247353047,
+  0.02213286771439016,
+  0.3967637908644974,
+  0.3378371817525476,
+  0.2841309623327106,
+  0.8331014448776841,
+  0.5366733164992183,
+  0.2049660300835967,
+  0.9442974349949509,
+  0.9520978422369808,
+  0.2662534271366894,
+  0.5183602897450328,
+  0.8600157860200852,
+  0.9353466641623527,
+  0.6849806050304323,
+  0.5685361055657268,
+  0.8099174860399216,
+  0.31197592290118337,
+  0.49402852868661284,
+  0.7502505776938051,
+  0.5497282822616398,
+  0.687277048593387,
+  0.5542867840267718,
+  0.5460141953080893,
+  0.9669716279022396,
+  0.9843150654342026,
+  0.7665616981685162,
+  0.3087187379132956,
+  0.6315539525821805,
+  0.6679199982900172,
+  0.8646848937496543,
+  0.3868483300320804,
+  0.8779296865686774,
+  0.31695857201702893,
+  0.8798730969429016,
+  0.4132450809702277,
+  0.3396471715532243,
+  0.5328606138937175,
+  0.8367582536302507,
+  0.6178621384315193,
+  0.8677350310608745,
+  0.6915193002205342,
+  0.15086006349883974,
+  0.2867400757968426,
+  0.9614435581024736,
+  0.48664488922804594,
+  0.27482834039255977,
+  0.6307656106073409,
+  0.7712100823409855,
+  0.7382995896041393,
+  0.7148297103121877,
+  0.18588977749459445,
+  0.8467316939495504,
+  0.9025587365031242,
+  0.5447332295589149,
+  0.4713239688426256,
+  0.07251107157208025,
+  0.4999066754244268,
+  0.893215473042801,
+  0.6752535346895456,
+  0.42112411046400666,
+  0.442782656988129,
+  0.6158627721015364,
+  0.7172727566212416,
+  0.5178659218363464,
+  0.043317976174876094,
+  0.16759211057797074,
+  0.09756124275736511,
+  0.12115184357389808,
+  0.3753560509067029,
+  0.8281769673340023,
+  0.8378556824754924,
+  0.6833498983178288,
+  0.08474951866082847,
+  0.03281064471229911,
+  0.27026852197013795,
+  0.7000233291182667,
+  0.2696725183632225,
+  0.856066788546741,
+  0.6260936686303467,
+  0.9089464477729052,
+  0.8881407426670194,
+  0.34507949417456985,
+  0.09978373441845179,
+  0.6272185060661286,
+  0.23980135098099709,
+  0.48018123279325664,
+  0.27873239666223526,
+  0.26013001054525375,
+  0.7204542057588696,
+  0.519049160880968,
+  0.48810405493713915,
+  0.5919255402404815,
+  0.10907838470302522,
+  0.7819386986084282,
+  0.6890910854563117,
+  0.9186148573644459,
+  0.1165904588997364,
+  0.05879311845637858,
+  0.033156846882775426,
+  0.3405194724909961,
+  0.24015378579497337,
+  0.22992872749455273,
+  0.9903857633471489,
+  0.5811993402894586,
+  0.8400046951137483,
+  0.3416159662883729,
+  0.6491424913983792,
+  0.03208154975436628,
+  0.7347104486543685,
+  0.7986165122129023,
+  0.3758797172922641,
+  0.20443711057305336,
+  0.7854843388777226,
+  0.5050752095412463,
+  0.13810825953260064,
+  0.08249164838343859
+ ],
+ "draws": [
+  {
+   "id": "e2-2",
+   "expected": 0.601740204487631,
+   "wildcard": false,
+   "why": "Matches your interest in crime."
+  },
+  {
+   "id": "e4-4",
+   "expected": 0.24620856488245008,
+   "wildcard": false,
+   "why": "Something new, to find out if it fits."
+  },
+  {
+   "id": "e5-3",
+   "expected": 0.04460788605000772,
+   "wildcard": false,
+   "why": "Something new, to find out if it fits."
+  },
+  {
+   "id": "e3-2",
+   "expected": 0.07450867560048785,
+   "wildcard": false,
+   "why": "Matches your interest in crime."
+  },
+  {
+   "id": "e0-3",
+   "expected": -0.2533585987778054,
+   "wildcard": false,
+   "why": "Something new, to find out if it fits."
+  },
+  {
+   "id": "e1-4",
+   "expected": -0.38781044502299683,
+   "wildcard": false,
+   "why": "Something new, to find out if it fits."
+  },
+  {
+   "id": "e2-4",
+   "expected": 0.5201954090287135,
+   "wildcard": false,
+   "why": "Matches your interest in crime."
+  },
+  {
+   "id": "e4-0",
+   "expected": 0.4050510011527537,
+   "wildcard": false,
+   "why": "Something new, to find out if it fits."
+  },
+  {
+   "id": "e2-0",
+   "expected": 0.46100793043727384,
+   "wildcard": false,
+   "why": "Matches your interest in crime."
+  },
+  {
+   "id": "e5-1",
+   "expected": -0.0900739559160614,
+   "wildcard": false,
+   "why": "Something new, to find out if it fits."
+  },
+  {
+   "id": "e3-4",
+   "expected": -0.09869349903446695,
+   "wildcard": false,
+   "why": "Something new, to find out if it fits."
+  },
+  {
+   "id": "e0-2",
+   "expected": -0.2765166591695458,
+   "wildcard": false,
+   "why": "Matches your interest in crime."
+  }
+ ],
+ "pool": [
+  {
+   "episode": {
+    "guid": "e0-0",
+    "audioUrl": "https://cdn.example/0-0.mp3",
+    "title": "The Civil War, part 2",
+    "description": "<p>Historians, historians &amp; one <b>scientist</b>.</p><script>murder</script>",
+    "durationSec": 0,
+    "published": 8640000000,
+    "fundingUrl": "https://fund.example"
+   },
+   "show": {
+    "feedUrl": "h.example/1",
+    "title": "Ancient History Hour",
+    "categories": "history, society",
+    "description": "Historians on empires."
+   },
+   "features": {
+    "bias": 1,
+    "topic:history": 1,
+    "show:h.example/1": 1,
+    "fmt:listener_supported": 1
+   }
+  },
+  {
+   "episode": {
+    "guid": "e0-1",
+    "audioUrl": "https://cdn.example/0-1.mp3",
+    "title": "A chef joins us to talk food science",
+    "description": "Cooking, chefs and food.",
+    "durationSec": 900,
+    "published": 8208000000,
+    "fundingUrl": ""
+   },
+   "show": {
+    "feedUrl": "h.example/1",
+    "title": "Ancient History Hour",
+    "categories": "history, society",
+    "description": "Historians on empires."
+   },
+   "features": {
+    "bias": 1,
+    "topic:history": 0.5773502691896258,
+    "topic:science": 0.5773502691896258,
+    "topic:food": 0.5773502691896258,
+    "show:h.example/1": 1,
+    "len:under20": 1,
+    "fmt:interview": 1
+   }
+  },
+  {
+   "episode": {
+    "guid": "e0-2",
+    "audioUrl": "https://cdn.example/0-2.mp3",
+    "title": "Murder in ancient Rome",
+    "description": "",
+    "durationSec": 2000,
+    "published": 7776000000,
+    "fundingUrl": ""
+   },
+   "show": {
+    "feedUrl": "h.example/1",
+    "title": "Ancient History Hour",
+    "categories": "history, society",
+    "description": "Historians on empires."
+   },
+   "features": {
+    "bias": 1,
+    "topic:history": 0.7071067811865475,
+    "topic:crime": 0.7071067811865475,
+    "show:h.example/1": 1,
+    "len:20to45": 1
+   }
+  },
+  {
+   "episode": {
+    "guid": "e0-3",
+    "audioUrl": "https://cdn.example/0-3.mp3",
+    "title": "Nothing in particular",
+    "description": "We mention history once.",
+    "durationSec": 4000,
+    "published": 7344000000,
+    "fundingUrl": "https://fund.example"
+   },
+   "show": {
+    "feedUrl": "h.example/1",
+    "title": "Ancient History Hour",
+    "categories": "history, society",
+    "description": "Historians on empires."
+   },
+   "features": {
+    "bias": 1,
+    "topic:history": 1,
+    "show:h.example/1": 1,
+    "len:45to90": 1,
+    "fmt:listener_supported": 1
+   }
+  },
+  {
+   "episode": {
+    "guid": "e0-4",
+    "audioUrl": "https://cdn.example/0-4.mp3",
+    "title": "Interview: a physicist on cooking",
+    "description": "<p>Historians, historians &amp; one <b>scientist</b>.</p><script>murder</script>",
+    "durationSec": 7200,
+    "published": 8640000000,
+    "fundingUrl": ""
+   },
+   "show": {
+    "feedUrl": "h.example/1",
+    "title": "Ancient History Hour",
+    "categories": "history, society",
+    "description": "Historians on empires."
+   },
+   "features": {
+    "bias": 1,
+    "topic:history": 0.7071067811865475,
+    "topic:food": 0.7071067811865475,
+    "show:h.example/1": 1,
+    "len:over90": 1,
+    "fmt:interview": 1
+   }
+  },
+  {
+   "episode": {
+    "guid": "e1-0",
+    "audioUrl": "https://cdn.example/1-0.mp3",
+    "title": "The Civil War, part 2",
+    "description": "Cooking, chefs and food.",
+    "durationSec": 2000,
+    "published": 8208000000,
+    "fundingUrl": ""
+   },
+   "show": {
+    "feedUrl": "s.example/2",
+    "title": "Lab Notes",
+    "categories": "science, education",
+    "description": "Physics &amp; more, with working scientists."
+   },
+   "features": {
+    "bias": 1,
+    "topic:history": 0.6666666666666666,
+    "topic:science": 0.3333333333333333,
+    "topic:food": 0.6666666666666666,
+    "show:s.example/2": 1,
+    "len:20to45": 1
+   }
+  },
+  {
+   "episode": {
+    "guid": "e1-1",
+    "audioUrl": "https://cdn.example/1-1.mp3",
+    "title": "A chef joins us to talk food science",
+    "description": "",
+    "durationSec": 4000,
+    "published": 7776000000,
+    "fundingUrl": ""
+   },
+   "show": {
+    "feedUrl": "s.example/2",
+    "title": "Lab Notes",
+    "categories": "science, education",
+    "description": "Physics &amp; more, with working scientists."
+   },
+   "features": {
+    "bias": 1,
+    "topic:science": 0.7071067811865475,
+    "topic:food": 0.7071067811865475,
+    "show:s.example/2": 1,
+    "len:45to90": 1,
+    "fmt:interview": 1
+   }
+  },
+  {
+   "episode": {
+    "guid": "e1-2",
+    "audioUrl": "https://cdn.example/1-2.mp3",
+    "title": "Murder in ancient Rome",
+    "description": "We mention history once.",
+    "durationSec": 7200,
+    "published": 7344000000,
+    "fundingUrl": "https://fund.example"
+   },
+   "show": {
+    "feedUrl": "s.example/2",
+    "title": "Lab Notes",
+    "categories": "science, education",
+    "description": "Physics &amp; more, with working scientists."
+   },
+   "features": {
+    "bias": 1,
+    "topic:history": 0.6666666666666666,
+    "topic:science": 0.3333333333333333,
+    "topic:crime": 0.6666666666666666,
+    "show:s.example/2": 1,
+    "len:over90": 1,
+    "fmt:listener_supported": 1
+   }
+  },
+  {
+   "episode": {
+    "guid": "e1-3",
+    "audioUrl": "https://cdn.example/1-3.mp3",
+    "title": "Nothing in particular",
+    "description": "<p>Historians, historians &amp; one <b>scientist</b>.</p><script>murder</script>",
+    "durationSec": 0,
+    "published": 8640000000,
+    "fundingUrl": ""
+   },
+   "show": {
+    "feedUrl": "s.example/2",
+    "title": "Lab Notes",
+    "categories": "science, education",
+    "description": "Physics &amp; more, with working scientists."
+   },
+   "features": {
+    "bias": 1,
+    "topic:science": 0.85,
+    "show:s.example/2": 1
+   }
+  },
+  {
+   "episode": {
+    "guid": "e1-4",
+    "audioUrl": "https://cdn.example/1-4.mp3",
+    "title": "Interview: a physicist on cooking",
+    "description": "Cooking, chefs and food.",
+    "durationSec": 900,
+    "published": 8208000000,
+    "fundingUrl": ""
+   },
+   "show": {
+    "feedUrl": "s.example/2",
+    "title": "Lab Notes",
+    "categories": "science, education",
+    "description": "Physics &amp; more, with working scientists."
+   },
+   "features": {
+    "bias": 1,
+    "topic:science": 0.4472135954999579,
+    "topic:food": 0.8944271909999159,
+    "show:s.example/2": 1,
+    "len:under20": 1,
+    "fmt:interview": 1
+   }
+  },
+  {
+   "episode": {
+    "guid": "e2-0",
+    "audioUrl": "https://cdn.example/2-0.mp3",
+    "title": "The Civil War, part 2",
+    "description": "",
+    "durationSec": 7200,
+    "published": 7776000000,
+    "fundingUrl": ""
+   },
+   "show": {
+    "feedUrl": "c.example/3",
+    "title": "Cold Trail",
+    "categories": "true crime",
+    "description": "A murder a week."
+   },
+   "features": {
+    "bias": 1,
+    "topic:history": 0.8944271909999159,
+    "topic:crime": 0.4472135954999579,
+    "show:c.example/3": 1,
+    "len:over90": 1
+   }
+  },
+  {
+   "episode": {
+    "guid": "e2-1",
+    "audioUrl": "https://cdn.example/2-1.mp3",
+    "title": "A chef joins us to talk food science",
+    "description": "We mention history once.",
+    "durationSec": 0,
+    "published": 7344000000,
+    "fundingUrl": "https://fund.example"
+   },
+   "show": {
+    "feedUrl": "c.example/3",
+    "title": "Cold Trail",
+    "categories": "true crime",
+    "description": "A murder a week."
+   },
+   "features": {
+    "bias": 1,
+    "topic:science": 0.6666666666666666,
+    "topic:crime": 0.3333333333333333,
+    "topic:food": 0.6666666666666666,
+    "show:c.example/3": 1,
+    "fmt:interview": 1,
+    "fmt:listener_supported": 1
+   }
+  },
+  {
+   "episode": {
+    "guid": "e2-2",
+    "audioUrl": "https://cdn.example/2-2.mp3",
+    "title": "Murder in ancient Rome",
+    "description": "<p>Historians, historians &amp; one <b>scientist</b>.</p><script>murder</script>",
+    "durationSec": 900,
+    "published": 8640000000,
+    "fundingUrl": ""
+   },
+   "show": {
+    "feedUrl": "c.example/3",
+    "title": "Cold Trail",
+    "categories": "true crime",
+    "description": "A murder a week."
+   },
+   "features": {
+    "bias": 1,
+    "topic:history": 0.7071067811865475,
+    "topic:crime": 0.7071067811865475,
+    "show:c.example/3": 1,
+    "len:under20": 1
+   }
+  },
+  {
+   "episode": {
+    "guid": "e2-3",
+    "audioUrl": "https://cdn.example/2-3.mp3",
+    "title": "Nothing in particular",
+    "description": "Cooking, chefs and food.",
+    "durationSec": 2000,
+    "published": 8208000000,
+    "fundingUrl": ""
+   },
+   "show": {
+    "feedUrl": "c.example/3",
+    "title": "Cold Trail",
+    "categories": "true crime",
+    "description": "A murder a week."
+   },
+   "features": {
+    "bias": 1,
+    "topic:crime": 0.4472135954999579,
+    "topic:food": 0.8944271909999159,
+    "show:c.example/3": 1,
+    "len:20to45": 1
+   }
+  },
+  {
+   "episode": {
+    "guid": "e2-4",
+    "audioUrl": "https://cdn.example/2-4.mp3",
+    "title": "Interview: a physicist on cooking",
+    "description": "",
+    "durationSec": 4000,
+    "published": 7776000000,
+    "fundingUrl": "https://fund.example"
+   },
+   "show": {
+    "feedUrl": "c.example/3",
+    "title": "Cold Trail",
+    "categories": "true crime",
+    "description": "A murder a week."
+   },
+   "features": {
+    "bias": 1,
+    "topic:crime": 0.4472135954999579,
+    "topic:food": 0.8944271909999159,
+    "show:c.example/3": 1,
+    "len:45to90": 1,
+    "fmt:interview": 1,
+    "fmt:listener_supported": 1
+   }
+  },
+  {
+   "episode": {
+    "guid": "e3-0",
+    "audioUrl": "https://cdn.example/3-0.mp3",
+    "title": "The Civil War, part 2",
+    "description": "We mention history once.",
+    "durationSec": 900,
+    "published": 7344000000,
+    "fundingUrl": "https://fund.example"
+   },
+   "show": {
+    "feedUrl": "f.example/4",
+    "title": "Kitchen Table",
+    "categories": "arts, food",
+    "description": "Chefs talk cooking."
+   },
+   "features": {
+    "bias": 1,
+    "topic:history": 0.8944271909999159,
+    "topic:food": 0.4472135954999579,
+    "show:f.example/4": 1,
+    "len:under20": 1,
+    "fmt:listener_supported": 1
+   }
+  },
+  {
+   "episode": {
+    "guid": "e3-1",
+    "audioUrl": "https://cdn.example/3-1.mp3",
+    "title": "A chef joins us to talk food science",
+    "description": "<p>Historians, historians &amp; one <b>scientist</b>.</p><script>murder</script>",
+    "durationSec": 2000,
+    "published": 8640000000,
+    "fundingUrl": ""
+   },
+   "show": {
+    "feedUrl": "f.example/4",
+    "title": "Kitchen Table",
+    "categories": "arts, food",
+    "description": "Chefs talk cooking."
+   },
+   "features": {
+    "bias": 1,
+    "topic:science": 0.7071067811865475,
+    "topic:food": 0.7071067811865475,
+    "show:f.example/4": 1,
+    "len:20to45": 1,
+    "fmt:interview": 1
+   }
+  },
+  {
+   "episode": {
+    "guid": "e3-2",
+    "audioUrl": "https://cdn.example/3-2.mp3",
+    "title": "Murder in ancient Rome",
+    "description": "Cooking, chefs and food.",
+    "durationSec": 4000,
+    "published": 8208000000,
+    "fundingUrl": ""
+   },
+   "show": {
+    "feedUrl": "f.example/4",
+    "title": "Kitchen Table",
+    "categories": "arts, food",
+    "description": "Chefs talk cooking."
+   },
+   "features": {
+    "bias": 1,
+    "topic:history": 0.5773502691896258,
+    "topic:crime": 0.5773502691896258,
+    "topic:food": 0.5773502691896258,
+    "show:f.example/4": 1,
+    "len:45to90": 1
+   }
+  },
+  {
+   "episode": {
+    "guid": "e3-3",
+    "audioUrl": "https://cdn.example/3-3.mp3",
+    "title": "Nothing in particular",
+    "description": "",
+    "durationSec": 7200,
+    "published": 7776000000,
+    "fundingUrl": "https://fund.example"
+   },
+   "show": {
+    "feedUrl": "f.example/4",
+    "title": "Kitchen Table",
+    "categories": "arts, food",
+    "description": "Chefs talk cooking."
+   },
+   "features": {
+    "bias": 1,
+    "topic:food": 0.5,
+    "show:f.example/4": 1,
+    "len:over90": 1,
+    "fmt:listener_supported": 1
+   }
+  },
+  {
+   "episode": {
+    "guid": "e3-4",
+    "audioUrl": "https://cdn.example/3-4.mp3",
+    "title": "Interview: a physicist on cooking",
+    "description": "We mention history once.",
+    "durationSec": 0,
+    "published": 7344000000,
+    "fundingUrl": ""
+   },
+   "show": {
+    "feedUrl": "f.example/4",
+    "title": "Kitchen Table",
+    "categories": "arts, food",
+    "description": "Chefs talk cooking."
+   },
+   "features": {
+    "bias": 1,
+    "topic:food": 1,
+    "show:f.example/4": 1,
+    "fmt:interview": 1
+   }
+  },
+  {
+   "episode": {
+    "guid": "e4-0",
+    "audioUrl": "https://cdn.example/4-0.mp3",
+    "title": "The Civil War, part 2",
+    "description": "<p>Historians, historians &amp; one <b>scientist</b>.</p><script>murder</script>",
+    "durationSec": 4000,
+    "published": 8640000000,
+    "fundingUrl": ""
+   },
+   "show": {
+    "feedUrl": "n.example/5",
+    "title": "Morning Brief",
+    "categories": "news, daily",
+    "description": "The day in ten minutes."
+   },
+   "features": {
+    "bias": 1,
+    "topic:history": 1,
+    "show:n.example/5": 1,
+    "len:45to90": 1
+   }
+  },
+  {
+   "episode": {
+    "guid": "e4-1",
+    "audioUrl": "https://cdn.example/4-1.mp3",
+    "title": "A chef joins us to talk food science",
+    "description": "Cooking, chefs and food.",
+    "durationSec": 7200,
+    "published": 8208000000,
+    "fundingUrl": ""
+   },
+   "show": {
+    "feedUrl": "n.example/5",
+    "title": "Morning Brief",
+    "categories": "news, daily",
+    "description": "The day in ten minutes."
+   },
+   "features": {
+    "bias": 1,
+    "topic:science": 0.7071067811865475,
+    "topic:food": 0.7071067811865475,
+    "show:n.example/5": 1,
+    "len:over90": 1,
+    "fmt:interview": 1
+   }
+  },
+  {
+   "episode": {
+    "guid": "e4-2",
+    "audioUrl": "https://cdn.example/4-2.mp3",
+    "title": "Murder in ancient Rome",
+    "description": "",
+    "durationSec": 0,
+    "published": 7776000000,
+    "fundingUrl": "https://fund.example"
+   },
+   "show": {
+    "feedUrl": "n.example/5",
+    "title": "Morning Brief",
+    "categories": "news, daily",
+    "description": "The day in ten minutes."
+   },
+   "features": {
+    "bias": 1,
+    "topic:history": 0.7071067811865475,
+    "topic:crime": 0.7071067811865475,
+    "show:n.example/5": 1,
+    "fmt:listener_supported": 1
+   }
+  },
+  {
+   "episode": {
+    "guid": "e4-3",
+    "audioUrl": "https://cdn.example/4-3.mp3",
+    "title": "Nothing in particular",
+    "description": "We mention history once.",
+    "durationSec": 900,
+    "published": 7344000000,
+    "fundingUrl": ""
+   },
+   "show": {
+    "feedUrl": "n.example/5",
+    "title": "Morning Brief",
+    "categories": "news, daily",
+    "description": "The day in ten minutes."
+   },
+   "features": {
+    "bias": 1,
+    "show:n.example/5": 1,
+    "len:under20": 1
+   }
+  },
+  {
+   "episode": {
+    "guid": "e4-4",
+    "audioUrl": "https://cdn.example/4-4.mp3",
+    "title": "Interview: a physicist on cooking",
+    "description": "<p>Historians, historians &amp; one <b>scientist</b>.</p><script>murder</script>",
+    "durationSec": 2000,
+    "published": 8640000000,
+    "fundingUrl": ""
+   },
+   "show": {
+    "feedUrl": "n.example/5",
+    "title": "Morning Brief",
+    "categories": "news, daily",
+    "description": "The day in ten minutes."
+   },
+   "features": {
+    "bias": 1,
+    "topic:food": 1,
+    "show:n.example/5": 1,
+    "len:20to45": 1,
+    "fmt:interview": 1
+   }
+  },
+  {
+   "episode": {
+    "guid": "e5-0",
+    "audioUrl": "https://cdn.example/5-0.mp3",
+    "title": "The Civil War, part 2",
+    "description": "Cooking, chefs and food.",
+    "durationSec": 0,
+    "published": 8208000000,
+    "fundingUrl": ""
+   },
+   "show": {
+    "feedUrl": "m.example/6",
+    "title": "Odds & Ends",
+    "categories": "",
+    "description": ""
+   },
+   "features": {
+    "bias": 1,
+    "topic:history": 0.7071067811865475,
+    "topic:food": 0.7071067811865475,
+    "show:m.example/6": 1
+   }
+  },
+  {
+   "episode": {
+    "guid": "e5-1",
+    "audioUrl": "https://cdn.example/5-1.mp3",
+    "title": "A chef joins us to talk food science",
+    "description": "",
+    "durationSec": 900,
+    "published": 7776000000,
+    "fundingUrl": "https://fund.example"
+   },
+   "show": {
+    "feedUrl": "m.example/6",
+    "title": "Odds & Ends",
+    "categories": "",
+    "description": ""
+   },
+   "features": {
+    "bias": 1,
+    "topic:science": 0.7071067811865475,
+    "topic:food": 0.7071067811865475,
+    "show:m.example/6": 1,
+    "len:under20": 1,
+    "fmt:interview": 1,
+    "fmt:listener_supported": 1
+   }
+  },
+  {
+   "episode": {
+    "guid": "e5-2",
+    "audioUrl": "https://cdn.example/5-2.mp3",
+    "title": "Murder in ancient Rome",
+    "description": "We mention history once.",
+    "durationSec": 2000,
+    "published": 7344000000,
+    "fundingUrl": ""
+   },
+   "show": {
+    "feedUrl": "m.example/6",
+    "title": "Odds & Ends",
+    "categories": "",
+    "description": ""
+   },
+   "features": {
+    "bias": 1,
+    "topic:history": 0.7071067811865475,
+    "topic:crime": 0.7071067811865475,
+    "show:m.example/6": 1,
+    "len:20to45": 1
+   }
+  },
+  {
+   "episode": {
+    "guid": "e5-3",
+    "audioUrl": "https://cdn.example/5-3.mp3",
+    "title": "Nothing in particular",
+    "description": "<p>Historians, historians &amp; one <b>scientist</b>.</p><script>murder</script>",
+    "durationSec": 4000,
+    "published": 8640000000,
+    "fundingUrl": ""
+   },
+   "show": {
+    "feedUrl": "m.example/6",
+    "title": "Odds & Ends",
+    "categories": "",
+    "description": ""
+   },
+   "features": {
+    "bias": 1,
+    "show:m.example/6": 1,
+    "len:45to90": 1
+   }
+  },
+  {
+   "episode": {
+    "guid": "e5-4",
+    "audioUrl": "https://cdn.example/5-4.mp3",
+    "title": "Interview: a physicist on cooking",
+    "description": "Cooking, chefs and food.",
+    "durationSec": 7200,
+    "published": 8208000000,
+    "fundingUrl": "https://fund.example"
+   },
+   "show": {
+    "feedUrl": "m.example/6",
+    "title": "Odds & Ends",
+    "categories": "",
+    "description": ""
+   },
+   "features": {
+    "bias": 1,
+    "topic:food": 1,
+    "show:m.example/6": 1,
+    "len:over90": 1,
+    "fmt:interview": 1,
+    "fmt:listener_supported": 1
+   }
+  }
+ ]
+}

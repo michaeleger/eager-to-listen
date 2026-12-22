@@ -91,6 +91,13 @@ class LocalPodcastCatalog(private val context: Context) {
             return tokens.joinToString(" ") { "$it*" }
         }
 
+        /** Matches rows with at least one of [terms]; several words in one term must be next to each other. */
+        fun anyOfFtsQuery(terms: List<String>): String? =
+            terms.mapNotNull { term ->
+                val words = normalizeForIndex(term.trim().removeSuffix("*"))
+                if (words.isBlank()) null else "\"$words${if (term.trim().endsWith("*")) "*" else ""}\""
+            }.distinct().joinToString(" OR ").ifEmpty { null }
+
         fun parseHeader(line: String): CatalogHeader? {
             if (!line.startsWith("#")) return null
             val raw = line.removePrefix("#").trim()
@@ -395,6 +402,32 @@ class LocalPodcastCatalog(private val context: Context) {
         }
     }
 
+    /**
+     * The best-known shows about any of [terms] (words or phrases, looked up in titles, authors and
+     * categories; a trailing * matches any word ending), with all their categories.
+     */
+    fun findShowsAbout(terms: List<String>, limit: Int): List<SearchResult> {
+        val ftsQuery = anyOfFtsQuery(terms) ?: return emptyList()
+        ensureInstalled()
+        return queryWithDb { db ->
+            val sql = """
+                SELECT p.title, p.author, p.url, p.artwork, p.categories, p.itunes_id, p.podcast_guid, p.newest_item_pubdate
+                FROM podcasts p
+                JOIN podcasts_fts f ON p.rank = f.docid
+                WHERE podcasts_fts MATCH ?
+                ORDER BY p.rank ASC
+                LIMIT ?
+            """.trimIndent()
+            db.rawQuery(sql, arrayOf(ftsQuery, limit.toString())).use { cursor ->
+                val out = mutableListOf<SearchResult>()
+                while (cursor.moveToNext()) {
+                    out.add(cursorToSearchResult(cursor, maxGenres = Int.MAX_VALUE))
+                }
+                out
+            }
+        }
+    }
+
     /** Browse a category from the bundled local partial Podcast Index SQLite DB. */
     fun browseCategory(category: String, limit: Int = 40): List<SearchResult> {
         val queries = categoryFtsQueries(category)
@@ -439,7 +472,7 @@ class LocalPodcastCatalog(private val context: Context) {
         }
     }
 
-    private fun cursorToSearchResult(cursor: android.database.Cursor, overrideGenre: String? = null): SearchResult {
+    private fun cursorToSearchResult(cursor: android.database.Cursor, overrideGenre: String? = null, maxGenres: Int = 3): SearchResult {
         val title = cursor.getString(0).orEmpty()
         val author = cursor.getString(1).orEmpty()
         val url = cursor.getString(2).orEmpty()
@@ -450,7 +483,7 @@ class LocalPodcastCatalog(private val context: Context) {
         val newestSec = cursor.getLong(7)
         val genres = when {
             overrideGenre != null -> listOf(overrideGenre)
-            rawCats.isNotBlank() -> rawCats.split('|').map { it.trim() }.filter { it.isNotEmpty() }.take(3)
+            rawCats.isNotBlank() -> rawCats.split('|').map { it.trim() }.filter { it.isNotEmpty() }.take(maxGenres)
             else -> listOf("Podcast Index")
         }
         return SearchResult(

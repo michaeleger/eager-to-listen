@@ -86,7 +86,12 @@
 - **Universal Creator Support (`<podcast:funding>`)**:
   - Native display for Patreon, PayPal, Stripe, and Buy Me a Coffee links.
   - Custom donation URL override for independent podcasters.
-- **Eager to Discover Suggestion Feed (`/discover`)** *(unreleased)*:
+- **Picked for You: On-Device Suggestions (Android)**:
+  - One suggested episode at a time in Discover, from 27 topics or the listener's own, drawn from shows they don't follow.
+  - Bayesian learning with Thompson sampling (`domain/suggest/TasteEngine.kt`): every 👍, 👎, reason, follow and finished or abandoned episode adjusts the weight of topics, shows and episode lengths.
+  - Topics, ratings and learning stay in one file on the phone, left out of Drive sync and cloud backup, with a one-tap *Forget*.
+  - Shows come from the bundled Podcast Index catalog and episodes from the shows' own feeds. Play or queue one without following its show.
+- **Eager to Discover Suggestion Feed (`/discover`)**:
   - A private RSS feed that suggests one episode at a time and learns from ratings, run in the listener's own Google account.
   - 👍 / 👎 in the player for its episodes, with an optional reason (topic, show, length), queued by WorkManager while offline.
   - Optional finished / left-early reports, off by default and only to a suggestion feed the listener has already rated.

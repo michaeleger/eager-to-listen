@@ -90,7 +90,12 @@ interface PodcastDao {
     @Query("SELECT * FROM podcasts WHERE unsubscribedAt IS NOT NULL")
     suspend fun getUnsubscribedPodcasts(): List<Podcast>
 
-    @Query("DELETE FROM podcasts WHERE unsubscribedAt IS NOT NULL")
+    /** Shows that are only here for a suggested episode (see NEVER_FOLLOWED). */
+    @Query("SELECT id FROM podcasts WHERE unsubscribedAt = 1")
+    suspend fun getSuggestionOnlyIds(): List<String>
+
+    // Keeps a show whose episode is waiting in the queue: only a suggested one can be both
+    @Query("DELETE FROM podcasts WHERE unsubscribedAt IS NOT NULL AND id NOT IN (SELECT podcastId FROM queue_items)")
     suspend fun deletePermanentlyRemovedPodcasts(): Int
 
     @Query("UPDATE podcasts SET playbackSpeed = :speed, settingsUpdatedAt = :updatedAt WHERE id = :podcastId")

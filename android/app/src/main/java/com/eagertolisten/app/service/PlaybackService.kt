@@ -1199,12 +1199,17 @@ class PlaybackService : MediaLibraryService() {
         }
     }
 
-    /** Off by default, and a no-op for every episode that isn't from a suggestion feed. */
+    /**
+     * Does nothing for an episode that wasn't suggested. The app's own suggestions learn from this on
+     * the phone; a suggestion feed is only told if the listener turned that on.
+     */
     private suspend fun reportSuggestionProgress(episodeId: String, positionSeconds: Long?) {
         try {
-            RatingSender.reportProgress(applicationContext, database.episodeDao().getEpisodeByIdSync(episodeId), positionSeconds)
+            val episode = database.episodeDao().getEpisodeByIdSync(episodeId) ?: return
+            com.eagertolisten.app.data.suggest.SuggestionRepository.getInstance(applicationContext).recordListening(episode, positionSeconds)
+            RatingSender.reportProgress(applicationContext, episode, positionSeconds)
         } catch (e: Exception) {
-            Log.w("PlaybackService", "Suggestion progress not queued: ${e.message}")
+            Log.w("PlaybackService", "Suggestion progress not saved: ${e.message}")
         }
     }
 

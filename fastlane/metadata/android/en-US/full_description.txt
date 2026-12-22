@@ -20,6 +20,7 @@ Eager to Listen plays your podcasts the way a good radio station would. You tell
 • Hosts and guests, and the show's own support links.
 
 <b>Finding shows</b>
+• Picked for you: one suggested episode at a time, on topics you choose. It learns from your thumbs up or down, on your phone only.
 • Search the open Podcast Index directory (add your free key) and, if you want, Apple Podcasts too. You can turn Apple off in Settings.
 • Open podcast and RSS links in the app, or share them to it. You see the show before you subscribe.
 • Import from Podcast Addict or OPML; export OPML.

@@ -3,4 +3,5 @@
     <exclude domain="external" path="Podcasts" />
     <exclude domain="file" path="downloads" />
     <exclude domain="sharedpref" path="eager_nwc_prefs.xml" />
+    <exclude domain="file" path="suggestions" />
 </full-backup-content>

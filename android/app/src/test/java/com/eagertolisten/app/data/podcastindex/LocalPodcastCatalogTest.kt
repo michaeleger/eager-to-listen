@@ -171,4 +171,10 @@ class LocalPodcastCatalogTest {
         assertFalse("Apple fallback must NOT run when disabled in Settings", appleCalled)
         assertTrue(none.isEmpty())
     }
+
+    @Test
+    fun `any-of query quotes phrases and keeps word endings`() {
+        assertEquals("\"true crime\" OR \"historian*\" OR \"c\"", LocalPodcastCatalog.anyOfFtsQuery(listOf("True Crime", "historian*", " c++ ", "\"*", "true crime")))
+        assertEquals(null, LocalPodcastCatalog.anyOfFtsQuery(listOf("()", "")))
+    }
 }

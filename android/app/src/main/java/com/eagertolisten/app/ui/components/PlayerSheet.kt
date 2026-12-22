@@ -99,7 +99,6 @@ import androidx.compose.material3.OutlinedButton
 import androidx.compose.ui.platform.LocalContext
 import com.eagertolisten.app.data.model.Podcast
 import com.eagertolisten.app.data.model.PodcastValue
-import com.eagertolisten.app.data.rating.RatingLink
 import com.eagertolisten.app.ui.components.BoostSheet
 import com.eagertolisten.app.data.model.Episode
 import androidx.compose.foundation.lazy.itemsIndexed
@@ -131,8 +130,6 @@ fun PlayerSheet(
     val podcastValue = remember(effectiveValueJson) {
         if (com.eagertolisten.app.FeatureFlags.V4V_BOOST) PodcastValue.fromJson(effectiveValueJson) else null
     }
-    // Only episodes from a suggestion feed carry a rating link; everything else shows no extra buttons.
-    val ratingLink = remember(episode.description) { RatingLink.find(episode.description) }
     var showBoostSheet by remember { mutableStateOf(false) }
 
     var selectedTab by remember { mutableIntStateOf(0) }
@@ -421,10 +418,7 @@ fun PlayerSheet(
                                 }
                             }
 
-                            ratingLink?.let {
-                                Spacer(modifier = Modifier.height(8.dp))
-                                SuggestionRating(it)
-                            }
+                            SuggestionRating(episode, Modifier.padding(top = 8.dp))
                         }
 
                         // Scrubber Slider

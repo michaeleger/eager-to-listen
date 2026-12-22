@@ -44,6 +44,9 @@ object RatingSender {
     fun savedRating(context: Context, link: RatingLink): Rating? =
         Rating.fromCode(prefs(context).getString(RATING_PREFIX + link.key, null))
 
+    /** Whether the listener has ever rated an episode of a suggestion feed. */
+    fun hasRatedAny(context: Context): Boolean = !prefs(context).getStringSet(PREF_SERVICES, emptySet()).isNullOrEmpty()
+
     /**
      * The episode ended ([positionSeconds] null) or was left at [positionSeconds]. Does nothing unless
      * the listener turned this on, and even then only for a service they have rated by hand: otherwise

@@ -23,7 +23,9 @@ import java.util.Locale
 data class ParsedFeed(
     val podcast: Podcast,
     val episodes: List<Episode>,
-    val newFeedUrl: String? = null
+    val newFeedUrl: String? = null,
+    /** As the feed gives it, e.g. "en-us"; blank if it doesn't say. */
+    val language: String = ""
 )
 
 class FeedParser {
@@ -61,6 +63,7 @@ class FeedParser {
         var channelValueJson: String? = null
         var channelCategory = ""
         var channelItunesType = ""
+        var channelLanguage = ""
         var channelNewFeedUrl: String? = null
         var channelPodcastGuid: String? = null
 
@@ -287,6 +290,9 @@ class FeedParser {
                                 name == "type" && prefix == "itunes" -> {
                                     channelItunesType = parser.nextText().trim().lowercase()
                                 }
+                                name == "language" -> {
+                                    channelLanguage = parser.nextText().trim().lowercase()
+                                }
                                 // Podcasting 2.0: permanent show ID (channel level; item <guid> is handled in the item branch)
                                 name == "guid" && prefix == "podcast" -> {
                                     channelPodcastGuid = runCatching { parser.nextText() }.getOrNull()?.trim()?.takeIf { it.isNotEmpty() }
@@ -438,7 +444,7 @@ class FeedParser {
             podcastGuid = channelPodcastGuid
         )
 
-        return ParsedFeed(podcast, boundedEpisodes, channelNewFeedUrl)
+        return ParsedFeed(podcast, boundedEpisodes, channelNewFeedUrl, channelLanguage)
     }
 
     companion object {

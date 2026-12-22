@@ -5,12 +5,19 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ---
 
-## [Unreleased]
+## [0.9.5-alpha] - Unreleased (Build 14)
 
-### 🧭 Eager to Discover: a suggestion feed that learns
+### 🧭 Picked for you: suggestions that learn, on your phone (Android)
+- **New at the top of Discover:** pick a few topics (or type your own) and get one episode at a time from shows you don't follow yet, with the reason it was picked. If you already follow shows, matching topics are ticked for you.
+- **👍 or 👎 teaches it.** After a 👎 you can say what was off: the topic, the show or the length. *Already heard*, *Skip* and *Follow show* are there too, and the same 👍 / 👎 appears in the player. Finishing a suggested episode, or leaving it early, counts a little when you say nothing.
+- **Nothing to set up and nothing sent.** Your topics, ratings and what is learned from them stay on the phone: no account, no server, left out of Drive sync and of Android's cloud backup. *Forget my topics and ratings* deletes all of it.
+- **Play without following.** Suggestions can be played, or added as *Play next*, without the show joining your list or your other devices.
+- **Easy on everyone's servers.** Shows are looked up in the Podcast Index list that ships with the app, so a suggestion makes no Podcast Index or Apple request. The app then reads up to six of those shows' own feeds at a time, only when suggestions are in use.
+
+### 🧭 Eager to Discover: the same idea as a feed, for any podcast app
 - **New companion tool in [`/discover`](./discover/README.md):** a private RSS feed that suggests one episode at a time and learns from your ratings. It runs in your own Google account and works with any podcast app.
 - **Android: 👍 / 👎 in the player** for episodes from a suggestion feed, with an optional "What was off?" (topic, show or length). Ratings given offline are sent later. Every other episode looks the same as before.
-- **Optional: Teach my suggestion feed as I listen** (Settings, off by default) reports when you finish one of its episodes or leave early, and only to a suggestion feed you have already rated yourself.
+- **Optional: Teach my suggestion feed as I listen** (Settings, off by default, shown once you have rated a suggestion feed) reports when you finish one of its episodes or leave early, and only to a suggestion feed you have already rated yourself.
 
 ### 🐛 Fixed
 - **Android: play controls no longer fall off the bottom of the player on small phones.** The artwork now shrinks to fit.

@@ -45,6 +45,15 @@ data class Podcast(
     val podcastGuid: String? = null
 )
 
+/**
+ * [Podcast.unsubscribedAt] of a show that is only here because a suggested episode of it was played or
+ * queued (an episode can't be stored without its show). Any real follow or unfollow is newer than this.
+ */
+const val NEVER_FOLLOWED: Long = 1L
+
+/** Not in the listener's shows and never was: hidden from the lists, and left out of sync. */
+val Podcast.isSuggestionOnly: Boolean get() = unsubscribedAt == NEVER_FOLLOWED
+
 enum class PlayOrderStrategy(val displayName: String, val description: String) {
     CHRONOLOGICAL("Chronological", "Serial stories & courses (oldest unplayed first)"),
     REVERSE_CHRONOLOGICAL("Reverse Chronological", "Always the newest unplayed episode"),

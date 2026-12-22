@@ -4,6 +4,8 @@
         <exclude domain="external" path="Podcasts" />
         <exclude domain="file" path="downloads" />
         <exclude domain="sharedpref" path="eager_nwc_prefs.xml" />
+        <!-- Suggestion topics and ratings stay on the phone; a direct move to a new phone takes them along -->
+        <exclude domain="file" path="suggestions" />
     </cloud-backup>
     <device-transfer>
         <exclude domain="external" path="Podcasts" />

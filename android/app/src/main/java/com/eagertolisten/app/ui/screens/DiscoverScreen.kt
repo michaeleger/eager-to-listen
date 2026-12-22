@@ -59,7 +59,10 @@ import com.eagertolisten.app.ui.theme.ForestGreenSurface
 import com.eagertolisten.app.ui.theme.TextMuted
 import com.eagertolisten.app.ui.theme.TextPrimary
 import com.eagertolisten.app.ui.theme.TextSecondary
+import com.eagertolisten.app.data.model.Episode
+import com.eagertolisten.app.ui.components.SuggestionCard
 import com.eagertolisten.app.ui.viewmodel.FeedViewModel
+import com.eagertolisten.app.ui.viewmodel.SuggestionViewModel
 
 data class CuratedFeed(
     val title: String,
@@ -73,6 +76,8 @@ data class CuratedFeed(
 @Composable
 fun DiscoverScreen(
     feedViewModel: FeedViewModel,
+    suggestionViewModel: SuggestionViewModel,
+    onPlayEpisode: (Episode) -> Unit,
     modifier: Modifier = Modifier
 ) {
     val searchResults by feedViewModel.searchResults.collectAsState()
@@ -137,6 +142,11 @@ fun DiscoverScreen(
                         unfocusedIndicatorColor = ForestGreenSurface
                     )
                 )
+            }
+
+            // One suggested episode at a time; below the results once there are any to look at
+            if (searchResults.isEmpty()) {
+                item(key = "suggestion") { SuggestionCard(suggestionViewModel, feedViewModel, onPlayEpisode) }
             }
 
             // Category Discovery Section (PodcastIndex.org)
@@ -328,6 +338,10 @@ fun DiscoverScreen(
                         }
                     }
                 }
+            }
+
+            if (searchResults.isNotEmpty()) {
+                item(key = "suggestion") { SuggestionCard(suggestionViewModel, feedViewModel, onPlayEpisode) }
             }
 
             // Featured & Recommended Podcasts Section (Promoted 5 Shows)

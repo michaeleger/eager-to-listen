@@ -4,6 +4,8 @@ import android.content.Context
 import android.util.Log
 import androidx.room.withTransaction
 import com.eagertolisten.app.data.EagerDatabase
+import com.eagertolisten.app.data.model.NEVER_FOLLOWED
+import com.eagertolisten.app.data.model.isSuggestionOnly
 import com.eagertolisten.app.data.model.Chapter
 import com.eagertolisten.app.data.model.Episode
 import com.eagertolisten.app.data.model.PlayOrderStrategy
@@ -71,6 +73,19 @@ class PodcastRepository(context: Context) {
     }
 
     companion object {
+        /**
+         * Plain rules, so a show nobody set up can't have its episode skipped as old news. The older-than-
+         * everything settings time lets the real settings win if another device follows the show.
+         */
+        internal fun asSuggestionOnly(show: Podcast): Podcast = show.copy(
+            subscribedAt = 0L,
+            unsubscribedAt = NEVER_FOLLOWED,
+            settingsUpdatedAt = -1L,
+            playOrderStrategy = PlayOrderStrategy.EVERGREEN.name,
+            httpEtag = null,
+            httpLastModified = null
+        )
+
         val USER_AGENT: String = "EagerToListen/${com.eagertolisten.app.BuildConfig.VERSION_NAME} (Android; +https://eagertobehealthy.com/eager-to-listen)"
         const val ACCEPT_HEADER = "application/rss+xml, application/xml, text/xml, application/atom+xml, text/html;q=0.9, */*;q=0.8"
 
@@ -125,9 +140,11 @@ class PodcastRepository(context: Context) {
         try {
             val normalizedUrl = com.eagertolisten.app.data.model.FeedUrl.normalize(feedUrl).ifBlank { feedUrl.trim() }
             // Same show already here, even under an http/https, case or trailing-slash variant of the address?
-            val allShows = podcastDao.getAllPodcastsIncludingUnsubscribedSync()
+            // (One that is only here for a suggested episode doesn't count: it is set up like a new show,
+            // and its row is updated in place so that episode keeps its progress.)
+            val allShows = podcastDao.getAllPodcastsIncludingUnsubscribedSync().filterNot { it.isSuggestionOnly }
             val candidates = allShows.map { com.eagertolisten.app.data.model.ShowMatcher.Candidate(it.id, it.feedUrl, it.podcastGuid) }
-            val existing = podcastDao.getPodcastByIdSync(normalizedUrl) ?: podcastDao.getPodcastByFeedUrlSync(normalizedUrl)
+            val existing = allShows.firstOrNull { it.id == normalizedUrl } ?: allShows.firstOrNull { it.feedUrl == normalizedUrl }
                 ?: com.eagertolisten.app.data.model.ShowMatcher.findMatch(candidates, normalizedUrl)?.let { c -> allShows.firstOrNull { it.id == c.id } }
             if (existing != null) {
                 // If it was soft-unsubscribed, reactivate it while preserving history and settings (I2 & I3)
@@ -244,7 +261,7 @@ class PodcastRepository(context: Context) {
         }
         val feedUrl = com.eagertolisten.app.data.model.FeedUrl.normalize(url).ifBlank { url }
         val parsed = feedParser.parse(bytes.inputStream(), feedUrl, podcastId = feedUrl)
-        val allShows = podcastDao.getAllPodcastsIncludingUnsubscribedSync()
+        val allShows = podcastDao.getAllPodcastsIncludingUnsubscribedSync().filterNot { it.isSuggestionOnly }
         val candidates = allShows.map { com.eagertolisten.app.data.model.ShowMatcher.Candidate(it.id, it.feedUrl, it.podcastGuid) }
         val existing = (com.eagertolisten.app.data.model.ShowMatcher.findMatch(candidates, feedUrl)
             ?: com.eagertolisten.app.data.model.ShowMatcher.findMatch(candidates, "", parsed.podcast.podcastGuid))
@@ -728,7 +745,9 @@ class PodcastRepository(context: Context) {
             )
         }
 
-        val podcastIds = podcasts.map { it.id }
+        // Suggested episodes only enter through "Play next" or by playing them, never by themselves:
+        // their shows aren't in engineFeeds.
+        val podcastIds = podcasts.map { it.id } + podcastDao.getSuggestionOnlyIds()
         val eligibleProjections = episodeDao.getEligibleEpisodesForQueueSync(podcastIds)
         val engineEpisodes = eligibleProjections.map { ep ->
             EngineEpisode(
@@ -1005,6 +1024,17 @@ class PodcastRepository(context: Context) {
 
     suspend fun updatePodcastSpeed(podcastId: String, speed: Float) = withContext(Dispatchers.IO) {
         podcastDao.updatePodcastSpeed(podcastId, speed, System.currentTimeMillis())
+    }
+
+    /**
+     * Makes a suggested episode playable without following its show. [show] is stored as "never
+     * followed" (see NEVER_FOLLOWED) unless it is already here, in which case it is left alone.
+     */
+    suspend fun saveSuggestedEpisode(show: Podcast, episode: Episode) = withContext(Dispatchers.IO) {
+        db.withTransaction {
+            podcastDao.insertPodcastIgnore(asSuggestionOnly(show))
+            episodeDao.insertEpisodes(listOf(episode))
+        }
     }
 
     suspend fun permanentlyDeleteRemovedPodcasts() = withContext(Dispatchers.IO) {

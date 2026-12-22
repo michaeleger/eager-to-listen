@@ -387,24 +387,28 @@ fun SettingsScreen(
                         )
                     }
 
-                    Row(
-                        modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.SpaceBetween,
-                        verticalAlignment = Alignment.CenterVertically
-                    ) {
-                        Column(modifier = Modifier.weight(1f)) {
-                            Text("Teach my suggestion feed as I listen", style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold), color = TextPrimary)
-                            Text(
-                                "Tells it when you finish one of its episodes or leave early. Only for a suggestion feed you have already rated with 👍 or 👎.",
-                                style = MaterialTheme.typography.bodySmall,
-                                color = TextSecondary
+                    // Only means something to people with a suggestion feed, so it stays out of everyone else's way
+                    val hasSuggestionFeed = remember { com.eagertolisten.app.data.rating.RatingSender.hasRatedAny(context) }
+                    if (hasSuggestionFeed || playerSettings.shareSuggestionProgress) {
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.SpaceBetween,
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            Column(modifier = Modifier.weight(1f)) {
+                                Text("Teach my suggestion feed as I listen", style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold), color = TextPrimary)
+                                Text(
+                                    "Tells it when you finish one of its episodes or leave early. Only for a suggestion feed you have already rated with 👍 or 👎.",
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = TextSecondary
+                                )
+                            }
+                            Switch(
+                                checked = playerSettings.shareSuggestionProgress,
+                                onCheckedChange = { PlayerSettings.setShareSuggestionProgress(it) },
+                                colors = SwitchDefaults.colors(checkedThumbColor = BurntOrange, checkedTrackColor = BurntOrange.copy(alpha = 0.4f))
                             )
                         }
-                        Switch(
-                            checked = playerSettings.shareSuggestionProgress,
-                            onCheckedChange = { PlayerSettings.setShareSuggestionProgress(it) },
-                            colors = SwitchDefaults.colors(checkedThumbColor = BurntOrange, checkedTrackColor = BurntOrange.copy(alpha = 0.4f))
-                        )
                     }
                 }
             }

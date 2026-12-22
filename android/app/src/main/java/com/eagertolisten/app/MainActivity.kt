@@ -68,6 +68,8 @@ import com.eagertolisten.app.ui.theme.TextPrimary
 import com.eagertolisten.app.ui.viewmodel.FeedViewModel
 import com.eagertolisten.app.ui.viewmodel.PlayerViewModel
 import com.eagertolisten.app.ui.viewmodel.QueueViewModel
+import com.eagertolisten.app.ui.viewmodel.SuggestionViewModel
+import com.eagertolisten.app.data.model.isSuggestionOnly
 
 enum class NavigationTab(val title: String, val icon: ImageVector) {
     QUEUE("Queue", Icons.Default.FormatListBulleted),
@@ -100,6 +102,7 @@ class MainActivity : ComponentActivity() {
                 val playerViewModel: PlayerViewModel = viewModel()
                 val queueViewModel: QueueViewModel = viewModel()
                 val feedViewModel: FeedViewModel = viewModel()
+                val suggestionViewModel: SuggestionViewModel = viewModel()
                 val syncManager = remember { SyncManager(this@MainActivity) }
 
                 val playbackState by playerViewModel.playbackState.collectAsState()
@@ -254,7 +257,11 @@ class MainActivity : ComponentActivity() {
                                         onNavigateToDiscover = { selectedTab = 2 }
                                     )
                                     2 -> DiscoverScreen(
-                                        feedViewModel = feedViewModel
+                                        feedViewModel = feedViewModel,
+                                        suggestionViewModel = suggestionViewModel,
+                                        onPlayEpisode = { ep ->
+                                            playerViewModel.playEpisode(ep, ep.podcastId)
+                                        }
                                     )
                                     3 -> SettingsScreen(syncManager = syncManager)
                                 }
@@ -284,8 +291,13 @@ class MainActivity : ComponentActivity() {
                                 onOpenPodcast = currentPodcast?.let { podcast ->
                                     {
                                         playerViewModel.setExpanded(false)
-                                        selectedTab = NavigationTab.SUBSCRIPTIONS.ordinal
-                                        feedViewModel.selectPodcast(podcast)
+                                        if (podcast.isSuggestionOnly) {
+                                            // Not one of their shows: offer to follow it instead
+                                            feedViewModel.openAddShow(podcast.feedUrl)
+                                        } else {
+                                            selectedTab = NavigationTab.SUBSCRIPTIONS.ordinal
+                                            feedViewModel.selectPodcast(podcast)
+                                        }
                                     }
                                 },
                                 onDismiss = { playerViewModel.setExpanded(false) }

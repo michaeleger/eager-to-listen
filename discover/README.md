@@ -4,6 +4,11 @@ One podcast episode at a time, picked for you, in a private RSS feed that learns
 runs free in your own Google account: one Apps Script file and one private Google Sheet. No server, no
 API key, no app required.
 
+**Using Eager to Listen on Android?** From 0.9.5 the app does this by itself (Discover → Picked for you), with
+nothing to set up. This feed is for other podcast apps, and for tuning the topics and shows by hand. The two
+don't share what they learn. The app has its own copy of the engine, in Kotlin; `test/vectors.test.js`
+keeps the two giving the same answers.
+
 ## Set it up (about 10 minutes)
 
 1. Copy `profile.example.js` to `profile.private.js` (git ignores it), make it yours, and run

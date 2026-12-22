@@ -10,6 +10,7 @@ import com.eagertolisten.app.data.model.InspirationClip
 import com.eagertolisten.app.data.model.PendingRemoteEpisode
 import com.eagertolisten.app.data.model.Podcast
 import com.eagertolisten.app.data.model.QueueItem
+import com.eagertolisten.app.data.model.isSuggestionOnly
 import org.json.JSONArray
 import org.json.JSONObject
 
@@ -295,10 +296,16 @@ object SyncSerializer {
         deviceId: String,
         writtenAt: Long = System.currentTimeMillis()
     ): JSONObject {
-        // Local folder shows point at files on this device only, so they stay out of Drive sync.
-        val podcasts = ops.getAllPodcastsIncludingUnsubscribed().filterNot { com.eagertolisten.app.data.local.LocalFolderFormat.isLocalFeed(it.id) }
-        val episodes = ops.getEpisodesForSync().filterNot { com.eagertolisten.app.data.local.LocalFolderFormat.isLocalFeed(it.podcastId) }
-        val manualQueue = ops.getPinnedItems().filterNot { com.eagertolisten.app.data.local.LocalFolderFormat.isLocalFeed(it.podcastId) }
+        // Local folder shows point at files on this device only, so they stay out of Drive sync. So do shows
+        // that are only here for a suggested episode: other devices would take them for removed shows.
+        // (A bookmark made in one does sync: it carries everything it needs.)
+        val (suggestionOnly, podcasts) = ops.getAllPodcastsIncludingUnsubscribed()
+            .filterNot { com.eagertolisten.app.data.local.LocalFolderFormat.isLocalFeed(it.id) }
+            .partition { it.isSuggestionOnly }
+        val suggestionOnlyIds = suggestionOnly.mapTo(HashSet()) { it.id }
+        val staysHere = { podcastId: String -> com.eagertolisten.app.data.local.LocalFolderFormat.isLocalFeed(podcastId) || podcastId in suggestionOnlyIds }
+        val episodes = ops.getEpisodesForSync().filterNot { staysHere(it.podcastId) }
+        val manualQueue = ops.getPinnedItems().filterNot { staysHere(it.podcastId) }
         val inspirations = ops.getAllInspirations().filterNot { com.eagertolisten.app.data.local.LocalFolderFormat.isLocalFeed(it.podcastId) }
         val unpins = UnpinRules.prune(ops.getUnpins(), writtenAt)
             .filterKeys { !com.eagertolisten.app.data.local.LocalFolderFormat.isLocalFeed(it.substringBefore("::")) }
