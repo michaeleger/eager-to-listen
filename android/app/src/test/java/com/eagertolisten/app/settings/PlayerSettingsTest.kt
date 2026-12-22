@@ -15,6 +15,8 @@ class PlayerSettingsTest {
         // Steering wheel / headset Next & Previous jump by default (the 0.9.1 regression fix).
         assertEquals(RemoteButtonAction.JUMP, defaults.remoteButtonAction)
         assertEquals(true, defaults.showBookmarkButton)
+        // The privacy policy promises this stays off until the listener turns it on.
+        assertEquals(false, defaults.shareSuggestionProgress)
     }
 
     @Test

@@ -7,6 +7,7 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.windowInsetsPadding
@@ -15,6 +16,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.sizeIn
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -97,6 +99,7 @@ import androidx.compose.material3.OutlinedButton
 import androidx.compose.ui.platform.LocalContext
 import com.eagertolisten.app.data.model.Podcast
 import com.eagertolisten.app.data.model.PodcastValue
+import com.eagertolisten.app.data.rating.RatingLink
 import com.eagertolisten.app.ui.components.BoostSheet
 import com.eagertolisten.app.data.model.Episode
 import androidx.compose.foundation.lazy.itemsIndexed
@@ -128,6 +131,8 @@ fun PlayerSheet(
     val podcastValue = remember(effectiveValueJson) {
         if (com.eagertolisten.app.FeatureFlags.V4V_BOOST) PodcastValue.fromJson(effectiveValueJson) else null
     }
+    // Only episodes from a suggestion feed carry a rating link; everything else shows no extra buttons.
+    val ratingLink = remember(episode.description) { RatingLink.find(episode.description) }
     var showBoostSheet by remember { mutableStateOf(false) }
 
     var selectedTab by remember { mutableIntStateOf(0) }
@@ -275,140 +280,152 @@ fun PlayerSheet(
                                 .crossfade(true)
                                 .build()
                         }
-                        AsyncImage(
-                            model = playerArtRequest,
-                            contentDescription = null,
-                            modifier = Modifier
-                                .size(240.dp)
-                                .clip(RoundedCornerShape(20.dp)),
-                            contentScale = ContentScale.Crop
-                        )
+                        // Takes whatever the controls below leave free. The artwork shrinks first, so the
+                        // play button stays on screen on small phones.
+                        Column(
+                            modifier = Modifier.fillMaxWidth().weight(1f),
+                            horizontalAlignment = Alignment.CenterHorizontally
+                        ) {
+                            AsyncImage(
+                                model = playerArtRequest,
+                                contentDescription = null,
+                                modifier = Modifier
+                                    .weight(1f, fill = false)
+                                    .sizeIn(maxWidth = 240.dp, maxHeight = 240.dp)
+                                    .aspectRatio(1f)
+                                    .clip(RoundedCornerShape(20.dp)),
+                                contentScale = ContentScale.Crop
+                            )
 
-                        Spacer(modifier = Modifier.height(20.dp))
+                            Spacer(modifier = Modifier.height(20.dp))
 
-                        // Live Stream Indicator & Title
-                        if (episode.isLive || playbackState.isLive) {
-                            Surface(
-                                shape = RoundedCornerShape(6.dp),
-                                color = Priority1Color,
-                                modifier = Modifier.padding(bottom = 6.dp)
-                            ) {
-                                Text(
-                                    text = "● LIVE STREAM",
-                                    color = androidx.compose.ui.graphics.Color.White,
-                                    style = MaterialTheme.typography.labelSmall.copy(
-                                        fontWeight = FontWeight.ExtraBold,
-                                        fontSize = 11.sp
-                                    ),
-                                    modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp)
-                                )
-                            }
-                        } else if (episode.isDownloaded) {
-                            Surface(
-                                shape = RoundedCornerShape(6.dp),
-                                color = ForestGreenElevated,
-                                modifier = Modifier.padding(bottom = 6.dp)
-                            ) {
-                                Row(
-                                    verticalAlignment = Alignment.CenterVertically,
-                                    modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp)
+                            // Live Stream Indicator & Title
+                            if (episode.isLive || playbackState.isLive) {
+                                Surface(
+                                    shape = RoundedCornerShape(6.dp),
+                                    color = Priority1Color,
+                                    modifier = Modifier.padding(bottom = 6.dp)
                                 ) {
-                                    Icon(
-                                        imageVector = Icons.Default.CheckCircle,
-                                        contentDescription = "Downloaded",
-                                        tint = BurntOrange,
-                                        modifier = Modifier.size(12.dp)
-                                    )
-                                    Spacer(modifier = Modifier.width(4.dp))
                                     Text(
-                                        text = "DOWNLOADED FOR OFFLINE PLAY",
-                                        color = BurntOrange,
+                                        text = "● LIVE STREAM",
+                                        color = androidx.compose.ui.graphics.Color.White,
                                         style = MaterialTheme.typography.labelSmall.copy(
-                                            fontWeight = FontWeight.Bold,
-                                            fontSize = 10.sp
-                                        )
+                                            fontWeight = FontWeight.ExtraBold,
+                                            fontSize = 11.sp
+                                        ),
+                                        modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp)
                                     )
                                 }
-                            }
-                        }
-
-                        // Episode Title & Podcast Title
-                        Text(
-                            text = episode.title,
-                            style = MaterialTheme.typography.titleMedium.copy(
-                                fontWeight = FontWeight.Bold,
-                                fontSize = 17.sp
-                            ),
-                            color = TextPrimary,
-                            maxLines = 2,
-                            textAlign = TextAlign.Center,
-                            overflow = TextOverflow.Ellipsis
-                        )
-
-                        Spacer(modifier = Modifier.height(6.dp))
-
-                        // Tap the show name to close the player and open this show's page in Podcasts
-                        Text(
-                            text = if (onOpenPodcast != null) "${episode.podcastTitle}  ›" else episode.podcastTitle,
-                            style = MaterialTheme.typography.bodyMedium,
-                            color = BurntOrange,
-                            maxLines = 1,
-                            textAlign = TextAlign.Center,
-                            overflow = TextOverflow.Ellipsis,
-                            modifier = if (onOpenPodcast != null) {
-                                Modifier
-                                    .clip(RoundedCornerShape(6.dp))
-                                    .clickable { onOpenPodcast() }
-                                    .padding(horizontal = 8.dp, vertical = 4.dp)
-                            } else Modifier
-                        )
-
-                        if (!effectiveFundingUrl.isNullOrBlank() || podcastValue != null) {
-                            Spacer(modifier = Modifier.height(10.dp))
-                            Row(
-                                horizontalArrangement = Arrangement.spacedBy(10.dp, Alignment.CenterHorizontally),
-                                verticalAlignment = Alignment.CenterVertically
-                            ) {
-                                // Support (plain donate link) is the filled, primary button; Boost is secondary.
-                                if (!effectiveFundingUrl.isNullOrBlank()) {
-                                    Button(
-                                        onClick = { openSupportUrl(context, effectiveFundingUrl) },
-                                        colors = ButtonDefaults.buttonColors(containerColor = BurntOrange),
-                                        shape = RoundedCornerShape(20.dp),
-                                        contentPadding = androidx.compose.foundation.layout.PaddingValues(horizontal = 16.dp, vertical = 8.dp)
+                            } else if (episode.isDownloaded) {
+                                Surface(
+                                    shape = RoundedCornerShape(6.dp),
+                                    color = ForestGreenElevated,
+                                    modifier = Modifier.padding(bottom = 6.dp)
+                                ) {
+                                    Row(
+                                        verticalAlignment = Alignment.CenterVertically,
+                                        modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp)
                                     ) {
                                         Icon(
-                                            imageVector = Icons.Default.Favorite,
-                                            contentDescription = null,
-                                            tint = TextPrimary,
-                                            modifier = Modifier.size(16.dp)
-                                        )
-                                        Spacer(modifier = Modifier.width(6.dp))
-                                        Text("Support Show", fontSize = 13.sp, fontWeight = FontWeight.Bold, color = TextPrimary)
-                                    }
-                                }
-
-                                if (podcastValue != null) {
-                                    OutlinedButton(
-                                        onClick = { showBoostSheet = true },
-                                        colors = ButtonDefaults.outlinedButtonColors(contentColor = BurntOrange),
-                                        shape = RoundedCornerShape(20.dp),
-                                        contentPadding = androidx.compose.foundation.layout.PaddingValues(horizontal = 16.dp, vertical = 8.dp)
-                                    ) {
-                                        Icon(
-                                            imageVector = Icons.Default.ElectricBolt,
-                                            contentDescription = null,
+                                            imageVector = Icons.Default.CheckCircle,
+                                            contentDescription = "Downloaded",
                                             tint = BurntOrange,
-                                            modifier = Modifier.size(16.dp)
+                                            modifier = Modifier.size(12.dp)
                                         )
-                                        Spacer(modifier = Modifier.width(6.dp))
-                                        Text("Boost", fontSize = 13.sp, fontWeight = FontWeight.Bold)
+                                        Spacer(modifier = Modifier.width(4.dp))
+                                        Text(
+                                            text = "DOWNLOADED FOR OFFLINE PLAY",
+                                            color = BurntOrange,
+                                            style = MaterialTheme.typography.labelSmall.copy(
+                                                fontWeight = FontWeight.Bold,
+                                                fontSize = 10.sp
+                                            )
+                                        )
                                     }
                                 }
                             }
-                        }
 
-                        Spacer(modifier = Modifier.weight(1f))
+                            // Episode Title & Podcast Title
+                            Text(
+                                text = episode.title,
+                                style = MaterialTheme.typography.titleMedium.copy(
+                                    fontWeight = FontWeight.Bold,
+                                    fontSize = 17.sp
+                                ),
+                                color = TextPrimary,
+                                maxLines = 2,
+                                textAlign = TextAlign.Center,
+                                overflow = TextOverflow.Ellipsis
+                            )
+
+                            Spacer(modifier = Modifier.height(6.dp))
+
+                            // Tap the show name to close the player and open this show's page in Podcasts
+                            Text(
+                                text = if (onOpenPodcast != null) "${episode.podcastTitle}  ›" else episode.podcastTitle,
+                                style = MaterialTheme.typography.bodyMedium,
+                                color = BurntOrange,
+                                maxLines = 1,
+                                textAlign = TextAlign.Center,
+                                overflow = TextOverflow.Ellipsis,
+                                modifier = if (onOpenPodcast != null) {
+                                    Modifier
+                                        .clip(RoundedCornerShape(6.dp))
+                                        .clickable { onOpenPodcast() }
+                                        .padding(horizontal = 8.dp, vertical = 4.dp)
+                                } else Modifier
+                            )
+
+                            if (!effectiveFundingUrl.isNullOrBlank() || podcastValue != null) {
+                                Spacer(modifier = Modifier.height(10.dp))
+                                Row(
+                                    horizontalArrangement = Arrangement.spacedBy(10.dp, Alignment.CenterHorizontally),
+                                    verticalAlignment = Alignment.CenterVertically
+                                ) {
+                                    // Support (plain donate link) is the filled, primary button; Boost is secondary.
+                                    if (!effectiveFundingUrl.isNullOrBlank()) {
+                                        Button(
+                                            onClick = { openSupportUrl(context, effectiveFundingUrl) },
+                                            colors = ButtonDefaults.buttonColors(containerColor = BurntOrange),
+                                            shape = RoundedCornerShape(20.dp),
+                                            contentPadding = androidx.compose.foundation.layout.PaddingValues(horizontal = 16.dp, vertical = 8.dp)
+                                        ) {
+                                            Icon(
+                                                imageVector = Icons.Default.Favorite,
+                                                contentDescription = null,
+                                                tint = TextPrimary,
+                                                modifier = Modifier.size(16.dp)
+                                            )
+                                            Spacer(modifier = Modifier.width(6.dp))
+                                            Text("Support Show", fontSize = 13.sp, fontWeight = FontWeight.Bold, color = TextPrimary)
+                                        }
+                                    }
+
+                                    if (podcastValue != null) {
+                                        OutlinedButton(
+                                            onClick = { showBoostSheet = true },
+                                            colors = ButtonDefaults.outlinedButtonColors(contentColor = BurntOrange),
+                                            shape = RoundedCornerShape(20.dp),
+                                            contentPadding = androidx.compose.foundation.layout.PaddingValues(horizontal = 16.dp, vertical = 8.dp)
+                                        ) {
+                                            Icon(
+                                                imageVector = Icons.Default.ElectricBolt,
+                                                contentDescription = null,
+                                                tint = BurntOrange,
+                                                modifier = Modifier.size(16.dp)
+                                            )
+                                            Spacer(modifier = Modifier.width(6.dp))
+                                            Text("Boost", fontSize = 13.sp, fontWeight = FontWeight.Bold)
+                                        }
+                                    }
+                                }
+                            }
+
+                            ratingLink?.let {
+                                Spacer(modifier = Modifier.height(8.dp))
+                                SuggestionRating(it)
+                            }
+                        }
 
                         // Scrubber Slider
                         val sliderValue = if (duration > 0) {

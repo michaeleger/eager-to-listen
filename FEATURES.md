@@ -86,6 +86,10 @@
 - **Universal Creator Support (`<podcast:funding>`)**:
   - Native display for Patreon, PayPal, Stripe, and Buy Me a Coffee links.
   - Custom donation URL override for independent podcasters.
+- **Eager to Discover Suggestion Feed (`/discover`)** *(unreleased)*:
+  - A private RSS feed that suggests one episode at a time and learns from ratings, run in the listener's own Google account.
+  - 👍 / 👎 in the player for its episodes, with an optional reason (topic, show, length), queued by WorkManager while offline.
+  - Optional finished / left-early reports, off by default and only to a suggestion feed the listener has already rated.
 
 ---
 

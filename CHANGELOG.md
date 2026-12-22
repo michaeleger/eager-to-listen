@@ -5,6 +5,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ---
 
+## [Unreleased]
+
+### 🧭 Eager to Discover: a suggestion feed that learns
+- **New companion tool in [`/discover`](./discover/README.md):** a private RSS feed that suggests one episode at a time and learns from your ratings. It runs in your own Google account and works with any podcast app.
+- **Android: 👍 / 👎 in the player** for episodes from a suggestion feed, with an optional "What was off?" (topic, show or length). Ratings given offline are sent later. Every other episode looks the same as before.
+- **Optional: Teach my suggestion feed as I listen** (Settings, off by default) reports when you finish one of its episodes or leave early, and only to a suggestion feed you have already rated yourself.
+
+### 🐛 Fixed
+- **Android: play controls no longer fall off the bottom of the player on small phones.** The artwork now shrinks to fit.
+
+---
+
 ## [0.9.4-alpha] - 2026-11-25 (Build 13)
 
 **Note on version numbers:** `0.9.3-alpha` (Build 12) was an internal test build and was **skipped publicly** — this release goes directly from **`0.9.2-alpha` (Build 11)** to **`0.9.4-alpha` (Build 13)** and includes all of `0.9.3`'s playback and Android Auto recovery improvements.

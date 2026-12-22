@@ -21,7 +21,9 @@ data class PlayerSettingsState(
     val seekBackSeconds: Int = PlayerSettings.DEFAULT_SEEK_BACK_SECONDS,
     val seekForwardSeconds: Int = PlayerSettings.DEFAULT_SEEK_FORWARD_SECONDS,
     val remoteButtonAction: RemoteButtonAction = RemoteButtonAction.JUMP,
-    val showBookmarkButton: Boolean = true
+    val showBookmarkButton: Boolean = true,
+    /** Tell a suggestion feed when its episode was finished or left early. Off unless asked for. */
+    val shareSuggestionProgress: Boolean = false
 ) {
     val seekBackMs: Long get() = seekBackSeconds * 1000L
     val seekForwardMs: Long get() = seekForwardSeconds * 1000L
@@ -38,6 +40,7 @@ object PlayerSettings {
     const val PREF_SEEK_FORWARD_SECONDS = "player_seek_forward_seconds"
     const val PREF_REMOTE_BUTTON_ACTION = "player_remote_next_prev_action"
     const val PREF_SHOW_BOOKMARK_BUTTON = "player_show_bookmark_button"
+    const val PREF_SHARE_SUGGESTION_PROGRESS = "player_share_suggestion_progress"
 
     const val DEFAULT_SEEK_BACK_SECONDS = 15
     const val DEFAULT_SEEK_FORWARD_SECONDS = 90
@@ -59,7 +62,8 @@ object PlayerSettings {
                 seekBackSeconds = sanitizeSeconds(p.getInt(PREF_SEEK_BACK_SECONDS, DEFAULT_SEEK_BACK_SECONDS), DEFAULT_SEEK_BACK_SECONDS),
                 seekForwardSeconds = sanitizeSeconds(p.getInt(PREF_SEEK_FORWARD_SECONDS, DEFAULT_SEEK_FORWARD_SECONDS), DEFAULT_SEEK_FORWARD_SECONDS),
                 remoteButtonAction = parseRemoteAction(p.getString(PREF_REMOTE_BUTTON_ACTION, null)),
-                showBookmarkButton = p.getBoolean(PREF_SHOW_BOOKMARK_BUTTON, true)
+                showBookmarkButton = p.getBoolean(PREF_SHOW_BOOKMARK_BUTTON, true),
+                shareSuggestionProgress = p.getBoolean(PREF_SHARE_SUGGESTION_PROGRESS, false)
             )
             prefs = p
         }
@@ -87,6 +91,11 @@ object PlayerSettings {
     fun setShowBookmarkButton(show: Boolean) {
         _state.value = _state.value.copy(showBookmarkButton = show)
         prefs?.edit()?.putBoolean(PREF_SHOW_BOOKMARK_BUTTON, show)?.apply()
+    }
+
+    fun setShareSuggestionProgress(share: Boolean) {
+        _state.value = _state.value.copy(shareSuggestionProgress = share)
+        prefs?.edit()?.putBoolean(PREF_SHARE_SUGGESTION_PROGRESS, share)?.apply()
     }
 
     /** Only the offered choices are accepted; anything else falls back to the default. */

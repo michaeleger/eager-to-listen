@@ -1,0 +1,12 @@
+{
+  "name": "eager-to-discover",
+  "private": true,
+  "version": "0.1.0",
+  "license": "GPL-3.0-only",
+  "type": "module",
+  "description": "One podcast pick at a time, in a private feed that learns from your ratings.",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "build": "node build.mjs"
+  }
+}

@@ -39,6 +39,7 @@ import com.eagertolisten.app.data.EagerDatabase
 import com.eagertolisten.app.data.model.Episode
 import com.eagertolisten.app.data.model.InspirationClip
 import com.eagertolisten.app.data.model.Podcast
+import com.eagertolisten.app.data.rating.RatingSender
 import com.eagertolisten.app.data.repository.PodcastRepository
 import com.eagertolisten.app.settings.PlayerSettings
 import com.eagertolisten.app.settings.RemoteButtonAction
@@ -1173,6 +1174,7 @@ class PlaybackService : MediaLibraryService() {
     private fun onEpisodeFinished(episodeId: String) {
         EagerApp.instance.appScope.launch(Dispatchers.IO) {
             repository.markEpisodeFinished(episodeId)
+            reportSuggestionProgress(episodeId, null)
             try {
                 val syncMgr = com.eagertolisten.app.data.sync.SyncManager(applicationContext)
                 if (syncMgr.state.value.folderUri != null && syncMgr.state.value.autoSyncEnabled) {
@@ -1193,6 +1195,16 @@ class PlaybackService : MediaLibraryService() {
         val posSec = (positionMs / 1000L).coerceAtLeast(0L)
         EagerApp.instance.appScope.launch(Dispatchers.IO) {
             repository.markEpisodeSkipped(episodeId, posSec)
+            reportSuggestionProgress(episodeId, posSec)
+        }
+    }
+
+    /** Off by default, and a no-op for every episode that isn't from a suggestion feed. */
+    private suspend fun reportSuggestionProgress(episodeId: String, positionSeconds: Long?) {
+        try {
+            RatingSender.reportProgress(applicationContext, database.episodeDao().getEpisodeByIdSync(episodeId), positionSeconds)
+        } catch (e: Exception) {
+            Log.w("PlaybackService", "Suggestion progress not queued: ${e.message}")
         }
     }
 
@@ -1202,6 +1214,7 @@ class PlaybackService : MediaLibraryService() {
             // Through the repository so an episode already marked played (e.g. left in its last 2%)
             // is never flipped back to unplayed (invariant I2). The raw DAO write didn't check.
             repository.updatePlaybackProgress(episodeId, posSec, isCompleted = false)
+            reportSuggestionProgress(episodeId, posSec)
         }
     }
 
