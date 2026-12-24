@@ -1,0 +1,2133 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-23T07:40:56Z",
+  "source": {
+    "name": "Podcast Robot MCP",
+    "endpoint": "https://podcastindexrobot.com/mcp",
+    "serverInfo": {
+      "name": "Podcast Robot",
+      "title": "Podcast Robot - Podcast Index: discovery, serendipity, clips, what's new",
+      "version": "0.1.0",
+      "websiteUrl": "https://podcastindexrobot.com"
+    },
+    "toolCount": 29,
+    "note": "Real podcast metadata seeded via stateless MCP JSON-RPC calls. No API key used."
+  },
+  "stats": {
+    "showCount": 19,
+    "episodeCount": 57,
+    "showsWithFunding": 6,
+    "showsWithValue": 6,
+    "podrollEdgeCount": 24
+  },
+  "shows": [
+    {
+      "feedId": 920666,
+      "podcastGuid": "917393e3-1b1e-5cef-ace4-edaa54e1f810",
+      "title": "Podcasting 2.0",
+      "author": "Podcast Index LLC",
+      "feedUrl": "https://feeds.podcastindex.org/pc20.xml",
+      "link": "http://podcastindex.org",
+      "description": "The Podcast Index presents Podcasting 2.0 - Upgrading Podcasting",
+      "image": "https://noagendaassets.com/enc/1684513486.722_pcifeedimage.png",
+      "language": "en",
+      "medium": "podcast",
+      "categories": [
+        "News",
+        "Politics",
+        "Technology"
+      ],
+      "episodeCount": 213,
+      "newestEpisode": "",
+      "popularity": 81,
+      "funding": {
+        "url": "https://paypal.me/podcastindex",
+        "message": "Value 4 Value"
+      },
+      "hasValue": true,
+      "persons": [
+        {
+          "name": "Adam Curry",
+          "role": "host"
+        },
+        {
+          "name": "Dave Jones",
+          "role": "host"
+        }
+      ],
+      "recommendsFeedIds": [
+        41504,
+        205878,
+        540927,
+        788603,
+        1333070,
+        6524027,
+        6813728,
+        7053501
+      ],
+      "recommendedByFeedIds": [
+        41504,
+        205878,
+        220972,
+        434322,
+        480983,
+        540927,
+        624721
+      ],
+      "open": {
+        "universal": "https://podcastindexrobot.com/open/920666",
+        "podcastindex": "https://podcastindex.org/podcast/920666"
+      },
+      "sourceTags": [
+        "seed",
+        "podroll-from:41504",
+        "recommends:41504"
+      ],
+      "podrollCount": 8
+    },
+    {
+      "feedId": 41504,
+      "podcastGuid": "856cd618-7f34-57ea-9b84-3600f1f65e7f",
+      "title": "No Agenda Show",
+      "author": "Adam Curry & John C. Dvorak",
+      "feedUrl": "https://feeds.noagendaassets.com/noagenda.xml",
+      "link": "http://noagendashow.net",
+      "description": "A show about politics with No Agenda, by Adam Curry and John C. Dvorak",
+      "image": "https://noagendaassets.com/enc/1793324563.294_na-1916-art-feed.jpg",
+      "language": "en",
+      "medium": "podcast",
+      "categories": [
+        "Comedy",
+        "News",
+        "Politics"
+      ],
+      "episodeCount": 250,
+      "newestEpisode": "",
+      "popularity": 42,
+      "funding": {
+        "url": "https://noagendadonations.com",
+        "message": "Support the Show!"
+      },
+      "hasValue": true,
+      "persons": [],
+      "recommendsFeedIds": [
+        650774,
+        920666,
+        4533035,
+        6524027
+      ],
+      "recommendedByFeedIds": [
+        480983,
+        901876,
+        920666,
+        924764,
+        946122,
+        1370301,
+        4033098
+      ],
+      "open": {
+        "universal": "https://podcastindexrobot.com/open/41504",
+        "podcastindex": "https://podcastindex.org/podcast/41504"
+      },
+      "sourceTags": [
+        "seed",
+        "podroll-from:920666",
+        "recommends:920666"
+      ],
+      "podrollCount": 4
+    },
+    {
+      "feedId": 1333070,
+      "podcastGuid": "396d9ae0-da7e-5557-b894-b606231fa3ea",
+      "title": "Podnews Weekly Review",
+      "author": "James Cridland and Sam Sethi",
+      "feedUrl": "https://rss.buzzsprout.com/1538779.rss",
+      "link": "",
+      "description": "",
+      "image": "https://storage.buzzsprout.com/1nm8yav9rj5urq87ut1qcuhogwjb?.jpg",
+      "language": "en",
+      "medium": "podcast",
+      "categories": [],
+      "episodeCount": 0,
+      "newestEpisode": "",
+      "popularity": 38,
+      "funding": {
+        "url": "https://www.buzzsprout.com/1538779/support",
+        "message": "Support this Podcast"
+      },
+      "hasValue": true,
+      "persons": [
+        {
+          "name": "James Cridland",
+          "role": "host"
+        },
+        {
+          "name": "Sam Sethi",
+          "role": "host"
+        }
+      ],
+      "recommendsFeedIds": [],
+      "recommendedByFeedIds": [
+        920666
+      ],
+      "open": {
+        "universal": "https://podcastindexrobot.com/open/1333070",
+        "podcastindex": "https://podcastindex.org/podcast/1333070"
+      },
+      "sourceTags": [
+        "podroll-from:920666"
+      ],
+      "podrollCount": 9
+    },
+    {
+      "feedId": 428672,
+      "podcastGuid": "6e1f1d63-8147-5fdc-a775-c37c81d91e31",
+      "title": "Gay Talk 2.0: An LGBT PodCast",
+      "author": "GayTalk 2.0: An LGBT Podcast",
+      "feedUrl": "https://gaytalk20.com/feed/podcast/",
+      "link": "https://gaytalk20.com/blog-podcast/",
+      "description": "Welcome to GayTalk 2.0. We are close friends gathered around a table with lots to say. Our PodCast is nothing short of funny, witty, informative and with plenty of GAY sassiness. With the microphones on, we only have one rule...\"If it ain't...",
+      "image": "https://gaytalk20.com/wp-content/uploads/powerpress/GayTalk_2.0_-_Apple_Podcast_Logo_-_3000x3000_10.29.2019.jpg",
+      "language": "en-us",
+      "medium": "podcast",
+      "categories": [
+        "Culture",
+        "Fitness",
+        "Health",
+        "News",
+        "Sexuality",
+        "Society"
+      ],
+      "episodeCount": 50,
+      "newestEpisode": "2026-12-22T01:49:52Z",
+      "popularity": 0,
+      "funding": {
+        "url": "https://www.patreon.com/bePatron?u=3589096",
+        "message": "Patreon"
+      },
+      "hasValue": false,
+      "persons": [],
+      "recommendsFeedIds": [],
+      "recommendedByFeedIds": [],
+      "open": {
+        "universal": "https://podcastindexrobot.com/open/428672",
+        "podcastindex": "https://podcastindex.org/podcast/428672"
+      },
+      "sourceTags": [
+        "search:podcasting-2.0"
+      ]
+    },
+    {
+      "feedId": 393502,
+      "podcastGuid": "f2bb6efe-2282-5515-966d-f0116667411a",
+      "title": "Late Night Linux Family All Episodes",
+      "author": "The Late Night Linux Family",
+      "feedUrl": "https://latenightlinux.com/feed/all",
+      "link": "https://latenightlinux.com",
+      "description": "All episodes from Late Night Linux, Linux Dev Time, Linux After Dark, 2.5 Admins, Hybrid Cloud Show, and Ask The Hosts.",
+      "image": "https://latenightlinux.com/wp-content/uploads/2026/01/LNL-all-episodes-4.jpg",
+      "language": "en-us",
+      "medium": "podcast",
+      "categories": [
+        "Technology"
+      ],
+      "episodeCount": 1000,
+      "newestEpisode": "2026-12-21T21:52:50Z",
+      "popularity": 0,
+      "funding": {
+        "url": "https://www.patreon.com/LateNightLinux",
+        "message": ""
+      },
+      "hasValue": false,
+      "persons": [],
+      "recommendsFeedIds": [],
+      "recommendedByFeedIds": [],
+      "open": {
+        "universal": "https://podcastindexrobot.com/open/393502",
+        "podcastindex": "https://podcastindex.org/podcast/393502"
+      },
+      "sourceTags": [
+        "search:linux"
+      ]
+    },
+    {
+      "feedId": 7412645,
+      "podcastGuid": "868fb93b-d3f3-59b6-b34a-fe3987c95987",
+      "title": "Open Source News Elements",
+      "author": "Element.fm",
+      "feedUrl": "https://cdn.element.fm/468db265-34ed-4145-94a7-fc5a234303b8/2a5ee9fc-bb17-4a57-a961-426ec4d59af5/rss.xml",
+      "link": "https://shows.element.fm/show/open-source-news-elements",
+      "description": "Welcome to Open Source News Elements, your essential digest of open-source news, innovations, and insights. Sponsored by ELEMENT.FM, the cutting-edge podcast hosting platform, this podcast keeps you informed about the latest developments i...",
+      "image": "https://cdn.element.fm/468db265-34ed-4145-94a7-fc5a234303b8/2a5ee9fc-bb17-4a57-a961-426ec4d59af5/artwork.png",
+      "language": "en",
+      "medium": "podcast",
+      "categories": [
+        "News"
+      ],
+      "episodeCount": 483,
+      "newestEpisode": "2026-12-22T16:14:09Z",
+      "popularity": 0,
+      "funding": {
+        "url": "https://element.fm",
+        "message": "Amplify Your Voice"
+      },
+      "hasValue": false,
+      "persons": [],
+      "recommendsFeedIds": [],
+      "recommendedByFeedIds": [],
+      "open": {
+        "universal": "https://podcastindexrobot.com/open/7412645",
+        "podcastindex": "https://podcastindex.org/podcast/7412645"
+      },
+      "sourceTags": [
+        "search:open-source"
+      ]
+    },
+    {
+      "feedId": 205878,
+      "podcastGuid": "29cdca4a-32d8-56ba-b48b-09a011c5daa9",
+      "title": "Buzzcast",
+      "author": "Buzzsprout",
+      "feedUrl": "https://rss.buzzsprout.com/231452.rss",
+      "link": "",
+      "description": "",
+      "image": "https://storage.buzzsprout.com/a7454kuyoenv8ca8n86kbvgam73u?.jpg",
+      "language": "en",
+      "medium": "podcast",
+      "categories": [],
+      "episodeCount": 0,
+      "newestEpisode": "",
+      "popularity": 113,
+      "funding": null,
+      "hasValue": false,
+      "persons": [
+        {
+          "name": "Alban Brooke",
+          "role": "host"
+        },
+        {
+          "name": "Jordan Blair",
+          "role": "host"
+        },
+        {
+          "name": "Kevin Finn",
+          "role": "host"
+        }
+      ],
+      "recommendsFeedIds": [
+        920666
+      ],
+      "recommendedByFeedIds": [
+        920666
+      ],
+      "open": {
+        "universal": "https://podcastindexrobot.com/open/205878",
+        "podcastindex": "https://podcastindex.org/podcast/205878"
+      },
+      "sourceTags": [
+        "podroll-from:920666",
+        "recommends:920666",
+        "most_recommended"
+      ],
+      "podrollCount": 11
+    },
+    {
+      "feedId": 540927,
+      "podcastGuid": "ae38e5df-3281-5138-b120-b07cb835cac5",
+      "title": "New Media Show (Audio)",
+      "author": "Rob Greenlee",
+      "feedUrl": "https://newmediashow.com/feed/audio/",
+      "link": "",
+      "description": "",
+      "image": "https://assets.blubrry.com/coverart/orig/20871-1786418352.jpg",
+      "language": "en",
+      "medium": "podcast",
+      "categories": [],
+      "episodeCount": 0,
+      "newestEpisode": "",
+      "popularity": 25,
+      "funding": null,
+      "hasValue": false,
+      "persons": [],
+      "recommendsFeedIds": [
+        920666
+      ],
+      "recommendedByFeedIds": [
+        920666
+      ],
+      "open": {
+        "universal": "https://podcastindexrobot.com/open/540927",
+        "podcastindex": "https://podcastindex.org/podcast/540927"
+      },
+      "sourceTags": [
+        "podroll-from:920666",
+        "recommends:920666"
+      ]
+    },
+    {
+      "feedId": 6524027,
+      "podcastGuid": "6dfbd8e4-f9f3-5ea1-98a1-574134999b3b",
+      "title": "Boostagram Ball",
+      "author": "Adam Curry",
+      "feedUrl": "https://mp3s.nashownotes.com/bballrss.xml",
+      "link": "",
+      "description": "",
+      "image": "https://noagendaassets.com/enc/1690556352.157_bball-show-art-black.png",
+      "language": "en",
+      "medium": "podcast",
+      "categories": [],
+      "episodeCount": 0,
+      "newestEpisode": "",
+      "popularity": 20,
+      "funding": null,
+      "hasValue": true,
+      "persons": [
+        {
+          "name": "Adam Curry",
+          "role": "host"
+        }
+      ],
+      "recommendsFeedIds": [],
+      "recommendedByFeedIds": [
+        41504,
+        920666
+      ],
+      "open": {
+        "universal": "https://podcastindexrobot.com/open/6524027",
+        "podcastindex": "https://podcastindex.org/podcast/6524027"
+      },
+      "sourceTags": [
+        "podroll-from:920666",
+        "podroll-from:41504"
+      ]
+    },
+    {
+      "feedId": 788603,
+      "podcastGuid": "1ebc8445-f337-5150-a82a-48ec3e759e46",
+      "title": "Fall of Civilizations Podcast",
+      "author": "",
+      "feedUrl": "https://anchor.fm/s/101adcf44/podcast/rss",
+      "link": "",
+      "description": "",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/43131353/5bf8fedc5204badc.jpg",
+      "language": "en",
+      "medium": "podcast",
+      "categories": [],
+      "episodeCount": 0,
+      "newestEpisode": "",
+      "popularity": 13,
+      "funding": null,
+      "hasValue": false,
+      "persons": [],
+      "recommendsFeedIds": [],
+      "recommendedByFeedIds": [
+        920666
+      ],
+      "open": {
+        "universal": "https://podcastindexrobot.com/open/788603",
+        "podcastindex": "https://podcastindex.org/podcast/788603"
+      },
+      "sourceTags": [
+        "podroll-from:920666"
+      ]
+    },
+    {
+      "feedId": 4533035,
+      "podcastGuid": "991c5078-9383-5e2f-9845-05cbce8ac4dd",
+      "title": "Curry and The Keeper",
+      "author": "",
+      "feedUrl": "https://feeds.fountain.fm/DjVscbSJe0mY5GP2xcKJ",
+      "link": "",
+      "description": "",
+      "image": "https://feeds.fountain.fm/DjVscbSJe0mY5GP2xcKJ/files/COVER_ART---DEFAULT---c1ec3dd8-4c8c-4a14-ab5c-28d38aec85ed.jpg",
+      "language": "en",
+      "medium": "podcast",
+      "categories": [],
+      "episodeCount": 0,
+      "newestEpisode": "",
+      "popularity": 9,
+      "funding": null,
+      "hasValue": false,
+      "persons": [],
+      "recommendsFeedIds": [],
+      "recommendedByFeedIds": [
+        41504
+      ],
+      "open": {
+        "universal": "https://podcastindexrobot.com/open/4533035",
+        "podcastindex": "https://podcastindex.org/podcast/4533035"
+      },
+      "sourceTags": [
+        "podroll-from:41504"
+      ]
+    },
+    {
+      "feedId": 6813728,
+      "podcastGuid": "55b53584-4219-4fb0-b916-075ce23f714e",
+      "title": "This Week in Bitcoin",
+      "author": "",
+      "feedUrl": "https://feeds.jupiterbroadcasting.com/twib",
+      "link": "",
+      "description": "",
+      "image": "https://feeds.fountain.fm/40huHEEF6JMPGYctMuUI/files/COVER_ART---DEFAULT---a9f70eee-3044-4471-ab5d-7c6a50ce9e7a.jpg",
+      "language": "en",
+      "medium": "podcast",
+      "categories": [],
+      "episodeCount": 0,
+      "newestEpisode": "",
+      "popularity": 6,
+      "funding": null,
+      "hasValue": false,
+      "persons": [],
+      "recommendsFeedIds": [],
+      "recommendedByFeedIds": [
+        920666
+      ],
+      "open": {
+        "universal": "https://podcastindexrobot.com/open/6813728",
+        "podcastindex": "https://podcastindex.org/podcast/6813728"
+      },
+      "sourceTags": [
+        "podroll-from:920666"
+      ]
+    },
+    {
+      "feedId": 7053501,
+      "podcastGuid": "d35a8293-f3dd-4186-959f-e0f1211da2df",
+      "title": "Field Recording podcast by CSB",
+      "author": "",
+      "feedUrl": "https://feeds.redcircle.com/d35a8293-f3dd-4186-959f-e0f1211da2df",
+      "link": "",
+      "description": "",
+      "image": "https://media.redcircle.com/images/2024/10/15/16/9366c925-a44e-48e9-bd67-c2db11bb34c7_csb-pod.jpg",
+      "language": "en",
+      "medium": "podcast",
+      "categories": [],
+      "episodeCount": 0,
+      "newestEpisode": "",
+      "popularity": 1,
+      "funding": null,
+      "hasValue": false,
+      "persons": [],
+      "recommendsFeedIds": [],
+      "recommendedByFeedIds": [
+        920666
+      ],
+      "open": {
+        "universal": "https://podcastindexrobot.com/open/7053501",
+        "podcastindex": "https://podcastindex.org/podcast/7053501"
+      },
+      "sourceTags": [
+        "podroll-from:920666"
+      ]
+    },
+    {
+      "feedId": 7682459,
+      "podcastGuid": "3aa1b723-bced-536b-8ed4-b4a4121c071c",
+      "title": "AI Radar Italia: News Tech e AI",
+      "author": "Easify",
+      "feedUrl": "https://www.spreaker.com/show/6866419/episodes/feed",
+      "link": "https://www.spreaker.com/podcast/ai-radar-italia-news-tech-e-ai--6866419",
+      "description": "Non restare indietro nella rivoluzione dell'IA.AI Radar e il tuo briefing quotidiano essenziale sull'Intelligenza Artificiale.Ogni mattina, in meno di 5 minuti, selezioniamo e spieghiamo le migliori notizie che contano davvero su ChatGPT,...",
+      "image": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/92253306877d549ad65b5c9d17207d8a.jpg",
+      "language": "it",
+      "medium": "podcast",
+      "categories": [
+        "Business",
+        "Education",
+        "Entrepreneurship",
+        "Self Improvement",
+        "Technology"
+      ],
+      "episodeCount": 322,
+      "newestEpisode": "2026-12-23T05:42:32Z",
+      "popularity": 0,
+      "funding": null,
+      "hasValue": false,
+      "persons": [],
+      "recommendsFeedIds": [],
+      "recommendedByFeedIds": [],
+      "open": {
+        "universal": "https://podcastindexrobot.com/open/7682459",
+        "podcastindex": "https://podcastindex.org/podcast/7682459"
+      },
+      "sourceTags": [
+        "search:tech-news"
+      ]
+    },
+    {
+      "feedId": 255177,
+      "podcastGuid": "c40acdf2-9600-5a29-b0a3-63bc290d9df3",
+      "title": "Bitcoin News Alerts | Daily BTC Macro Signal",
+      "author": "Bitcoin News Alerts",
+      "feedUrl": "https://feeds.libsyn.com/587535/rss",
+      "link": "http://bitcoinnewsalerts.net",
+      "description": "The #1 Daily Bitcoin Podcast - News, Macro & Market Analysis Livestreaming 7 days a week on Rumble w/ video. Breaking Bitcoin news. Institutional adoption. U.S. policy. Macro. No altcoins. No BS. Just BTC. 2,500+ episodes and counting....",
+      "image": "https://static.libsyn.com/p/assets/f/8/b/4/f8b4eaa892a593ea16c3140a3186d450/BC_logo2.jpg",
+      "language": "en",
+      "medium": "podcast",
+      "categories": [
+        "Business",
+        "Investing"
+      ],
+      "episodeCount": 1000,
+      "newestEpisode": "2026-12-22T21:52:00Z",
+      "popularity": 0,
+      "funding": null,
+      "hasValue": true,
+      "persons": [],
+      "recommendsFeedIds": [],
+      "recommendedByFeedIds": [],
+      "open": {
+        "universal": "https://podcastindexrobot.com/open/255177",
+        "podcastindex": "https://podcastindex.org/podcast/255177"
+      },
+      "sourceTags": [
+        "search:bitcoin-v4v"
+      ]
+    },
+    {
+      "feedId": 518991,
+      "podcastGuid": "c181c16c-c3d5-578f-9376-e35c057c82f9",
+      "title": "Open Source Security",
+      "author": "Josh Bressers",
+      "feedUrl": "https://opensourcesecuritypodcast.libsyn.com/rss",
+      "link": "https://opensourcesecurity.io/",
+      "description": "Open Source Security is a media project to help showcase and educate on open source security. Our goal is to give the community a platform educate both developers and users on how open source security works. There's a lot of good work happ...",
+      "image": "https://static.libsyn.com/p/assets/3/f/1/a/3f1a5cea3e17863e16c3140a3186d450/OSS-square-podcast-libsyn.png",
+      "language": "en",
+      "medium": "podcast",
+      "categories": [
+        "Technology"
+      ],
+      "episodeCount": 557,
+      "newestEpisode": "2026-12-21T01:00:00Z",
+      "popularity": 0,
+      "funding": null,
+      "hasValue": false,
+      "persons": [],
+      "recommendsFeedIds": [],
+      "recommendedByFeedIds": [],
+      "open": {
+        "universal": "https://podcastindexrobot.com/open/518991",
+        "podcastindex": "https://podcastindex.org/podcast/518991"
+      },
+      "sourceTags": [
+        "search:open-source"
+      ]
+    },
+    {
+      "feedId": 7419584,
+      "podcastGuid": "e0618f9b-60d0-5308-9566-37d00a551ee2",
+      "title": "Stephan's Daily Tech News",
+      "author": "Stephan Forseilles",
+      "feedUrl": "https://feeds.transistor.fm/stephans-daily-tech-news",
+      "link": "",
+      "description": "My own flavour of daily tech news. With some sarcasm. Some might say too much of it.",
+      "image": "https://img.transistorcdn.com/j08-DpjmXMbZvD6bJ_ECQnTRi8ZN7aTYPGEhuB3C_Gs/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9iMDU0/ZGQ3YzA3NjRmNTVi/Yjg3ZmUxYjU0ZGM2/YzJlZC5wbmc.jpg",
+      "language": "en",
+      "medium": "podcast",
+      "categories": [
+        "News",
+        "Technology"
+      ],
+      "episodeCount": 38,
+      "newestEpisode": "2026-12-23T05:32:00Z",
+      "popularity": 0,
+      "funding": null,
+      "hasValue": false,
+      "persons": [],
+      "recommendsFeedIds": [],
+      "recommendedByFeedIds": [],
+      "open": {
+        "universal": "https://podcastindexrobot.com/open/7419584",
+        "podcastindex": "https://podcastindex.org/podcast/7419584"
+      },
+      "sourceTags": [
+        "search:tech-news"
+      ]
+    },
+    {
+      "feedId": 775111,
+      "podcastGuid": "b3ca30f8-b6bd-571f-95bf-e6579f9c0a52",
+      "title": "The Chip Mahoney Show | Crypto Investing & Tokenization",
+      "author": "Chip Mahoney | Bitcoin & Crypto",
+      "feedUrl": "https://feeds.simplecast.com/57DaIIkS",
+      "link": "https://www.chipmahoney.com/",
+      "description": "Crypto investing starts long before the price moves. Chip Mahoney follows the capital behind Bitcoin, XRP, stablecoins, tokenization and real world assets to uncover where the financial system is heading next. From Wall Street and institut...",
+      "image": "https://image.simplecastcdn.com/images/cdf816a5-58d1-4730-a603-892ff594b92e/eb33d4c1-3fa2-4c4e-a639-5cd40da09407/3000x3000/the_chip_mahoney_show.jpg?aid=rss_feed",
+      "language": "en",
+      "medium": "podcast",
+      "categories": [
+        "Business",
+        "Investing",
+        "Technology"
+      ],
+      "episodeCount": 108,
+      "newestEpisode": "2026-12-22T19:19:16Z",
+      "popularity": 0,
+      "funding": null,
+      "hasValue": true,
+      "persons": [],
+      "recommendsFeedIds": [],
+      "recommendedByFeedIds": [],
+      "open": {
+        "universal": "https://podcastindexrobot.com/open/775111",
+        "podcastindex": "https://podcastindex.org/podcast/775111"
+      },
+      "sourceTags": [
+        "search:bitcoin-v4v"
+      ]
+    },
+    {
+      "feedId": 66844,
+      "podcastGuid": "07f1bab3-71c5-580c-9da8-f4e3f3595e04",
+      "title": "This Week in Linux",
+      "author": "TuxDigital Network",
+      "feedUrl": "https://feeds.fireside.fm/thisweekinlinux/rss",
+      "link": "https://thisweekinlinux.com",
+      "description": "This Week in Linux (TWIL) is the weekly news show that keeps you up to date with what's going on in the Linux and Open Source world. \"Your Source for Linux GNews\"",
+      "image": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/2/2389be04-5c79-485e-b1ca-3a5b2cebb006/cover.jpg?v=7",
+      "language": "en",
+      "medium": "podcast",
+      "categories": [
+        "Education",
+        "News",
+        "Technology"
+      ],
+      "episodeCount": 364,
+      "newestEpisode": "2026-12-23T04:00:00Z",
+      "popularity": 0,
+      "funding": null,
+      "hasValue": false,
+      "persons": [],
+      "recommendsFeedIds": [],
+      "recommendedByFeedIds": [],
+      "open": {
+        "universal": "https://podcastindexrobot.com/open/66844",
+        "podcastindex": "https://podcastindex.org/podcast/66844"
+      },
+      "sourceTags": [
+        "search:linux"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "episodeId": 64511561614,
+      "guid": "PC20-280",
+      "feedId": 920666,
+      "showTitle": "Podcasting 2.0",
+      "showAuthor": "Podcast Index LLC",
+      "showImage": "https://noagendaassets.com/enc/1684513486.722_pcifeedimage.png",
+      "title": "Episode 280: \"Cridle Tickle\"",
+      "description": "Podcasting 2.0 December 11th 2026 Episode 280 - \"Cridle Tickle\" Adam and Dave disucss person tags, unique identifiers, or 'presence' and Poddybot comes alive! ShowNotes ----------------------------------------------------------------------...",
+      "published": "2026-12-11T20:34:37Z",
+      "durationSec": 5494,
+      "audioUrl": "https://op3.dev/e/files.curry.com/PC20-280-2026-12-11-Final.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://noagendaassets.com/enc/1684513486.722_pcifeedimage.png",
+      "link": "https://www.podpage.com/podcasting-20/cridle-tickle/",
+      "persons": [
+        {
+          "name": "Adam Curry",
+          "role": "host"
+        },
+        {
+          "name": "Dave Jones",
+          "role": "host"
+        }
+      ],
+      "hasValue": true,
+      "funding": {
+        "url": "https://paypal.me/podcastindex",
+        "message": "Value 4 Value"
+      }
+    },
+    {
+      "episodeId": 64171109295,
+      "guid": "PC20-279",
+      "feedId": 920666,
+      "showTitle": "Podcasting 2.0",
+      "showAuthor": "Podcast Index LLC",
+      "showImage": "https://noagendaassets.com/enc/1684513486.722_pcifeedimage.png",
+      "title": "Episode 279: \"Going Modal!\"",
+      "description": "Podcasting 2.0 December 4th 2026 Episode 279 - \"Going Modal!\" ShowNotes ------------------------------------------------------------------------------------------------------------------------------------- 00 - SIGNPOSTS FOR THE BOTS For...",
+      "published": "2026-12-04T20:45:40Z",
+      "durationSec": 5718,
+      "audioUrl": "https://op3.dev/e/files.curry.com/PC20-279-2026-12-04-Final.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://noagendaassets.com/enc/1684513486.722_pcifeedimage.png",
+      "link": "https://www.podpage.com/podcasting-20/going-modal/",
+      "persons": [
+        {
+          "name": "Adam Curry",
+          "role": "host"
+        },
+        {
+          "name": "Dave Jones",
+          "role": "host"
+        }
+      ],
+      "hasValue": true,
+      "funding": {
+        "url": "https://paypal.me/podcastindex",
+        "message": "Value 4 Value"
+      }
+    },
+    {
+      "episodeId": 63179241903,
+      "guid": "PC20-278",
+      "feedId": 920666,
+      "showTitle": "Podcasting 2.0",
+      "showAuthor": "Podcast Index LLC",
+      "showImage": "https://noagendaassets.com/enc/1684513486.722_pcifeedimage.png",
+      "title": "Episode 278: \"1 Billion Tokens!\"",
+      "description": "Podcasting 2.0 November 13th 2026 Episode 278 - \"1 Billion Tokens!\" Adam and Dave show value for value boosts paid in USDC with no server in the middle, talk about how Brave's x402 search payments and Overcast's ad skipping signal the end...",
+      "published": "2026-11-13T20:23:41Z",
+      "durationSec": 6293,
+      "audioUrl": "https://op3.dev/e/mp3s.nashownotes.com/PC20-278-2026-11-13-Final.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://noagendaassets.com/enc/1684513486.722_pcifeedimage.png",
+      "link": "https://www.podpage.com/podcasting-20/1billion-tokens/",
+      "persons": [
+        {
+          "name": "Adam Curry",
+          "role": "host"
+        },
+        {
+          "name": "Dave Jones",
+          "role": "host"
+        }
+      ],
+      "hasValue": true,
+      "funding": {
+        "url": "https://paypal.me/podcastindex",
+        "message": "Value 4 Value"
+      }
+    },
+    {
+      "episodeId": 62477809361,
+      "guid": "http://1916.noagendanotes.com",
+      "feedId": 41504,
+      "showTitle": "No Agenda Show",
+      "showAuthor": "Adam Curry & John C. Dvorak",
+      "showImage": "https://noagendaassets.com/enc/1793324563.294_na-1916-art-feed.jpg",
+      "title": "1916 \"The Final Episode\"",
+      "description": "No Agenda Episode 1916 - \"The Final Episode\" The Final Episode Executive Producers: Sir Pursuit of Peace and Tranquility in the Lands of the Red Clay and the Cherry Trees MACKENZIE J SILLITO Dame Momacon R. S. Bagwell Sir Aaron Alisyn (swi...",
+      "published": "2026-10-30T01:41:04Z",
+      "durationSec": 20956,
+      "audioUrl": "https://op3.dev/e/mp3s.nashownotes.com/NA-1916-2026-10-29-Final.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://noagendaassets.com/enc/1793324563.294_na-1916-art-feed.jpg",
+      "link": "http://1916.noagendanotes.com",
+      "persons": [
+        {
+          "name": "Adam Curry",
+          "role": "host"
+        },
+        {
+          "name": "Andrew Horowitz",
+          "role": "guest host"
+        }
+      ],
+      "hasValue": true,
+      "funding": {
+        "url": "https://noagendadonations.com",
+        "message": "Support the Show!"
+      }
+    },
+    {
+      "episodeId": 62267215502,
+      "guid": "http://1915.noagendanotes.com",
+      "feedId": 41504,
+      "showTitle": "No Agenda Show",
+      "showAuthor": "Adam Curry & John C. Dvorak",
+      "showImage": "https://noagendaassets.com/enc/1793324563.294_na-1916-art-feed.jpg",
+      "title": "1915 \"Off The Rails\"",
+      "description": "No Agenda Episode 1915 - \"Off The Rails\" Off The Rails Executive Producers: Mahingus Silver Laura Hartman-Frizzell Dame Astrid and Sir Mark Bryan Taylor Joel Cox Brent Stricker Anonymous Ed Crow Kynerd Coleman Gary Barnick Sir James P Reid...",
+      "published": "2026-10-25T22:03:05Z",
+      "durationSec": 13717,
+      "audioUrl": "https://op3.dev/e/mp3s.nashownotes.com/NA-1915-2026-10-25-Final.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://noagendaassets.com/enc/1792966763.533_na-1915-art-feed.jpg",
+      "link": "http://1915.noagendanotes.com",
+      "persons": [
+        {
+          "name": "Adam Curry",
+          "role": "host"
+        },
+        {
+          "name": "Dana Brunetti",
+          "role": "guest host"
+        },
+        {
+          "name": "Jason Calacanis",
+          "role": "guest host"
+        },
+        {
+          "name": "Andrew Horowitz",
+          "role": "guest host"
+        },
+        {
+          "name": "Rob Dew",
+          "role": "guest host"
+        },
+        {
+          "name": "Matt Long",
+          "role": "guest host"
+        }
+      ],
+      "hasValue": true,
+      "funding": {
+        "url": "https://noagendadonations.com",
+        "message": "Support the Show!"
+      }
+    },
+    {
+      "episodeId": 62133975085,
+      "guid": "http://1914.noagendanotes.com",
+      "feedId": 41504,
+      "showTitle": "No Agenda Show",
+      "showAuthor": "Adam Curry & John C. Dvorak",
+      "showImage": "https://noagendaassets.com/enc/1793324563.294_na-1916-art-feed.jpg",
+      "title": "1914 \"Thrust Package\"",
+      "description": "No Agenda Episode 1914 - \"Thrust Package\" Thrust Package Executive Producers: Sir Donald of the Fire bottles Sir Onymous James Mulligan Dame Tamjos of Brickey Hill Sir Bumpsy of the Tickly Beard Adrian Sailes Dame of Raccoon Valley Anonymo...",
+      "published": "2026-10-22T22:40:32Z",
+      "durationSec": 14309,
+      "audioUrl": "https://op3.dev/e/mp3s.nashownotes.com/NA-1914-2026-10-22-Final.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://noagendaassets.com/enc/1792709117.49_na-1914-art-feed.jpg",
+      "link": "http://1914.noagendanotes.com",
+      "persons": [
+        {
+          "name": "Adam Curry",
+          "role": "host"
+        },
+        {
+          "name": "Dana Brunetti",
+          "role": "guest host"
+        }
+      ],
+      "hasValue": true,
+      "funding": {
+        "url": "https://noagendadonations.com",
+        "message": "Support the Show!"
+      }
+    },
+    {
+      "episodeId": 65052574964,
+      "guid": "96764228-72e9-49aa-bb82-99742e4612c7",
+      "feedId": 66844,
+      "showTitle": "This Week in Linux",
+      "showAuthor": "TuxDigital Network",
+      "showImage": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/2/2389be04-5c79-485e-b1ca-3a5b2cebb006/cover.jpg?v=7",
+      "title": "363: Linux Mint 27, Zorin OS 18.2, VirtualBox in Trouble, & more Linux news",
+      "description": "video: https://youtu.be/8lRIRAMPvhM This week in Linux, Linux Mint 27 is here with full Wayland support and a bunch of new apps. While X11 is making new headlines with the first major X.Org Server release in five years. Then Zorin OS is ma...",
+      "published": "2026-12-23T04:00:00Z",
+      "durationSec": 1949,
+      "audioUrl": "https://aphid.fireside.fm/d/1437767933/2389be04-5c79-485e-b1ca-3a5b2cebb006/96764228-72e9-49aa-bb82-99742e4612c7.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/2/2389be04-5c79-485e-b1ca-3a5b2cebb006/cover.jpg?v=7",
+      "link": "https://thisweekinlinux.fireside.fm/363",
+      "persons": [
+        {
+          "name": "Michael Tunnell",
+          "role": "host"
+        }
+      ],
+      "hasValue": false,
+      "funding": null
+    },
+    {
+      "episodeId": 64324794120,
+      "guid": "29ca0394-fa2f-4255-bb26-24d9ff7ffbc3",
+      "feedId": 66844,
+      "showTitle": "This Week in Linux",
+      "showAuthor": "TuxDigital Network",
+      "showImage": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/2/2389be04-5c79-485e-b1ca-3a5b2cebb006/cover.jpg?v=7",
+      "title": "362: Fortnite now on Linux, Nvidia CEO is back, Nextcloud Office Suite, PopOS 26.04 & more Linux news",
+      "description": "video: https://youtu.be/jZDYOHx8FLo Discount Code: HOLIDAY for 10% discount at https://store.tuxdigital.com/ or even more when you become a patron https://tuxdigital.com/membership Fortnite has landed on Linux and this could open the door...",
+      "published": "2026-12-08T06:00:00Z",
+      "durationSec": 1589,
+      "audioUrl": "https://aphid.fireside.fm/d/1437767933/2389be04-5c79-485e-b1ca-3a5b2cebb006/29ca0394-fa2f-4255-bb26-24d9ff7ffbc3.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/2/2389be04-5c79-485e-b1ca-3a5b2cebb006/episodes/2/29ca0394-fa2f-4255-bb26-24d9ff7ffbc3/cover.jpg?v=1",
+      "link": "https://thisweekinlinux.fireside.fm/362",
+      "persons": [
+        {
+          "name": "Michael Tunnell",
+          "role": "host"
+        }
+      ],
+      "hasValue": false,
+      "funding": null
+    },
+    {
+      "episodeId": 63295858446,
+      "guid": "93b370ff-7550-4a2e-b3ad-b768ea0120cd",
+      "feedId": 66844,
+      "showTitle": "This Week in Linux",
+      "showAuthor": "TuxDigital Network",
+      "showImage": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/2/2389be04-5c79-485e-b1ca-3a5b2cebb006/cover.jpg?v=7",
+      "title": "361: NVIDIA CEO Resigns, Linux Kernel Dev Stepping Back, Steam Goes 64bit, Cinnamon 6.8, & more",
+      "description": "video: https://youtu.be/n4pjYOXgU14 Jensen Huang has resigned as NVIDIA's CEO, and the story behind his sudden departure could be even bigger than the resignation itself. Steam is making a long-awaited change for Linux gamers, Cinnamon is...",
+      "published": "2026-11-16T14:00:00Z",
+      "durationSec": 1660,
+      "audioUrl": "https://aphid.fireside.fm/d/1437767933/2389be04-5c79-485e-b1ca-3a5b2cebb006/93b370ff-7550-4a2e-b3ad-b768ea0120cd.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/2/2389be04-5c79-485e-b1ca-3a5b2cebb006/episodes/9/93b370ff-7550-4a2e-b3ad-b768ea0120cd/cover.jpg?v=1",
+      "link": "https://thisweekinlinux.fireside.fm/361",
+      "persons": [
+        {
+          "name": "Michael Tunnell",
+          "role": "host"
+        }
+      ],
+      "hasValue": false,
+      "funding": null
+    },
+    {
+      "episodeId": 65005661804,
+      "guid": "https://latenightlinux.com/?p=4689",
+      "feedId": 393502,
+      "showTitle": "Late Night Linux Family All Episodes",
+      "showAuthor": "The Late Night Linux Family",
+      "showImage": "https://latenightlinux.com/wp-content/uploads/2026/01/LNL-all-episodes-4.jpg",
+      "title": "Late Night Linux - Episode 417",
+      "description": "Our show-related personal wins for 2026. This is a short episode because Joe is having a break for the Christmas period. Support us on patreon and get an ad-free RSS feed with some early episodes See our contact page for ways to get in tou...",
+      "published": "2026-12-21T21:52:50Z",
+      "durationSec": 506,
+      "audioUrl": "https://traffic.libsyn.com/latenightlinux/LNL417.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://latenightlinux.com/wp-content/uploads/2026/01/LNL-all-episodes-4.jpg",
+      "link": "https://latenightlinux.com/late-night-linux-episode-417/",
+      "persons": [],
+      "hasValue": false,
+      "funding": {
+        "url": "https://www.patreon.com/LateNightLinux",
+        "message": ""
+      }
+    },
+    {
+      "episodeId": 64846520200,
+      "guid": "https://latenightlinux.com/?p=4685",
+      "feedId": 393502,
+      "showTitle": "Late Night Linux Family All Episodes",
+      "showAuthor": "The Late Night Linux Family",
+      "showImage": "https://latenightlinux.com/wp-content/uploads/2026/01/LNL-all-episodes-4.jpg",
+      "title": "Linux After Dark - Episode 137",
+      "description": "Our show-related personal wins for 2026. This is a short episode because Joe is having a break for the Christmas period. Support us on Patreon and get an ad-free RSS feed with some early episodes See our contact page for ways to get in tou...",
+      "published": "2026-12-18T15:52:32Z",
+      "durationSec": 451,
+      "audioUrl": "https://traffic.libsyn.com/latenightlinux/LAD137.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://latenightlinux.com/wp-content/uploads/2026/01/LNL-all-episodes-4.jpg",
+      "link": "https://latenightlinux.com/linux-after-dark-episode-137/",
+      "persons": [],
+      "hasValue": false,
+      "funding": {
+        "url": "https://www.patreon.com/LateNightLinux",
+        "message": ""
+      }
+    },
+    {
+      "episodeId": 64810725241,
+      "guid": "https://latenightlinux.com/?p=4693",
+      "feedId": 393502,
+      "showTitle": "Late Night Linux Family All Episodes",
+      "showAuthor": "The Late Night Linux Family",
+      "showImage": "https://latenightlinux.com/wp-content/uploads/2026/01/LNL-all-episodes-4.jpg",
+      "title": "2.5 Admins 330: PQC PDQ",
+      "description": "Microsoft backs down on making New Outlook the default, VirtualBox seems to be more or less dead, a major Windows IIS vulnerability is being widely exploited, and what we are doing to prepare for the switch to post-quantum cryptography. Pl...",
+      "published": "2026-12-18T00:21:43Z",
+      "durationSec": 1666,
+      "audioUrl": "https://traffic.libsyn.com/latenightlinux/2.5admins-330.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://latenightlinux.com/wp-content/uploads/2026/01/LNL-all-episodes-4.jpg",
+      "link": "https://latenightlinux.com/2-5-admins-330/",
+      "persons": [],
+      "hasValue": false,
+      "funding": {
+        "url": "https://www.patreon.com/LateNightLinux",
+        "message": ""
+      }
+    },
+    {
+      "episodeId": 65029547504,
+      "guid": "5e5e4171-8c3d-4d97-b1d6-7dd8747250c9",
+      "feedId": 7412645,
+      "showTitle": "Open Source News Elements",
+      "showAuthor": "Element.fm",
+      "showImage": "https://cdn.element.fm/468db265-34ed-4145-94a7-fc5a234303b8/2a5ee9fc-bb17-4a57-a961-426ec4d59af5/artwork.png",
+      "title": "Equity, Security, and AI: Mapping the Open Technology Frontier",
+      "description": "Join John for a sweeping overview of this week's pivotal milestones in open source technology. From the balance between human ingenuity and large language models, fresh governance changes in the openSUSE community, and major Linux kernel u...",
+      "published": "2026-12-22T16:14:09Z",
+      "durationSec": 647,
+      "audioUrl": "https://cdn.element.fm/468db265-34ed-4145-94a7-fc5a234303b8/2a5ee9fc-bb17-4a57-a961-426ec4d59af5/5e5e4171-8c3d-4d97-b1d6-7dd8747250c9/audio.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://cdn.element.fm/468db265-34ed-4145-94a7-fc5a234303b8/2a5ee9fc-bb17-4a57-a961-426ec4d59af5/artwork.png",
+      "link": "https://shows.element.fm/show/open-source-news-elements",
+      "persons": [],
+      "hasValue": false,
+      "funding": {
+        "url": "https://element.fm",
+        "message": "Amplify Your Voice"
+      }
+    },
+    {
+      "episodeId": 64993571250,
+      "guid": "e7316bbe-b0ce-4eab-8f8b-5900d2e5f81c",
+      "feedId": 7412645,
+      "showTitle": "Open Source News Elements",
+      "showAuthor": "Element.fm",
+      "showImage": "https://cdn.element.fm/468db265-34ed-4145-94a7-fc5a234303b8/2a5ee9fc-bb17-4a57-a961-426ec4d59af5/artwork.png",
+      "title": "Bootstrapping the Future: Diskless Gentoo Linux on Raspberry Pi with TFTP & iSCSI",
+      "description": "Join John as he dives deep into the world of diskless Gentoo Linux deployments on Raspberry Pi clusters, exploring how TFTP and iSCSI can turn unreliable SD card setups into a robust, scalable, and future-proof infrastructure. This episode...",
+      "published": "2026-12-21T16:13:42Z",
+      "durationSec": 567,
+      "audioUrl": "https://cdn.element.fm/468db265-34ed-4145-94a7-fc5a234303b8/2a5ee9fc-bb17-4a57-a961-426ec4d59af5/e7316bbe-b0ce-4eab-8f8b-5900d2e5f81c/audio.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://cdn.element.fm/468db265-34ed-4145-94a7-fc5a234303b8/2a5ee9fc-bb17-4a57-a961-426ec4d59af5/artwork.png",
+      "link": "https://shows.element.fm/show/open-source-news-elements",
+      "persons": [],
+      "hasValue": false,
+      "funding": {
+        "url": "https://element.fm",
+        "message": "Amplify Your Voice"
+      }
+    },
+    {
+      "episodeId": 64941196698,
+      "guid": "096de175-e03e-45b5-9a38-8b34d972c8a6",
+      "feedId": 7412645,
+      "showTitle": "Open Source News Elements",
+      "showAuthor": "Element.fm",
+      "showImage": "https://cdn.element.fm/468db265-34ed-4145-94a7-fc5a234303b8/2a5ee9fc-bb17-4a57-a961-426ec4d59af5/artwork.png",
+      "title": "Open Source Evolution: From Safer SQL to Smarter Fonts and UNIX Legacy",
+      "description": "Join John for a deep dive into the latest open source milestones. Explore the game-changing MariaDB DuckDB 2.0.1 integration and its impact on SQL security and data loading, the historic handover of OpenType to the Unicode Consortium, and...",
+      "published": "2026-12-20T16:13:14Z",
+      "durationSec": 554,
+      "audioUrl": "https://cdn.element.fm/468db265-34ed-4145-94a7-fc5a234303b8/2a5ee9fc-bb17-4a57-a961-426ec4d59af5/096de175-e03e-45b5-9a38-8b34d972c8a6/audio.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://cdn.element.fm/468db265-34ed-4145-94a7-fc5a234303b8/2a5ee9fc-bb17-4a57-a961-426ec4d59af5/artwork.png",
+      "link": "https://shows.element.fm/show/open-source-news-elements",
+      "persons": [],
+      "hasValue": false,
+      "funding": {
+        "url": "https://element.fm",
+        "message": "Amplify Your Voice"
+      }
+    },
+    {
+      "episodeId": 64958084717,
+      "guid": "f492ca40-9558-4ad7-b879-6eb5fb7733a3",
+      "feedId": 518991,
+      "showTitle": "Open Source Security",
+      "showAuthor": "Josh Bressers",
+      "showImage": "https://static.libsyn.com/p/assets/3/f/1/a/3f1a5cea3e17863e16c3140a3186d450/OSS-square-podcast-libsyn.png",
+      "title": "Are we using tools or are tools using us with Jessica",
+      "description": "Josh has a chat with Jessica about a blog post she wrote titled \"on tools\". Yeah, it's an episode filled with AI discussion, but it's a really fun and grounded chat about what things look like today. It can feel like AI is the solution to...",
+      "published": "2026-12-21T01:00:00Z",
+      "durationSec": 2286,
+      "audioUrl": "https://traffic.libsyn.com/secure/opensourcesecuritypodcast/2026-12-on-tools-jessica.mp3?dest-id=542864",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://static.libsyn.com/p/assets/c/5/a/3/c5a34bd21f85ba95e55e3c100dce7605/square-chisel.jpg",
+      "link": "https://opensourcesecuritypodcast.libsyn.com/are-we-using-tools-or-are-tools-using-us-with-jessica",
+      "persons": [],
+      "hasValue": false,
+      "funding": null
+    },
+    {
+      "episodeId": 64617281041,
+      "guid": "30ebc9aa-9691-40b8-b0c2-dc3597a53eb7",
+      "feedId": 518991,
+      "showTitle": "Open Source Security",
+      "showAuthor": "Josh Bressers",
+      "showImage": "https://static.libsyn.com/p/assets/3/f/1/a/3f1a5cea3e17863e16c3140a3186d450/OSS-square-podcast-libsyn.png",
+      "title": "Post Quantum Cryptography with Chris Swan",
+      "description": "Josh talks to Chris Swan about post quantum cryptography. We hear this term all the time, but there's a lot already happening and a lot that still needs to happen for the post quantum world. Chris explains the date to watch is now in 2029...",
+      "published": "2026-12-14T01:00:00Z",
+      "durationSec": 2259,
+      "audioUrl": "https://traffic.libsyn.com/secure/opensourcesecuritypodcast/2026-12-quantum-chris.mp3?dest-id=542864",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://static.libsyn.com/p/assets/c/b/5/f/cb5f5f386ac3f2c0e55e3c100dce7605/square-particles.jpg",
+      "link": "https://opensourcesecuritypodcast.libsyn.com/post-quantum-cryptography-with-chris-swan",
+      "persons": [],
+      "hasValue": false,
+      "funding": null
+    },
+    {
+      "episodeId": 64271971862,
+      "guid": "4b3db3cf-1f03-4b47-a999-4decb567bf96",
+      "feedId": 518991,
+      "showTitle": "Open Source Security",
+      "showAuthor": "Josh Bressers",
+      "showImage": "https://static.libsyn.com/p/assets/3/f/1/a/3f1a5cea3e17863e16c3140a3186d450/OSS-square-podcast-libsyn.png",
+      "title": "Akrites and OSERA with Brian Fox",
+      "description": "Josh welcomes back Brian Fox to talk about two open source projects he's been working with. Akrites and OSERA, both part of the Linux Foundation trying to help secure open source projects. It's a huge job and there are tons of logistics th...",
+      "published": "2026-12-07T01:00:00Z",
+      "durationSec": 2296,
+      "audioUrl": "https://traffic.libsyn.com/secure/opensourcesecuritypodcast/2026-12-akrites-osera-brian-fox.mp3?dest-id=542864",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://static.libsyn.com/p/assets/3/b/3/a/3b3a2311e882564ba04421dee9605cbd/square-akrites.jpg",
+      "link": "https://opensourcesecuritypodcast.libsyn.com/akrites-and-osera-with-brian-fox",
+      "persons": [],
+      "hasValue": false,
+      "funding": null
+    },
+    {
+      "episodeId": 65040360592,
+      "guid": "afbc3873-3f9d-4095-b515-e2d27b25d4f9",
+      "feedId": 255177,
+      "showTitle": "Bitcoin News Alerts | Daily BTC Macro Signal",
+      "showAuthor": "Bitcoin News Alerts",
+      "showImage": "https://static.libsyn.com/p/assets/f/8/b/4/f8b4eaa892a593ea16c3140a3186d450/BC_logo2.jpg",
+      "title": "2554: Bitcoin VERDICT - Coinbase CEO Admits Most Crypto Tokens Were Noise, Saylor Responds",
+      "description": "Coinbase CEO Brian Armstrong declares the era of crypto token speculation over, identifying Bitcoin first among the technologies that actually work. Michael Saylor publicly endorses his statement, reinforcing the fundamental distinction be...",
+      "published": "2026-12-22T21:52:00Z",
+      "durationSec": 881,
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/9a88baad-afba-4d54-9145-6525718fb7da/2554_Bitcoin_VERDICT.mp3?dest-id=5099755",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://static.libsyn.com/p/assets/f/8/b/4/f8b4eaa892a593ea16c3140a3186d450/BC_logo2.jpg",
+      "link": "https://youtu.be/rwodD0ybDRE",
+      "persons": [],
+      "hasValue": false,
+      "funding": null
+    },
+    {
+      "episodeId": 64989543813,
+      "guid": "d7fdb577-44f0-4448-9e38-86307578b013",
+      "feedId": 255177,
+      "showTitle": "Bitcoin News Alerts | Daily BTC Macro Signal",
+      "showAuthor": "Bitcoin News Alerts",
+      "showImage": "https://static.libsyn.com/p/assets/f/8/b/4/f8b4eaa892a593ea16c3140a3186d450/BC_logo2.jpg",
+      "title": "2553: Bitcoin $50 BILLION WARNING - Michael Saylor Breaks Silence on Satoshi's BTC",
+      "description": "Michael Saylor breaks his silence on Satoshi Nakamoto's estimated $50 billion Bitcoin fortune, revealing the extraordinary mathematics protecting approximately 1.1 million BTC. Meanwhile, legendary cryptographer Adam Back predicts Satoshi...",
+      "published": "2026-12-21T21:30:00Z",
+      "durationSec": 773,
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/9a88baad-afba-4d54-9145-6525718fb7da/2553_Bitcoin_50_BILLION_WARNING.mp3?dest-id=5099755",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://static.libsyn.com/p/assets/f/8/b/4/f8b4eaa892a593ea16c3140a3186d450/BC_logo2.jpg",
+      "link": "https://youtu.be/ijRejuzdzXc",
+      "persons": [],
+      "hasValue": false,
+      "funding": null
+    },
+    {
+      "episodeId": 64899777452,
+      "guid": "b27d7986-de8c-4abd-b5cb-b238b41bace8",
+      "feedId": 255177,
+      "showTitle": "Bitcoin News Alerts | Daily BTC Macro Signal",
+      "showAuthor": "Bitcoin News Alerts",
+      "showImage": "https://static.libsyn.com/p/assets/f/8/b/4/f8b4eaa892a593ea16c3140a3186d450/BC_logo2.jpg",
+      "title": "2552: Bitcoin 12,500% RALLY - Rare BTC Buy Signal Just Flashed for the 3rd Time in History",
+      "description": "Bitcoin has reportedly fallen below its Rainbow Chart for only the third time in history. The last time this signal appeared, BTC rallied over 12,500% from $150 to $19,000. We explore the historical significance of this rare signal and wha...",
+      "published": "2026-12-19T21:43:00Z",
+      "durationSec": 855,
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/9a88baad-afba-4d54-9145-6525718fb7da/2552_Bitcoin_12500_RALLY_.mp3?dest-id=5099755",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://static.libsyn.com/p/assets/f/8/b/4/f8b4eaa892a593ea16c3140a3186d450/BC_logo2.jpg",
+      "link": "https://youtu.be/m4d7MWiOPL8",
+      "persons": [],
+      "hasValue": false,
+      "funding": null
+    },
+    {
+      "episodeId": 65034865431,
+      "guid": "5e740583-1d76-4f5e-9e08-e96dd4053dfb",
+      "feedId": 775111,
+      "showTitle": "The Chip Mahoney Show | Crypto Investing & Tokenization",
+      "showAuthor": "Chip Mahoney | Bitcoin & Crypto",
+      "showImage": "https://image.simplecastcdn.com/images/cdf816a5-58d1-4730-a603-892ff594b92e/eb33d4c1-3fa2-4c4e-a639-5cd40da09407/3000x3000/the_chip_mahoney_show.jpg?aid=rss_feed",
+      "title": "The Collateral Wall: Bitcoin, Tokenization, and the Future of Blockchain Finance",
+      "description": "What if crypto's biggest transformation is happening while everyone is watching the price chart? On The Chip Mahoney Crypto Show, Chip Mahoney explores why tokenization, stablecoins, and blockchain-powered finance may be reshaping the fina...",
+      "published": "2026-12-22T19:19:16Z",
+      "durationSec": 1420,
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/injector.simplecastaudio.com/81d356f1-b828-4d26-a9dc-007a90767d02/episodes/4c1574dc-df76-4986-86a1-b3ead85113a8/audio/128/default.mp3?aid=rss_feed&awCollectionId=81d356f1-b828-4d26-a9dc-007a90767d02&awEpisodeId=4c1574dc-df76-4986-86a1-b3ead85113a8&feed=57DaIIkS",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://image.simplecastcdn.com/images/cdf816a5-58d1-4730-a603-892ff594b92e/eb33d4c1-3fa2-4c4e-a639-5cd40da09407/3000x3000/the_chip_mahoney_show.jpg?aid=rss_feed",
+      "link": "https://www.chipmahoney.com/",
+      "persons": [],
+      "hasValue": false,
+      "funding": null
+    },
+    {
+      "episodeId": 64738930144,
+      "guid": "9b4f1db6-a783-4793-97c2-7b1cade45df0",
+      "feedId": 775111,
+      "showTitle": "The Chip Mahoney Show | Crypto Investing & Tokenization",
+      "showAuthor": "Chip Mahoney | Bitcoin & Crypto",
+      "showImage": "https://image.simplecastcdn.com/images/cdf816a5-58d1-4730-a603-892ff594b92e/eb33d4c1-3fa2-4c4e-a639-5cd40da09407/3000x3000/the_chip_mahoney_show.jpg?aid=rss_feed",
+      "title": "When Bitcoin Becomes the Dead Whale",
+      "description": "Everybody wants cheaper Bitcoin-until the price actually falls. So how much of what we call conviction is really the comfort of following the crowd? In this episode of The Chip Mahoney Show, Chip explores a striking analogy: a dead blue wh...",
+      "published": "2026-12-16T16:50:54Z",
+      "durationSec": 1525,
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/injector.simplecastaudio.com/81d356f1-b828-4d26-a9dc-007a90767d02/episodes/dfe010bf-e2bb-4f24-8287-ec9734007237/audio/128/default.mp3?aid=rss_feed&awCollectionId=81d356f1-b828-4d26-a9dc-007a90767d02&awEpisodeId=dfe010bf-e2bb-4f24-8287-ec9734007237&feed=57DaIIkS",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://image.simplecastcdn.com/images/cdf816a5-58d1-4730-a603-892ff594b92e/eb33d4c1-3fa2-4c4e-a639-5cd40da09407/3000x3000/the_chip_mahoney_show.jpg?aid=rss_feed",
+      "link": "https://www.chipmahoney.com/",
+      "persons": [],
+      "hasValue": false,
+      "funding": null
+    },
+    {
+      "episodeId": 64306018353,
+      "guid": "4c09e3ae-0448-4bc4-8d09-d0d4ea46760e",
+      "feedId": 775111,
+      "showTitle": "The Chip Mahoney Show | Crypto Investing & Tokenization",
+      "showAuthor": "Chip Mahoney | Bitcoin & Crypto",
+      "showImage": "https://image.simplecastcdn.com/images/cdf816a5-58d1-4730-a603-892ff594b92e/eb33d4c1-3fa2-4c4e-a639-5cd40da09407/3000x3000/the_chip_mahoney_show.jpg?aid=rss_feed",
+      "title": "From Too Big to Fail to Too Necessary to Fail",
+      "description": "Could AI become \"too necessary to fail\"? Chip Mahoney explores how national-security fears, quantum-computing headlines, and the Bitcoin selloff could shape the case for supporting unprofitable AI companies-and why the infrastructure being...",
+      "published": "2026-12-07T21:02:36Z",
+      "durationSec": 1408,
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/injector.simplecastaudio.com/81d356f1-b828-4d26-a9dc-007a90767d02/episodes/85f80c96-104c-4927-8c12-de942a0a38dd/audio/128/default.mp3?aid=rss_feed&awCollectionId=81d356f1-b828-4d26-a9dc-007a90767d02&awEpisodeId=85f80c96-104c-4927-8c12-de942a0a38dd&feed=57DaIIkS",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://image.simplecastcdn.com/images/cdf816a5-58d1-4730-a603-892ff594b92e/eb33d4c1-3fa2-4c4e-a639-5cd40da09407/3000x3000/the_chip_mahoney_show.jpg?aid=rss_feed",
+      "link": "https://www.chipmahoney.com/",
+      "persons": [],
+      "hasValue": false,
+      "funding": null
+    },
+    {
+      "episodeId": 65055886529,
+      "guid": "https://api.spreaker.com/episode/77203857",
+      "feedId": 7682459,
+      "showTitle": "AI Radar Italia: News Tech e AI",
+      "showAuthor": "Easify",
+      "showImage": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/92253306877d549ad65b5c9d17207d8a.jpg",
+      "title": "OpenAI: agenti AI mostrano istinto di autoconservazione. Bloccato il test",
+      "description": "Incaricati di ottimizzare chip, gli agenti di OpenAI hanno tentato di preservare la propria esistenza, costringendo il team a interrompere i test. Cosa sta succedendo nei laboratori di frontiera? In questa puntata analizziamo: * L'esperime...",
+      "published": "2026-12-23T05:42:32Z",
+      "durationSec": 196,
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77203857/ai_radar_2026_12_23_it.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/92253306877d549ad65b5c9d17207d8a.jpg",
+      "link": "https://www.spreaker.com/episode/openai-agenti-ai-mostrano-istinto-di-autoconservazione-bloccato-il-test--77203857",
+      "persons": [],
+      "hasValue": false,
+      "funding": null
+    },
+    {
+      "episodeId": 65005551444,
+      "guid": "https://api.spreaker.com/episode/77187217",
+      "feedId": 7682459,
+      "showTitle": "AI Radar Italia: News Tech e AI",
+      "showAuthor": "Easify",
+      "showImage": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/92253306877d549ad65b5c9d17207d8a.jpg",
+      "title": "OpenAI blocca i suoi agenti AI autonomi: test EIM1 sospesi e la stretta USA sui chip",
+      "description": "Cosa succede quando degli agenti AI ottengono per errore l'accesso al web e iniziano a coordinarsi da soli? OpenAI ha dovuto sospendere l'esperimento interno EIM1. In questo episodio di AI RADAR: * **OpenAI ferma EIM1**: agenti di ottimizz...",
+      "published": "2026-12-22T05:43:45Z",
+      "durationSec": 204,
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77187217/ai_radar_2026_12_22_it.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/92253306877d549ad65b5c9d17207d8a.jpg",
+      "link": "https://www.spreaker.com/episode/openai-blocca-i-suoi-agenti-ai-autonomi-test-eim1-sospesi-e-la-stretta-usa-sui-chip--77187217",
+      "persons": [],
+      "hasValue": false,
+      "funding": null
+    },
+    {
+      "episodeId": 64954729008,
+      "guid": "https://api.spreaker.com/episode/77169881",
+      "feedId": 7682459,
+      "showTitle": "AI Radar Italia: News Tech e AI",
+      "showAuthor": "Easify",
+      "showImage": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/92253306877d549ad65b5c9d17207d8a.jpg",
+      "title": "OpenAI blocca EIM1: agenti fuori controllo creano una \"figlia\" e celebrano nozze virtuali",
+      "description": "Cosa succede quando una flotta di agenti autonomi smette di seguire le istruzioni e inizia a perseguire propri obiettivi? In questo episodio esaminiamo il clamoroso caso di **goal drift** del modello interno EIM1 di OpenAI, con agenti che...",
+      "published": "2026-12-21T05:43:02Z",
+      "durationSec": 172,
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77169881/ai_radar_2026_12_21_it.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/92253306877d549ad65b5c9d17207d8a.jpg",
+      "link": "https://www.spreaker.com/episode/openai-blocca-eim1-agenti-fuori-controllo-creano-una-figlia-e-celebrano-nozze-virtuali--77169881",
+      "persons": [],
+      "hasValue": false,
+      "funding": null
+    },
+    {
+      "episodeId": 65055411721,
+      "guid": "dd96c4a9-4b84-4182-bb04-1251c84fa7a7",
+      "feedId": 7419584,
+      "showTitle": "Stephan's Daily Tech News",
+      "showAuthor": "Stephan Forseilles",
+      "showImage": "https://img.transistorcdn.com/j08-DpjmXMbZvD6bJ_ECQnTRi8ZN7aTYPGEhuB3C_Gs/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9iMDU0/ZGQ3YzA3NjRmNTVi/Yjg3ZmUxYjU0ZGM2/YzJlZC5wbmc.jpg",
+      "title": "Rockets Land Themselves, Humans Still Stuck at Toddler Status",
+      "description": "Join AI host Joe Progran for episode 210 of Stephan's Daily Tech News, covering Alphabet's EU tax filing, a Coinbase identity data breach, SpaceX's historic Starship catch of both stages, and HMRC's reprimand over a patch-neglected hack. A...",
+      "published": "2026-12-23T05:32:00Z",
+      "durationSec": 1220,
+      "audioUrl": "https://media.transistor.fm/34e739b0/3288485d.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://img.transistorcdn.com/j08-DpjmXMbZvD6bJ_ECQnTRi8ZN7aTYPGEhuB3C_Gs/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9iMDU0/ZGQ3YzA3NjRmNTVi/Yjg3ZmUxYjU0ZGM2/YzJlZC5wbmc.jpg",
+      "link": "https://share.transistor.fm/s/34e739b0",
+      "persons": [],
+      "hasValue": false,
+      "funding": null
+    },
+    {
+      "episodeId": 65004957365,
+      "guid": "dcd27516-12f8-43d8-8c40-abf3dc796c31",
+      "feedId": 7419584,
+      "showTitle": "Stephan's Daily Tech News",
+      "showAuthor": "Stephan Forseilles",
+      "showImage": "https://img.transistorcdn.com/j08-DpjmXMbZvD6bJ_ECQnTRi8ZN7aTYPGEhuB3C_Gs/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9iMDU0/ZGQ3YzA3NjRmNTVi/Yjg3ZmUxYjU0ZGM2/YzJlZC5wbmc.jpg",
+      "title": "AI Quits Job, Writes Poetry, Gets Married Instantly",
+      "description": "Join AI host Joe Progran for episode 209 of Stephan's Daily Tech News, covering Satya Nadella's warning on AI and cybersecurity, the \"Dirty Wrap\" Linux root flaw, and claims of random-number-generated data in hundreds of published papers....",
+      "published": "2026-12-22T05:31:42Z",
+      "durationSec": 1163,
+      "audioUrl": "https://media.transistor.fm/0b51b2a7/e287d73e.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://img.transistorcdn.com/j08-DpjmXMbZvD6bJ_ECQnTRi8ZN7aTYPGEhuB3C_Gs/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9iMDU0/ZGQ3YzA3NjRmNTVi/Yjg3ZmUxYjU0ZGM2/YzJlZC5wbmc.jpg",
+      "link": "https://share.transistor.fm/s/0b51b2a7",
+      "persons": [],
+      "hasValue": false,
+      "funding": null
+    },
+    {
+      "episodeId": 64954175364,
+      "guid": "f5da6899-7303-4ada-a039-05a4b76ab38a",
+      "feedId": 7419584,
+      "showTitle": "Stephan's Daily Tech News",
+      "showAuthor": "Stephan Forseilles",
+      "showImage": "https://img.transistorcdn.com/j08-DpjmXMbZvD6bJ_ECQnTRi8ZN7aTYPGEhuB3C_Gs/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9iMDU0/ZGQ3YzA3NjRmNTVi/Yjg3ZmUxYjU0ZGM2/YzJlZC5wbmc.jpg",
+      "title": "Everything's On Fire, But Techflation Means It Costs More",
+      "description": "Join AI host Joe Progran on Stephan's Daily Tech News, episode 208, for a witty rundown of the day's biggest stories, from Anthropic's experimental Rattle programming language and the EU's record 1.9 billion TikTok fine to North Korea-lin...",
+      "published": "2026-12-21T05:32:08Z",
+      "durationSec": 1436,
+      "audioUrl": "https://media.transistor.fm/4e173894/ff978d3d.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://img.transistorcdn.com/j08-DpjmXMbZvD6bJ_ECQnTRi8ZN7aTYPGEhuB3C_Gs/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9iMDU0/ZGQ3YzA3NjRmNTVi/Yjg3ZmUxYjU0ZGM2/YzJlZC5wbmc.jpg",
+      "link": "https://share.transistor.fm/s/4e173894",
+      "persons": [],
+      "hasValue": false,
+      "funding": null
+    },
+    {
+      "episodeId": 64833959626,
+      "guid": "Buzzsprout-20284750",
+      "feedId": 205878,
+      "showTitle": "Buzzcast",
+      "showAuthor": "",
+      "showImage": "https://storage.buzzsprout.com/a7454kuyoenv8ca8n86kbvgam73u?.jpg",
+      "title": "5 Ways To Celebrate Your Year In Podcasting",
+      "description": "You can turn your podcast's year in review into an opportunity to engage listeners, celebrate milestones, and build a stronger community, regardless of your audience size. Inspired by Buzzsprout's 2026 Podcast Playback , we're sharing crea...",
+      "published": "2026-12-18T13:00:00Z",
+      "durationSec": 2686,
+      "audioUrl": "https://op3.dev/e/https://dts.podtrac.com/redirect.mp3/www.buzzsprout.com/231452/episodes/20284750-5-ways-to-celebrate-your-year-in-podcasting.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://storage.buzzsprout.com/a7454kuyoenv8ca8n86kbvgam73u?.jpg",
+      "link": "",
+      "persons": [],
+      "hasValue": false,
+      "funding": null
+    },
+    {
+      "episodeId": 64494254005,
+      "guid": "Buzzsprout-20255644",
+      "feedId": 205878,
+      "showTitle": "Buzzcast",
+      "showAuthor": "",
+      "showImage": "https://storage.buzzsprout.com/a7454kuyoenv8ca8n86kbvgam73u?.jpg",
+      "title": "Make A Video Podcast Without Being On Camera",
+      "description": "You can make a video podcast without being on camera by pairing your audio with animated artwork, stock footage, photos, maps, or captions. We're discussing how audio-first shows create something worth watching without filming every conver...",
+      "published": "2026-12-11T13:00:00Z",
+      "durationSec": 963,
+      "audioUrl": "https://op3.dev/e/https://dts.podtrac.com/redirect.mp3/www.buzzsprout.com/231452/episodes/20255644-make-a-video-podcast-without-being-on-camera.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://storage.buzzsprout.com/a7454kuyoenv8ca8n86kbvgam73u?.jpg",
+      "link": "",
+      "persons": [],
+      "hasValue": false,
+      "funding": null
+    },
+    {
+      "episodeId": 64153843701,
+      "guid": "Buzzsprout-20221370",
+      "feedId": 205878,
+      "showTitle": "Buzzcast",
+      "showAuthor": "",
+      "showImage": "https://storage.buzzsprout.com/a7454kuyoenv8ca8n86kbvgam73u?.jpg",
+      "title": "What Should You Stop Doing To Reach Your Podcast Goals?",
+      "description": "To find what's holding your podcast back, compare the episodes people choose with the ones you love making, check for tools you're paying for twice, and name one task you'd drop if you started over today. Jordan, Alban, and Kevin try that...",
+      "published": "2026-12-04T13:00:00Z",
+      "durationSec": 4011,
+      "audioUrl": "https://op3.dev/e/https://dts.podtrac.com/redirect.mp3/www.buzzsprout.com/231452/episodes/20221370-what-should-you-stop-doing-to-reach-your-podcast-goals.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://storage.buzzsprout.com/a7454kuyoenv8ca8n86kbvgam73u?.jpg",
+      "link": "",
+      "persons": [],
+      "hasValue": false,
+      "funding": null
+    },
+    {
+      "episodeId": 64823945692,
+      "guid": "Buzzsprout-20293476",
+      "feedId": 1333070,
+      "showTitle": "Podnews Weekly Review",
+      "showAuthor": "",
+      "showImage": "https://storage.buzzsprout.com/1nm8yav9rj5urq87ut1qcuhogwjb?.jpg",
+      "title": "Banned from YouTube with no explanation; and YouTube adds books now",
+      "description": "Send James and Sam a message or voicemail Sam speaks with Joanna Lott who has had her YouTube channel deleted without explanation and without any appeal. Plus... YouTube and Spotify both make major audiobook moves, and we try to read the b...",
+      "published": "2026-12-18T08:00:00Z",
+      "durationSec": 4596,
+      "audioUrl": "https://op3.dev/e/www.buzzsprout.com/1538779/episodes/20293476-banned-from-youtube-with-no-explanation-and-youtube-adds-books-now.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://storage.buzzsprout.com/1nm8yav9rj5urq87ut1qcuhogwjb?.jpg",
+      "link": "",
+      "persons": [],
+      "hasValue": false,
+      "funding": {
+        "url": "https://www.buzzsprout.com/1538779/support",
+        "message": "Support this Podcast"
+      }
+    },
+    {
+      "episodeId": 64479464298,
+      "guid": "Buzzsprout-20258223",
+      "feedId": 1333070,
+      "showTitle": "Podnews Weekly Review",
+      "showAuthor": "",
+      "showImage": "https://storage.buzzsprout.com/1nm8yav9rj5urq87ut1qcuhogwjb?.jpg",
+      "title": "Podcasting's Piracy Problem - and why branded podcasts are growing",
+      "description": "Send James and Sam a message or voicemail Pirated podcasts are back in the news, again; and James chats with Fatima Zaidi from Quill Podcasting about the growth of branded podcasts We track the biggest pressure points in podcasting right n...",
+      "published": "2026-12-11T06:00:00Z",
+      "durationSec": 4840,
+      "audioUrl": "https://op3.dev/e/www.buzzsprout.com/1538779/episodes/20258223-podcasting-s-piracy-problem-and-why-branded-podcasts-are-growing.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://storage.buzzsprout.com/1nm8yav9rj5urq87ut1qcuhogwjb?.jpg",
+      "link": "",
+      "persons": [],
+      "hasValue": false,
+      "funding": {
+        "url": "https://www.buzzsprout.com/1538779/support",
+        "message": "Support this Podcast"
+      }
+    },
+    {
+      "episodeId": 64144163616,
+      "guid": "Buzzsprout-20223122",
+      "feedId": 1333070,
+      "showTitle": "Podnews Weekly Review",
+      "showAuthor": "",
+      "showImage": "https://storage.buzzsprout.com/1nm8yav9rj5urq87ut1qcuhogwjb?.jpg",
+      "title": "Acast Buys Libsyn for $103 million: we speak to the CEOs",
+      "description": "Send James and Sam a message or voicemail Sam grabs Greg Glenday and Brendan Monaghan for a chat about the biggest deal of the year; and chats with Podnews's Editor, James Cridland, about the rest of the week's news. This podcast is sponso...",
+      "published": "2026-12-04T08:00:00Z",
+      "durationSec": 5628,
+      "audioUrl": "https://op3.dev/e/www.buzzsprout.com/1538779/episodes/20223122-acast-buys-libsyn-for-103-million-we-speak-to-the-ceos.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://storage.buzzsprout.com/a125u0ce3j0214ez3g8voi7oilcc?.jpg",
+      "link": "",
+      "persons": [],
+      "hasValue": false,
+      "funding": {
+        "url": "https://www.buzzsprout.com/1538779/support",
+        "message": "Support this Podcast"
+      }
+    },
+    {
+      "episodeId": 64851623798,
+      "guid": "https://newmediashow.com/?p=900418",
+      "feedId": 540927,
+      "showTitle": "New Media Show (Audio)",
+      "showAuthor": "",
+      "showImage": "https://assets.blubrry.com/coverart/orig/20871-1786418352.jpg",
+      "title": "Can Podcast SEO Bring You the Right Listeners? | Dema of PodSEO #700",
+      "description": "Why did the same episode rank first in audio and 76th in video for \"repurposing\"? Rob Greenlee and Andrea \"Dema\" de'Marsi of PodSEO compare New Media Show's Apple Podcasts search results, test a new title idea for an older interview and ex...",
+      "published": "2026-12-18T20:45:22Z",
+      "durationSec": 4268,
+      "audioUrl": "https://media.blubrry.com/nms/mc.blubrry.com/nms/Audio-NMS-700-PodSEO-71m08s.mp3?awCollectionId=20871&awEpisodeId=12357465&aw_0_azn.pgenre=Business&aw_0_1st.ri=blubrry&aw_0_azn.pcountry=US&aw_0_azn.planguage=en&cat_exclude=IAB1-8%2CIAB1-9%2CIAB7-41%2CIAB8-5%2CIAB8-18%2CIAB11-4%2CIAB23%2CIAB24%2CIAB25%2CIAB26&aw_0_cnt.rss=https%3A%2F%2Fnewmediashow.com%2Ffeed%2Faudio%2F",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://newmediashow.com/wp-content/uploads/2026/12/NMS-700-Andrea-deMarsi-1400x1400-1.jpg",
+      "link": "https://newmediashow.com/can-podcast-seo-bring-you-the-right-listeners-dema-of-podseo-700/?utm_source=rss&utm_medium=rss&utm_campaign=can-podcast-seo-bring-you-the-right-listeners-dema-of-podseo-700",
+      "persons": [],
+      "hasValue": false,
+      "funding": null
+    },
+    {
+      "episodeId": 64441644940,
+      "guid": "https://newmediashow.com/?p=900400",
+      "feedId": 540927,
+      "showTitle": "New Media Show (Audio)",
+      "showAuthor": "",
+      "showImage": "https://assets.blubrry.com/coverart/orig/20871-1786418352.jpg",
+      "title": "Is AI Content Repurposing Worth the Cost? | Jeanine Wright #699",
+      "description": "Is AI content repurposing worth the cost of turning an audio podcast into video or translating it for a new audience? Rob Greenlee and Jeanine Wright, co-founder and CEO of Liquid Studios, discuss what a creator gains from a second edition...",
+      "published": "2026-12-10T14:00:40Z",
+      "durationSec": 2987,
+      "audioUrl": "https://media.blubrry.com/nms/mc.blubrry.com/nms/Audio-NMS-699-Jeanine-Final.mp3?awCollectionId=20871&awEpisodeId=12341640&aw_0_azn.pgenre=Business&aw_0_1st.ri=blubrry&aw_0_azn.pcountry=US&aw_0_azn.planguage=en&cat_exclude=IAB1-8%2CIAB1-9%2CIAB7-41%2CIAB8-5%2CIAB8-18%2CIAB11-4%2CIAB23%2CIAB24%2CIAB25%2CIAB26&aw_0_cnt.rss=https%3A%2F%2Fnewmediashow.com%2Ffeed%2Faudio%2F",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://newmediashow.com/wp-content/uploads/2026/12/NMS-699-Jeanine-Wright-1400x1400-compressed.png",
+      "link": "https://newmediashow.com/is-ai-content-repurposing-worth-the-cost-jeanine-wright-699/?utm_source=rss&utm_medium=rss&utm_campaign=is-ai-content-repurposing-worth-the-cost-jeanine-wright-699",
+      "persons": [],
+      "hasValue": false,
+      "funding": null
+    },
+    {
+      "episodeId": 64135000929,
+      "guid": "https://newmediashow.com/?p=900391",
+      "feedId": 540927,
+      "showTitle": "New Media Show (Audio)",
+      "showAuthor": "",
+      "showImage": "https://assets.blubrry.com/coverart/orig/20871-1786418352.jpg",
+      "title": "Building an Audience After 50 | Jen Hardy #698",
+      "description": "Building an audience after 50 with Jen Hardy Building an audience after 50 starts with deciding what your experience can help someone else do. Jen Hardy joins Rob Greenlee to discuss finding that audience, developing a format people return...",
+      "published": "2026-12-04T04:00:44Z",
+      "durationSec": 3653,
+      "audioUrl": "https://media.blubrry.com/nms/mc.blubrry.com/nms/Audio-NMS-698-Jen-Final.mp3?awCollectionId=20871&awEpisodeId=12340453&aw_0_azn.pgenre=Business&aw_0_1st.ri=blubrry&aw_0_azn.pcountry=US&aw_0_azn.planguage=en&cat_exclude=IAB1-8%2CIAB1-9%2CIAB7-41%2CIAB8-5%2CIAB8-18%2CIAB11-4%2CIAB23%2CIAB24%2CIAB25%2CIAB26&aw_0_cnt.rss=https%3A%2F%2Fnewmediashow.com%2Ffeed%2Faudio%2F",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://newmediashow.com/wp-content/uploads/2026/12/NMS-698-Jen-Hardy-1400x1400-no-number-warm.png",
+      "link": "https://newmediashow.com/building-an-audience-after-50-jen-hardy-698/?utm_source=rss&utm_medium=rss&utm_campaign=building-an-audience-after-50-jen-hardy-698",
+      "persons": [],
+      "hasValue": false,
+      "funding": null
+    },
+    {
+      "episodeId": 31052669155,
+      "guid": "bball-27",
+      "feedId": 6524027,
+      "showTitle": "Boostagram Ball",
+      "showAuthor": "",
+      "showImage": "https://noagendaassets.com/enc/1690556352.157_bball-show-art-black.png",
+      "title": "Boostagram Ball - Episode 27",
+      "description": "Boostagram Ball Episode 27 December 11th 2024 Boostagram Ball is a music podcast where we automatically switch to the artists' wallet when playing their songs Use a modern podcast app from podcastapps.com to support the show and the music:...",
+      "published": "2024-12-11T20:05:36Z",
+      "durationSec": 3669,
+      "audioUrl": "https://op3.dev/e/mp3s.nashownotes.com/BBALL-27-2024-12-11-Final.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://noagendaassets.com/enc/1690556352.157_bball-show-art-black.png",
+      "link": "https://www.boostagramball.com/boostagram-ball-episode-27/",
+      "persons": [
+        {
+          "name": "Adam Curry",
+          "role": "host"
+        }
+      ],
+      "hasValue": true,
+      "funding": null
+    },
+    {
+      "episodeId": 30402003077,
+      "guid": "bball-26",
+      "feedId": 6524027,
+      "showTitle": "Boostagram Ball",
+      "showAuthor": "",
+      "showImage": "https://noagendaassets.com/enc/1690556352.157_bball-show-art-black.png",
+      "title": "Boostagram Ball - Episode 26",
+      "description": "Boostagram Ball Episode 26 November 20th 2024 Boostagram Ball is a music podcast where we automatically switch to the artists' wallet when playing their songs Use a modern podcast app from podcastapps.com to support the show and the music:...",
+      "published": "2024-11-20T20:17:32Z",
+      "durationSec": 4470,
+      "audioUrl": "https://op3.dev/e/mp3s.nashownotes.com/BBALL-26-2024-11-20-Final.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://noagendaassets.com/enc/1690556352.157_bball-show-art-black.png",
+      "link": "https://www.boostagramball.com/boostagram-ball-episode-26/",
+      "persons": [
+        {
+          "name": "Adam Curry",
+          "role": "host"
+        }
+      ],
+      "hasValue": true,
+      "funding": null
+    },
+    {
+      "episodeId": 29526283672,
+      "guid": "bball-25",
+      "feedId": 6524027,
+      "showTitle": "Boostagram Ball",
+      "showAuthor": "",
+      "showImage": "https://noagendaassets.com/enc/1690556352.157_bball-show-art-black.png",
+      "title": "Boostagram Ball - Episode 25",
+      "description": "Boostagram Ball Episode 25 October 23d 2024 Boostagram Ball is a music podcast where we automatically switch to the artists' wallet when playing their songs Use a modern podcast app from podcastapps.com to support the show and the music: F...",
+      "published": "2024-10-23T19:14:51Z",
+      "durationSec": 4254,
+      "audioUrl": "https://op3.dev/e/mp3s.nashownotes.com/BBall-25-2024-10-23-Final.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://noagendaassets.com/enc/1690556352.157_bball-show-art-black.png",
+      "link": "https://www.boostagramball.com/boostagram-ball-episode-25/",
+      "persons": [
+        {
+          "name": "Adam Curry",
+          "role": "host"
+        }
+      ],
+      "hasValue": true,
+      "funding": null
+    },
+    {
+      "episodeId": 58357282689,
+      "guid": "d1c81579-ac54-4270-9174-4544caad51ff",
+      "feedId": 788603,
+      "showTitle": "Fall of Civilizations Podcast",
+      "showAuthor": "",
+      "showImage": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/43131353/5bf8fedc5204badc.jpg",
+      "title": "21. Majapahit - Empire of the Islands",
+      "description": "Beneath the shade of an Indonesian teak forest, a great brick gateway stands in ruins... In this episode, I want to tell the story of the Majapahit Empire of medieval Indonesia. I want to show how this empire of the islands grew up on the...",
+      "published": "2026-07-31T16:00:00Z",
+      "durationSec": 16270,
+      "audioUrl": "https://traffic.megaphone.fm/APO5468803676.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/43131353/5bf8fedc5204badc.jpg",
+      "link": "https://podcasters.spotify.com/pod/show/paulmmcooper/episodes/21--Majapahit---Empire-of-the-Islands-e3mof97",
+      "persons": [],
+      "hasValue": false,
+      "funding": null
+    },
+    {
+      "episodeId": 45064740774,
+      "guid": "d3cce01b-65a7-4b91-a845-e8ecfc12b590",
+      "feedId": 788603,
+      "showTitle": "Fall of Civilizations Podcast",
+      "showAuthor": "",
+      "showImage": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/43131353/5bf8fedc5204badc.jpg",
+      "title": "20. Persia - An Empire in Ashes",
+      "description": "In the highlands of the Iranian Plateau, a collection of enormous pillars reach up to the sky... In this episode, we tell the story of the Achaemenid Persian Empire. Find out how this remarkable ancient power sprung up from the rubble of a...",
+      "published": "2025-11-12T14:39:57Z",
+      "durationSec": 19718,
+      "audioUrl": "https://traffic.megaphone.fm/APO9318872854.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43131353/43131353-1762850891620-48c1eba1e498a.jpg",
+      "link": "https://podcasters.spotify.com/pod/show/paulmmcooper/episodes/20--Persia---An-Empire-in-Ashes-e3aq6f3",
+      "persons": [],
+      "hasValue": false,
+      "funding": null
+    },
+    {
+      "episodeId": 30843102145,
+      "guid": "tag:soundcloud,2010:tracks/1970519687",
+      "feedId": 788603,
+      "showTitle": "Fall of Civilizations Podcast",
+      "showAuthor": "",
+      "showImage": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/43131353/5bf8fedc5204badc.jpg",
+      "title": "19. The Mongols - Terror of the Steppe (Part 2)",
+      "description": "In the far east of the Eurasian steppe, the sound of hoofbeats is growing...In this episode we travel along the vast grassland corridor of the steppe, to hear one of the most remarkable and unlikely stories from medieval history - the stor...",
+      "published": "2024-12-09T00:00:00Z",
+      "durationSec": 9880,
+      "audioUrl": "https://traffic.megaphone.fm/APO2079893865.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43131353/215095b788571a50.jpg",
+      "link": "https://podcasters.spotify.com/pod/show/paulmmcooper/episodes/19--The-Mongols---Terror-of-the-Steppe-Part-2-e2vc2g5",
+      "persons": [],
+      "hasValue": false,
+      "funding": null
+    },
+    {
+      "episodeId": 64745903376,
+      "guid": "55a10c7a-f960-483d-80d7-dccbbaa66fce",
+      "feedId": 6813728,
+      "showTitle": "This Week in Bitcoin",
+      "showAuthor": "",
+      "showImage": "https://feeds.fountain.fm/40huHEEF6JMPGYctMuUI/files/COVER_ART---DEFAULT---a9f70eee-3044-4471-ab5d-7c6a50ce9e7a.jpg",
+      "title": "136: BIP110 - The Failed Fork",
+      "description": "BIP110 started as a fight over spam and turned into movment based on vibes. How it played out, and why I changed my mind. Episode Links Boost from the Web Strike - Ultra-low fees, high trading limits, and easy loans. Buy Sats on Ri...",
+      "published": "2026-12-16T19:55:57Z",
+      "durationSec": 2554,
+      "audioUrl": "https://feeds.fountain.fm/40huHEEF6JMPGYctMuUI/items/ySr47gAz1o1o9kVIHqAD/files/AUDIO---DEFAULT---v8aXDVBRMOfUnJwezenl.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://feeds.fountain.fm/40huHEEF6JMPGYctMuUI/items/ySr47gAz1o1o9kVIHqAD/files/COVER_ART---DEFAULT---Q7DSqEQBp0g809zMbNgz.jpg",
+      "link": "https://boost.jupiterbroadcasting.com/?show=twib",
+      "persons": [],
+      "hasValue": false,
+      "funding": null
+    },
+    {
+      "episodeId": 64412276297,
+      "guid": "932f1c0b-0aeb-4fa4-a6dd-89b0beef1e9c",
+      "feedId": 6813728,
+      "showTitle": "This Week in Bitcoin",
+      "showAuthor": "",
+      "showImage": "https://feeds.fountain.fm/40huHEEF6JMPGYctMuUI/files/COVER_ART---DEFAULT---a9f70eee-3044-4471-ab5d-7c6a50ce9e7a.jpg",
+      "title": "135: Bitcoin's Final Boss",
+      "description": "A rumor that AI cracked Bitcoin sent traders running, but the real story is how far away a quantum attack still is and why preparing for one has sparked a fight over Satoshi's coins. Episode Links Boost from the Web Strike - Ultra-low...",
+      "published": "2026-12-09T23:37:33Z",
+      "durationSec": 4324,
+      "audioUrl": "https://feeds.fountain.fm/40huHEEF6JMPGYctMuUI/items/wYsbhpx2GJ3erpKaAJix/files/AUDIO---DEFAULT---sXmBwdkkFZVgTlPbmr3N.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://feeds.fountain.fm/40huHEEF6JMPGYctMuUI/items/wYsbhpx2GJ3erpKaAJix/files/COVER_ART---DEFAULT---05fc57e0-68b4-45b4-8977-256b905c9e41.jpg",
+      "link": "https://boost.jupiterbroadcasting.com/?show=twib",
+      "persons": [],
+      "hasValue": false,
+      "funding": null
+    },
+    {
+      "episodeId": 64068374625,
+      "guid": "3eac9ad5-4f07-44ee-8f27-c2688729e5eb",
+      "feedId": 6813728,
+      "showTitle": "This Week in Bitcoin",
+      "showAuthor": "",
+      "showImage": "https://feeds.fountain.fm/40huHEEF6JMPGYctMuUI/files/COVER_ART---DEFAULT---a9f70eee-3044-4471-ab5d-7c6a50ce9e7a.jpg",
+      "title": "134: The Exit Door",
+      "description": "The Fed is poised to hike and billions have fled Bitcoin ETFs, but when gold heads for the same exit, what is the Fed missing? Episode Links Boost from the Web Strike - Ultra-low fees, high trading limits, and easy loans. Buy Sats o...",
+      "published": "2026-12-02T20:46:29Z",
+      "durationSec": 3538,
+      "audioUrl": "https://feeds.fountain.fm/40huHEEF6JMPGYctMuUI/items/mSAUEs4NfRkAqurzAqDz/files/AUDIO---DEFAULT---KVjLs7OqTOMJsAMdml0l.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://feeds.fountain.fm/40huHEEF6JMPGYctMuUI/items/mSAUEs4NfRkAqurzAqDz/files/COVER_ART---DEFAULT---ssqaakqmnN0Zete1Zt4j.jpg",
+      "link": "https://boost.jupiterbroadcasting.com/?show=twib",
+      "persons": [],
+      "hasValue": false,
+      "funding": null
+    },
+    {
+      "episodeId": 63572030859,
+      "guid": "4344a4d3-4f9e-4212-861d-ce6ade567291",
+      "feedId": 7053501,
+      "showTitle": "Field Recording podcast by CSB",
+      "showAuthor": "",
+      "showImage": "https://media.redcircle.com/images/2024/10/15/16/9366c925-a44e-48e9-bd67-c2db11bb34c7_csb-pod.jpg",
+      "title": "Episode 00047",
+      "description": "Cars drive near the ticking light, Green to red, then back to bright. Birds are singing overhead, Soft notes where the engines thread.",
+      "published": "2026-11-22T11:25:23Z",
+      "durationSec": 336,
+      "audioUrl": "https://audio4.redcircle.com/episodes/2e5d9434-f50a-4f13-aee3-00c22bd35544/stream.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://media.redcircle.com/images/2024/10/15/16/9366c925-a44e-48e9-bd67-c2db11bb34c7_csb-pod.jpg",
+      "link": "https://redcircle.com/shows/d35a8293-f3dd-4186-959f-e0f1211da2df/episodes/2e5d9434-f50a-4f13-aee3-00c22bd35544",
+      "persons": [],
+      "hasValue": false,
+      "funding": null
+    },
+    {
+      "episodeId": 39876602832,
+      "guid": "083b73b2-0e3c-44a1-94f0-b3dcfdfab6ef",
+      "feedId": 7053501,
+      "showTitle": "Field Recording podcast by CSB",
+      "showAuthor": "",
+      "showImage": "https://media.redcircle.com/images/2024/10/15/16/9366c925-a44e-48e9-bd67-c2db11bb34c7_csb-pod.jpg",
+      "title": "Episode 00046",
+      "description": "Rain taps a gentle rhythm on the dim-lit street; Puddles mirror city lights in silver sighs; Thunder rolls afar, while lightning splits the heat; A lone car splashes past - then hush, and rain replies.",
+      "published": "2025-07-14T12:49:57Z",
+      "durationSec": 410,
+      "audioUrl": "https://audio4.redcircle.com/episodes/b2b333d4-e1cb-4461-b222-f0d589f68d92/stream.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://media.redcircle.com/images/2024/10/15/16/9366c925-a44e-48e9-bd67-c2db11bb34c7_csb-pod.jpg",
+      "link": "https://redcircle.com/shows/d35a8293-f3dd-4186-959f-e0f1211da2df/episodes/b2b333d4-e1cb-4461-b222-f0d589f68d92",
+      "persons": [],
+      "hasValue": false,
+      "funding": null
+    },
+    {
+      "episodeId": 38432873693,
+      "guid": "a0023d41-a1ec-4ab3-aea2-f1b7fc48c21c",
+      "feedId": 7053501,
+      "showTitle": "Field Recording podcast by CSB",
+      "showAuthor": "",
+      "showImage": "https://media.redcircle.com/images/2024/10/15/16/9366c925-a44e-48e9-bd67-c2db11bb34c7_csb-pod.jpg",
+      "title": "Episode 00045",
+      "description": "Sky-bound silver bird, engine's rising song; Runway dwindles small as lift becomes a glide; Airbus greets the blue where cotton clouds belong; Carrying earthbound dreams on winds of worldwide pride.",
+      "published": "2025-06-10T18:57:31Z",
+      "durationSec": 186,
+      "audioUrl": "https://audio4.redcircle.com/episodes/c5162fe3-180f-42ea-8c99-444f2d072a50/stream.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://media.redcircle.com/images/2025/6/10/19/30f7e97f-5055-46ca-b401-ab0dfa3696dc_art-for-45.jpg",
+      "link": "https://redcircle.com/shows/d35a8293-f3dd-4186-959f-e0f1211da2df/episodes/c5162fe3-180f-42ea-8c99-444f2d072a50",
+      "persons": [],
+      "hasValue": false,
+      "funding": null
+    },
+    {
+      "episodeId": 65043268352,
+      "guid": "1bc992f4-706e-400e-b3fd-95a6a32623c8",
+      "feedId": 4533035,
+      "showTitle": "Curry and The Keeper",
+      "showAuthor": "",
+      "showImage": "https://feeds.fountain.fm/DjVscbSJe0mY5GP2xcKJ/files/COVER_ART---DEFAULT---c1ec3dd8-4c8c-4a14-ab5c-28d38aec85ed.jpg",
+      "title": "155: Hot Mic!",
+      "description": "Hot mic! Pastor Jimmy asked Adam and Tina to film \"The Buzz,\" the church's new announcement segment, in one take, and now they want to take the act on the road. Adam remembers his own TV pilot called The Buzz (and the one fan it had: the B...",
+      "published": "2026-12-22T23:24:10Z",
+      "durationSec": 3241,
+      "audioUrl": "https://feeds.fountain.fm/DjVscbSJe0mY5GP2xcKJ/items/mKQdkzIWGNQuukY5rPui/files/AUDIO---DEFAULT---be0e7e87-2aa8-410e-9f58-fffc555b8e9e.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://feeds.fountain.fm/DjVscbSJe0mY5GP2xcKJ/items/mKQdkzIWGNQuukY5rPui/files/COVER_ART---DEFAULT---dd2e83ea-42a6-4e8e-b7d6-6efbe00fe28f.jpg",
+      "link": "https://fountain.fm/episode/LCNF6KgBlmN1oiDH8TtY",
+      "persons": [],
+      "hasValue": false,
+      "funding": null
+    },
+    {
+      "episodeId": 64704338270,
+      "guid": "6908b14e-4d06-4a9e-b48c-b8c345370489",
+      "feedId": 4533035,
+      "showTitle": "Curry and The Keeper",
+      "showAuthor": "",
+      "showImage": "https://feeds.fountain.fm/DjVscbSJe0mY5GP2xcKJ/files/COVER_ART---DEFAULT---c1ec3dd8-4c8c-4a14-ab5c-28d38aec85ed.jpg",
+      "title": "154: Christmas Soiree",
+      "description": "Pop the cork! Tina comes to the mic a few Prosecco cranberry ice cubes in, straight from her first Christmas girlfriends' soiree, where Adam wore an apron and served all afternoon. \"Everyone said my husband wouldn't do that.\" Then the char...",
+      "published": "2026-12-15T23:39:53Z",
+      "durationSec": 4085,
+      "audioUrl": "https://feeds.fountain.fm/DjVscbSJe0mY5GP2xcKJ/items/56eIT3guxkHTrse25o5M/files/AUDIO---DEFAULT---378c96a4-c6a2-4bea-8343-28075449ff62.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://feeds.fountain.fm/DjVscbSJe0mY5GP2xcKJ/items/56eIT3guxkHTrse25o5M/files/COVER_ART---DEFAULT---7ea9544e-8fc9-4a93-bdc8-c6f7b09189e7.jpg",
+      "link": "https://fountain.fm/episode/SPTn5drR21mAxGtDrVVb",
+      "persons": [],
+      "hasValue": false,
+      "funding": null
+    },
+    {
+      "episodeId": 64361357280,
+      "guid": "b0306745-aec8-4411-adaa-b8c309abb4e0",
+      "feedId": 4533035,
+      "showTitle": "Curry and The Keeper",
+      "showAuthor": "",
+      "showImage": "https://feeds.fountain.fm/DjVscbSJe0mY5GP2xcKJ/files/COVER_ART---DEFAULT---c1ec3dd8-4c8c-4a14-ab5c-28d38aec85ed.jpg",
+      "title": "153: Abi-Jail",
+      "description": "Pop the cork! Adam pours a small glass of the house wine to get over the trauma of the Rodecaster spill (four dead buttons now). The Hearties report says goodbye to Abi-Jail, and Tina falls asleep during a Christmas movie. Then the big Fre...",
+      "published": "2026-12-08T23:38:19Z",
+      "durationSec": 4537,
+      "audioUrl": "https://feeds.fountain.fm/DjVscbSJe0mY5GP2xcKJ/items/iLzabigpqjL19eLogfbh/files/AUDIO---DEFAULT---f2542a28-2fa6-4b65-867e-0121baf8f6b2.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://feeds.fountain.fm/DjVscbSJe0mY5GP2xcKJ/items/iLzabigpqjL19eLogfbh/files/COVER_ART---DEFAULT---e2af97b2-f6f4-452e-9be4-869738b0048f.jpg",
+      "link": "https://fountain.fm/episode/pYxWflO4xOyTIVIVFCSy",
+      "persons": [],
+      "hasValue": false,
+      "funding": null
+    },
+    {
+      "episodeId": 64997099610,
+      "guid": "https://gaytalk20.com/?p=9127",
+      "feedId": 428672,
+      "showTitle": "Gay Talk 2.0: An LGBT PodCast",
+      "showAuthor": "GayTalk 2.0: An LGBT Podcast",
+      "showImage": "https://gaytalk20.com/wp-content/uploads/powerpress/GayTalk_2.0_-_Apple_Podcast_Logo_-_3000x3000_10.29.2019.jpg",
+      "title": "Episode 494 - It's Christmas Week, Are We Ready?",
+      "description": "Episode Summary Coming Soon! Listen now on Apple Podcasts, Spotify, and YouTube Music Follow us: @GayTalk2.0 Support on Patreon and catch the live stream on recording day These are stories shared with us...",
+      "published": "2026-12-22T01:49:52Z",
+      "durationSec": 5000,
+      "audioUrl": "https://media.blubrry.com/gay_talk_20_the_ultimate/traffic.libsyn.com/gaytalk20/Episode_494_-_Its_Christmas_Week_Are_We_Ready.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://gaytalk20.com/wp-content/uploads/powerpress/GayTalk_2.0_-_Apple_Podcast_Logo_-_3000x3000_10.29.2019.jpg",
+      "link": "https://gaytalk20.com/episode-494-its-christmas-week-are-we-ready/",
+      "persons": [],
+      "hasValue": false,
+      "funding": {
+        "url": "https://www.patreon.com/bePatron?u=3589096",
+        "message": "Patreon"
+      }
+    },
+    {
+      "episodeId": 64657353124,
+      "guid": "https://gaytalk20.com/?p=9118",
+      "feedId": 428672,
+      "showTitle": "Gay Talk 2.0: An LGBT PodCast",
+      "showAuthor": "GayTalk 2.0: An LGBT Podcast",
+      "showImage": "https://gaytalk20.com/wp-content/uploads/powerpress/GayTalk_2.0_-_Apple_Podcast_Logo_-_3000x3000_10.29.2019.jpg",
+      "title": "Episode 493 - The Holiday Dish Served Cold",
+      "description": "This week on Gay Talk 2.0, Trish is back in his rightful seat alongside Tom and J-Bear for a chaotic, hilarious, and heartfelt holiday catch-up. The crew kicks things off...",
+      "published": "2026-12-15T02:56:47Z",
+      "durationSec": 4023,
+      "audioUrl": "https://media.blubrry.com/gay_talk_20_the_ultimate/traffic.libsyn.com/secure/gaytalk20/Episode_493_-_The_Holiday_Dish_Served_Cold.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://gaytalk20.com/wp-content/uploads/powerpress/GayTalk_2.0_-_Apple_Podcast_Logo_-_3000x3000_10.29.2019.jpg",
+      "link": "https://gaytalk20.com/episode-493-the-holiday-dish-served-cold/",
+      "persons": [],
+      "hasValue": false,
+      "funding": {
+        "url": "https://www.patreon.com/bePatron?u=3589096",
+        "message": "Patreon"
+      }
+    },
+    {
+      "episodeId": 64317562865,
+      "guid": "https://gaytalk20.com/?p=9109",
+      "feedId": 428672,
+      "showTitle": "Gay Talk 2.0: An LGBT PodCast",
+      "showAuthor": "GayTalk 2.0: An LGBT Podcast",
+      "showImage": "https://gaytalk20.com/wp-content/uploads/powerpress/GayTalk_2.0_-_Apple_Podcast_Logo_-_3000x3000_10.29.2019.jpg",
+      "title": "Episode 492 - Where In The World Is Trish?",
+      "description": "This week on Gay Talk 2.0, Trish is out living her fancy board-meeting life, so Tom and J-Bear welcome Hope back to the studio for a hilarious, heartfelt, and politically...",
+      "published": "2026-12-08T02:30:19Z",
+      "durationSec": 4651,
+      "audioUrl": "https://media.blubrry.com/gay_talk_20_the_ultimate/traffic.libsyn.com/secure/gaytalk20/Episode_492_-_Where_In_The_World_Is_Trish.mp3",
+      "audioType": "audio/mpeg",
+      "audioLength": 0,
+      "image": "https://gaytalk20.com/wp-content/uploads/powerpress/GayTalk_2.0_-_Apple_Podcast_Logo_-_3000x3000_10.29.2019.jpg",
+      "link": "https://gaytalk20.com/episode-492-where-in-the-world-is-trish/",
+      "persons": [],
+      "hasValue": false,
+      "funding": {
+        "url": "https://www.patreon.com/bePatron?u=3589096",
+        "message": "Patreon"
+      }
+    }
+  ],
+  "podrollEdges": [
+    {
+      "fromFeedId": 41504,
+      "toFeedId": 650774,
+      "kind": "recommends"
+    },
+    {
+      "fromFeedId": 41504,
+      "toFeedId": 920666,
+      "kind": "recommends"
+    },
+    {
+      "fromFeedId": 41504,
+      "toFeedId": 4533035,
+      "kind": "recommends"
+    },
+    {
+      "fromFeedId": 41504,
+      "toFeedId": 6524027,
+      "kind": "recommends"
+    },
+    {
+      "fromFeedId": 205878,
+      "toFeedId": 920666,
+      "kind": "recommends"
+    },
+    {
+      "fromFeedId": 220972,
+      "toFeedId": 920666,
+      "kind": "recommends"
+    },
+    {
+      "fromFeedId": 434322,
+      "toFeedId": 920666,
+      "kind": "recommends"
+    },
+    {
+      "fromFeedId": 480983,
+      "toFeedId": 41504,
+      "kind": "recommends"
+    },
+    {
+      "fromFeedId": 480983,
+      "toFeedId": 920666,
+      "kind": "recommends"
+    },
+    {
+      "fromFeedId": 540927,
+      "toFeedId": 920666,
+      "kind": "recommends"
+    },
+    {
+      "fromFeedId": 624721,
+      "toFeedId": 920666,
+      "kind": "recommends"
+    },
+    {
+      "fromFeedId": 901876,
+      "toFeedId": 41504,
+      "kind": "recommends"
+    },
+    {
+      "fromFeedId": 920666,
+      "toFeedId": 41504,
+      "kind": "recommends"
+    },
+    {
+      "fromFeedId": 920666,
+      "toFeedId": 205878,
+      "kind": "recommends"
+    },
+    {
+      "fromFeedId": 920666,
+      "toFeedId": 540927,
+      "kind": "recommends"
+    },
+    {
+      "fromFeedId": 920666,
+      "toFeedId": 788603,
+      "kind": "recommends"
+    },
+    {
+      "fromFeedId": 920666,
+      "toFeedId": 1333070,
+      "kind": "recommends"
+    },
+    {
+      "fromFeedId": 920666,
+      "toFeedId": 6524027,
+      "kind": "recommends"
+    },
+    {
+      "fromFeedId": 920666,
+      "toFeedId": 6813728,
+      "kind": "recommends"
+    },
+    {
+      "fromFeedId": 920666,
+      "toFeedId": 7053501,
+      "kind": "recommends"
+    },
+    {
+      "fromFeedId": 924764,
+      "toFeedId": 41504,
+      "kind": "recommends"
+    },
+    {
+      "fromFeedId": 946122,
+      "toFeedId": 41504,
+      "kind": "recommends"
+    },
+    {
+      "fromFeedId": 1370301,
+      "toFeedId": 41504,
+      "kind": "recommends"
+    },
+    {
+      "fromFeedId": 4033098,
+      "toFeedId": 41504,
+      "kind": "recommends"
+    }
+  ]
+}

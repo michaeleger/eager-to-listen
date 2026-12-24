@@ -1,0 +1,32 @@
+{
+  "userName": "Adam / Michael",
+  "topics": [
+    "podcasting",
+    "open source",
+    "linux",
+    "technology",
+    "news",
+    "bitcoin",
+    "indie"
+  ],
+  "preferredCategories": [
+    "Technology",
+    "News",
+    "Politics",
+    "Comedy",
+    "Business"
+  ],
+  "seedFeedIds": [
+    920666,
+    41504
+  ],
+  "language": "en",
+  "preferFunding": true,
+  "preferV4v": true,
+  "maxRecommendations": 25,
+  "maxPerShow": 2,
+  "hideDownvotedEpisodes": true,
+  "feedTitle": "Eager Discovery - Recommended Podcasts",
+  "feedLink": "http://localhost:8765/recommendations.xml",
+  "feedDescription": "Local CPU-ranked podcast episode recommendations with thumbs-up and thumbs-down learning."
+}

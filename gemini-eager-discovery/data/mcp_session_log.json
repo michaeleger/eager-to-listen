@@ -1,0 +1,952 @@
+{
+  "generatedAt": "2026-12-23T07:40:56Z",
+  "endpoint": "https://podcastindexrobot.com/mcp",
+  "serverInfo": {
+    "name": "Podcast Robot",
+    "title": "Podcast Robot - Podcast Index: discovery, serendipity, clips, what's new",
+    "version": "0.1.0",
+    "websiteUrl": "https://podcastindexrobot.com"
+  },
+  "toolsAvailable": [
+    "start_here",
+    "get_clips",
+    "transcript_search",
+    "make_clip",
+    "episode_outline",
+    "chapter_search",
+    "feed_tags",
+    "podroll_walk",
+    "podcasts_near",
+    "recommendations",
+    "most_recommended",
+    "grade_feed",
+    "index_stats",
+    "add_to_index",
+    "copycat_feeds",
+    "copycat_hosts",
+    "search_podcasts",
+    "search_people",
+    "get_podcast",
+    "get_episodes",
+    "get_episode",
+    "trending",
+    "surprise_me",
+    "recent",
+    "live_now",
+    "whats_new",
+    "value_info",
+    "podping_events",
+    "feed_activity"
+  ],
+  "totalRequests": 46,
+  "calls": [
+    {
+      "id": 1,
+      "method": "initialize",
+      "params": {
+        "protocolVersion": "2025-03-26",
+        "capabilities": {},
+        "clientInfo": {
+          "name": "eager-discovery-seeder",
+          "version": "1.0.0"
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 145,
+      "ok": true,
+      "summary": {
+        "serverInfo": {
+          "name": "Podcast Robot",
+          "title": "Podcast Robot - Podcast Index: discovery, serendipity, clips, what's new",
+          "version": "0.1.0",
+          "websiteUrl": "https://podcastindexrobot.com"
+        },
+        "protocolVersion": "2025-03-26"
+      }
+    },
+    {
+      "id": 2,
+      "method": "tools/list",
+      "params": null,
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 351,
+      "ok": true,
+      "summary": {
+        "toolCount": 29
+      }
+    },
+    {
+      "id": 3,
+      "method": "tools/call",
+      "params": {
+        "name": "start_here",
+        "arguments": {
+          "prefs": {
+            "language": "en",
+            "topics": [
+              "podcasting",
+              "technology",
+              "linux",
+              "open source",
+              "news"
+            ]
+          }
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 245,
+      "ok": true,
+      "summary": {}
+    },
+    {
+      "id": 4,
+      "method": "tools/call",
+      "params": {
+        "name": "get_podcast",
+        "arguments": {
+          "feed": "920666"
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 276,
+      "ok": true,
+      "summary": {
+        "feedId": 920666,
+        "title": "Podcasting 2.0"
+      }
+    },
+    {
+      "id": 5,
+      "method": "tools/call",
+      "params": {
+        "name": "get_podcast",
+        "arguments": {
+          "feed": "41504"
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 180,
+      "ok": true,
+      "summary": {
+        "feedId": 41504,
+        "title": "No Agenda Show"
+      }
+    },
+    {
+      "id": 6,
+      "method": "tools/call",
+      "params": {
+        "name": "search_podcasts",
+        "arguments": {
+          "query": "Podcasting 2.0",
+          "mode": "title",
+          "max_results": 3
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 338,
+      "ok": true,
+      "summary": {
+        "count": 3,
+        "feedsCount": 3
+      }
+    },
+    {
+      "id": 7,
+      "method": "tools/call",
+      "params": {
+        "name": "search_podcasts",
+        "arguments": {
+          "query": "No Agenda",
+          "mode": "title",
+          "max_results": 3
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 231,
+      "ok": true,
+      "summary": {
+        "count": 2,
+        "feedsCount": 2
+      }
+    },
+    {
+      "id": 8,
+      "method": "tools/call",
+      "params": {
+        "name": "search_podcasts",
+        "arguments": {
+          "query": "Linux",
+          "mode": "term",
+          "max_results": 5
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 230,
+      "ok": true,
+      "summary": {
+        "count": 5,
+        "feedsCount": 5
+      }
+    },
+    {
+      "id": 9,
+      "method": "tools/call",
+      "params": {
+        "name": "search_podcasts",
+        "arguments": {
+          "query": "open source",
+          "mode": "term",
+          "max_results": 5
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 253,
+      "ok": true,
+      "summary": {
+        "count": 5,
+        "feedsCount": 5
+      }
+    },
+    {
+      "id": 10,
+      "method": "tools/call",
+      "params": {
+        "name": "search_podcasts",
+        "arguments": {
+          "query": "bitcoin",
+          "mode": "term",
+          "max_results": 5,
+          "value4value_only": true
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 349,
+      "ok": true,
+      "summary": {
+        "count": 5,
+        "feedsCount": 5
+      }
+    },
+    {
+      "id": 11,
+      "method": "tools/call",
+      "params": {
+        "name": "search_podcasts",
+        "arguments": {
+          "query": "tech news",
+          "mode": "term",
+          "max_results": 5
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 235,
+      "ok": true,
+      "summary": {
+        "count": 4,
+        "feedsCount": 4
+      }
+    },
+    {
+      "id": 12,
+      "method": "tools/call",
+      "params": {
+        "name": "recommendations",
+        "arguments": {
+          "feed": "920666",
+          "max_results": 8
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 213,
+      "ok": true,
+      "summary": {
+        "feedId": 920666,
+        "title": "Podcasting 2.0",
+        "popularity": 81,
+        "recommendedByCount": 8,
+        "recommendsCount": 8
+      }
+    },
+    {
+      "id": 13,
+      "method": "tools/call",
+      "params": {
+        "name": "recommendations",
+        "arguments": {
+          "feed": "41504",
+          "max_results": 8
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 337,
+      "ok": true,
+      "summary": {
+        "feedId": 41504,
+        "title": "No Agenda Show",
+        "popularity": 42,
+        "recommendedByCount": 8,
+        "recommendsCount": 4
+      }
+    },
+    {
+      "id": 14,
+      "method": "tools/call",
+      "params": {
+        "name": "most_recommended",
+        "arguments": {
+          "medium": "podcast",
+          "max_results": 8
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 146,
+      "ok": true,
+      "summary": {
+        "count": 8,
+        "feedsCount": 8
+      }
+    },
+    {
+      "id": 15,
+      "method": "tools/call",
+      "params": {
+        "name": "trending",
+        "arguments": {
+          "language": "en",
+          "max_results": 8
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 218,
+      "ok": true,
+      "summary": {
+        "count": 8,
+        "feedsCount": 8
+      }
+    },
+    {
+      "id": 16,
+      "method": "tools/call",
+      "params": {
+        "name": "get_episodes",
+        "arguments": {
+          "feed": "920666",
+          "max_results": 3
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 226,
+      "ok": true,
+      "summary": {
+        "count": 3,
+        "episodesCount": 3
+      }
+    },
+    {
+      "id": 17,
+      "method": "tools/call",
+      "params": {
+        "name": "feed_tags",
+        "arguments": {
+          "feed": "920666",
+          "max_items": 1
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 209,
+      "ok": true,
+      "summary": {
+        "feedId": 920666,
+        "title": "Podcasting 2.0",
+        "itemCount": 213,
+        "fundingCount": 1,
+        "podrollCount": 8
+      }
+    },
+    {
+      "id": 18,
+      "method": "tools/call",
+      "params": {
+        "name": "get_episodes",
+        "arguments": {
+          "feed": "41504",
+          "max_results": 3
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 239,
+      "ok": true,
+      "summary": {
+        "count": 3,
+        "episodesCount": 3
+      }
+    },
+    {
+      "id": 19,
+      "method": "tools/call",
+      "params": {
+        "name": "feed_tags",
+        "arguments": {
+          "feed": "41504",
+          "max_items": 1
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 191,
+      "ok": true,
+      "summary": {
+        "feedId": 41504,
+        "title": "No Agenda Show",
+        "itemCount": 250,
+        "fundingCount": 1,
+        "podrollCount": 4
+      }
+    },
+    {
+      "id": 20,
+      "method": "tools/call",
+      "params": {
+        "name": "get_episodes",
+        "arguments": {
+          "feed": "66844",
+          "max_results": 3
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 282,
+      "ok": true,
+      "summary": {
+        "count": 3,
+        "episodesCount": 3
+      }
+    },
+    {
+      "id": 21,
+      "method": "tools/call",
+      "params": {
+        "name": "feed_tags",
+        "arguments": {
+          "feed": "66844",
+          "max_items": 1
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 497,
+      "ok": true,
+      "summary": {
+        "feedId": 66844,
+        "title": "This Week in Linux",
+        "itemCount": 364
+      }
+    },
+    {
+      "id": 22,
+      "method": "tools/call",
+      "params": {
+        "name": "get_episodes",
+        "arguments": {
+          "feed": "393502",
+          "max_results": 3
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 574,
+      "ok": true,
+      "summary": {
+        "count": 3,
+        "episodesCount": 3
+      }
+    },
+    {
+      "id": 23,
+      "method": "tools/call",
+      "params": {
+        "name": "get_episodes",
+        "arguments": {
+          "feed": "7412645",
+          "max_results": 3
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 485,
+      "ok": true,
+      "summary": {
+        "count": 3,
+        "episodesCount": 3
+      }
+    },
+    {
+      "id": 24,
+      "method": "tools/call",
+      "params": {
+        "name": "get_episodes",
+        "arguments": {
+          "feed": "518991",
+          "max_results": 3
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 307,
+      "ok": true,
+      "summary": {
+        "count": 3,
+        "episodesCount": 3
+      }
+    },
+    {
+      "id": 25,
+      "method": "tools/call",
+      "params": {
+        "name": "feed_tags",
+        "arguments": {
+          "feed": "518991",
+          "max_items": 1
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 585,
+      "ok": true,
+      "summary": {
+        "feedId": 518991,
+        "title": "Open Source Security",
+        "itemCount": 557
+      }
+    },
+    {
+      "id": 26,
+      "method": "tools/call",
+      "params": {
+        "name": "get_episodes",
+        "arguments": {
+          "feed": "255177",
+          "max_results": 3
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 382,
+      "ok": true,
+      "summary": {
+        "count": 3,
+        "episodesCount": 3
+      }
+    },
+    {
+      "id": 27,
+      "method": "tools/call",
+      "params": {
+        "name": "feed_tags",
+        "arguments": {
+          "feed": "255177",
+          "max_items": 1
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 623,
+      "ok": true,
+      "summary": {
+        "feedId": 255177,
+        "title": "Bitcoin News Alerts | Daily BTC Macro Signal",
+        "itemCount": 1957
+      }
+    },
+    {
+      "id": 28,
+      "method": "tools/call",
+      "params": {
+        "name": "get_episodes",
+        "arguments": {
+          "feed": "775111",
+          "max_results": 3
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 227,
+      "ok": true,
+      "summary": {
+        "count": 3,
+        "episodesCount": 3
+      }
+    },
+    {
+      "id": 29,
+      "method": "tools/call",
+      "params": {
+        "name": "feed_tags",
+        "arguments": {
+          "feed": "775111",
+          "max_items": 1
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 233,
+      "ok": true,
+      "summary": {
+        "feedId": 775111,
+        "title": "The Chip Mahoney Show | Crypto Investing & Tokenization",
+        "itemCount": 108
+      }
+    },
+    {
+      "id": 30,
+      "method": "tools/call",
+      "params": {
+        "name": "get_episodes",
+        "arguments": {
+          "feed": "7682459",
+          "max_results": 3
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 807,
+      "ok": true,
+      "summary": {
+        "count": 3,
+        "episodesCount": 3
+      }
+    },
+    {
+      "id": 31,
+      "method": "tools/call",
+      "params": {
+        "name": "feed_tags",
+        "arguments": {
+          "feed": "7682459",
+          "max_items": 1
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 285,
+      "ok": true,
+      "summary": {
+        "feedId": 7682459,
+        "title": "AI Radar Italia: News Tech e AI",
+        "itemCount": 322
+      }
+    },
+    {
+      "id": 32,
+      "method": "tools/call",
+      "params": {
+        "name": "get_episodes",
+        "arguments": {
+          "feed": "7419584",
+          "max_results": 3
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 211,
+      "ok": true,
+      "summary": {
+        "count": 3,
+        "episodesCount": 3
+      }
+    },
+    {
+      "id": 33,
+      "method": "tools/call",
+      "params": {
+        "name": "feed_tags",
+        "arguments": {
+          "feed": "7419584",
+          "max_items": 1
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 235,
+      "ok": true,
+      "summary": {
+        "feedId": 7419584,
+        "title": "Stephan's Daily Tech News",
+        "itemCount": 38
+      }
+    },
+    {
+      "id": 34,
+      "method": "tools/call",
+      "params": {
+        "name": "get_episodes",
+        "arguments": {
+          "feed": "205878",
+          "max_results": 3
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 210,
+      "ok": true,
+      "summary": {
+        "count": 3,
+        "episodesCount": 3
+      }
+    },
+    {
+      "id": 35,
+      "method": "tools/call",
+      "params": {
+        "name": "feed_tags",
+        "arguments": {
+          "feed": "205878",
+          "max_items": 1
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 247,
+      "ok": true,
+      "summary": {
+        "feedId": 205878,
+        "title": "Buzzcast",
+        "itemCount": 274,
+        "podrollCount": 11
+      }
+    },
+    {
+      "id": 36,
+      "method": "tools/call",
+      "params": {
+        "name": "get_episodes",
+        "arguments": {
+          "feed": "1333070",
+          "max_results": 3
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 197,
+      "ok": true,
+      "summary": {
+        "count": 3,
+        "episodesCount": 3
+      }
+    },
+    {
+      "id": 37,
+      "method": "tools/call",
+      "params": {
+        "name": "feed_tags",
+        "arguments": {
+          "feed": "1333070",
+          "max_items": 1
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 227,
+      "ok": true,
+      "summary": {
+        "feedId": 1333070,
+        "title": "Podnews Weekly Review",
+        "itemCount": 322,
+        "fundingCount": 1,
+        "podrollCount": 9
+      }
+    },
+    {
+      "id": 38,
+      "method": "tools/call",
+      "params": {
+        "name": "get_episodes",
+        "arguments": {
+          "feed": "540927",
+          "max_results": 3
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 255,
+      "ok": true,
+      "summary": {
+        "count": 3,
+        "episodesCount": 3
+      }
+    },
+    {
+      "id": 39,
+      "method": "tools/call",
+      "params": {
+        "name": "feed_tags",
+        "arguments": {
+          "feed": "540927",
+          "max_items": 1
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 2265,
+      "ok": true,
+      "summary": {
+        "feedId": 540927,
+        "title": "New Media Show (Audio)",
+        "itemCount": 617
+      }
+    },
+    {
+      "id": 40,
+      "method": "tools/call",
+      "params": {
+        "name": "get_episodes",
+        "arguments": {
+          "feed": "6524027",
+          "max_results": 3
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 265,
+      "ok": true,
+      "summary": {
+        "count": 3,
+        "episodesCount": 3
+      }
+    },
+    {
+      "id": 41,
+      "method": "tools/call",
+      "params": {
+        "name": "feed_tags",
+        "arguments": {
+          "feed": "6524027",
+          "max_items": 1
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 235,
+      "ok": true,
+      "summary": {
+        "feedId": 6524027,
+        "title": "Boostagram Ball",
+        "itemCount": 28
+      }
+    },
+    {
+      "id": 42,
+      "method": "tools/call",
+      "params": {
+        "name": "get_episodes",
+        "arguments": {
+          "feed": "788603",
+          "max_results": 3
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 193,
+      "ok": true,
+      "summary": {
+        "count": 3,
+        "episodesCount": 3
+      }
+    },
+    {
+      "id": 43,
+      "method": "tools/call",
+      "params": {
+        "name": "get_episodes",
+        "arguments": {
+          "feed": "6813728",
+          "max_results": 3
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 239,
+      "ok": true,
+      "summary": {
+        "count": 3,
+        "episodesCount": 3
+      }
+    },
+    {
+      "id": 44,
+      "method": "tools/call",
+      "params": {
+        "name": "get_episodes",
+        "arguments": {
+          "feed": "7053501",
+          "max_results": 3
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 192,
+      "ok": true,
+      "summary": {
+        "count": 3,
+        "episodesCount": 3
+      }
+    },
+    {
+      "id": 45,
+      "method": "tools/call",
+      "params": {
+        "name": "get_episodes",
+        "arguments": {
+          "feed": "4533035",
+          "max_results": 3
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 185,
+      "ok": true,
+      "summary": {
+        "count": 3,
+        "episodesCount": 3
+      }
+    },
+    {
+      "id": 46,
+      "method": "tools/call",
+      "params": {
+        "name": "get_episodes",
+        "arguments": {
+          "feed": "428672",
+          "max_results": 3
+        }
+      },
+      "endpoint": "https://podcastindexrobot.com/mcp",
+      "httpStatus": 200,
+      "durationMs": 544,
+      "ok": true,
+      "summary": {
+        "count": 3,
+        "episodesCount": 3
+      }
+    }
+  ]
+}

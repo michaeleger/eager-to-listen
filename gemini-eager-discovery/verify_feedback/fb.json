@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "votes": [
+    {
+      "vote": "up",
+      "episodeId": 64958084717,
+      "feedId": 518991,
+      "title": "Are we using tools or are tools using us with Jessica",
+      "showTitle": "Open Source Security",
+      "author": "Josh Bressers",
+      "categories": [
+        "Technology"
+      ],
+      "tokens": [
+        "using",
+        "tools",
+        "jessica",
+        "open",
+        "source",
+        "security"
+      ],
+      "timestamp": "2026-12-23T07:48:29Z"
+    },
+    {
+      "vote": "down",
+      "episodeId": 64511561614,
+      "feedId": 920666,
+      "title": "Episode 280: \"Cridle Tickle\"",
+      "showTitle": "Podcasting 2.0",
+      "author": "Podcast Index LLC",
+      "categories": [
+        "News",
+        "Politics",
+        "Technology"
+      ],
+      "tokens": [
+        "cridle",
+        "tickle",
+        "podcasting"
+      ],
+      "timestamp": "2026-12-23T07:48:29Z"
+    }
+  ],
+  "learnedWeights": {
+    "shows": {
+      "518991": 1.0,
+      "920666": -1.0
+    },
+    "categories": {
+      "technology": 0.0,
+      "news": -1.0,
+      "politics": -1.0
+    },
+    "authors": {
+      "josh bressers": 1.0,
+      "podcast index llc": -1.0
+    },
+    "tokens": {
+      "using": 0.5,
+      "tools": 0.5,
+      "jessica": 0.5,
+      "open": 0.5,
+      "source": 0.5,
+      "security": 0.5,
+      "cridle": -0.5,
+      "tickle": -0.5,
+      "podcasting": -0.5
+    }
+  }
+}

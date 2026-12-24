@@ -1,0 +1,30 @@
+You are working for Michael Eger on his homelab computer 5by5. Your current working directory is /home/aiuser/projects/adam-podcast-app-gemini-20261223 . This is a NEW, empty project folder created for this task.
+
+PERMISSIONS AND LIMITS
+- You MAY write files, but ONLY inside /home/aiuser/projects/adam-podcast-app-gemini-20261223 . Build the app here.
+- Do NOT modify, delete, move, or create anything in any other folder, including other projects under ~/projects (eager-to-listen, podcast-rss, xmeta, guest-scout, podcastindex-mcp, etc.), ~/aiscripts, ~/.gemini, or system folders. You may READ other projects for reference only (for example to see how the existing Eager to Listen Android project builds with Gradle).
+- Do NOT run "agy mcp add" or otherwise change any global or user configuration. If you want to use an MCP server, call it directly (for example with curl JSON-RPC from this folder) or configure it only with files inside this folder.
+- Do NOT send, post, publish, email, push to GitHub, or message anyone.
+- Do NOT install system packages (no sudo). Use tools already installed: Android SDK at /home/aiuser/Android/Sdk (build-tools 36.0.0, platforms android-34/36/37.0), Android Studio at ~/android-studio with a bundled JDK at /home/aiuser/android-studio/jbr (Java 25; there is no "java" on PATH, so set JAVA_HOME=/home/aiuser/android-studio/jbr), Gradle 9.6.0 cached in ~/.gradle/wrapper/dists, Python 3, Node 24. adb is at ~/Android/Sdk/platform-tools/adb. There may be no emulator or device attached; a successful APK build is enough.
+- Do NOT embed a Podcast Index API key or secret in any code or file, and do NOT set up a public proxy or public MCP server that passes requests through to the Podcast Index API. Do not print any secret.
+- Use ASCII only in files you write.
+- Do not ask questions; nobody can answer during this run. Make reasonable choices and record them.
+
+ADAM CURRY'S PROMPT (posted on X, Nov 28, 2026, https://x.com/adamcurry/status/2126790185773838353), verbatim:
+"Using https://podcastindexrobot.com use your space to build me a fully functioning podcast app that uses my preferences that you know about to select and discover new episodes and podcasts for me that also has the ability to subscribe to podcasts and if they have a funding tag I want to a big button right in the middle of their artwork that either says donate or whatever the funding tag has as their text in addition I want skip buttons as well as audio enhancement if I don't like the sound of the podcast"
+
+MICHAEL'S CONTEXT (honor these modifications without replacing Adam's prompt):
+- Michael is building Eager to Listen, an open-source Android/Linux podcast player.
+- He modified Adam's idea so the recommendation and discovery engine outputs an RSS feed he can use on mobile, plus thumbs-up and thumbs-down feedback to teach the script.
+- He would prefer a script without AI at runtime if that works, using CPU instead of tokens.
+- He thinks the script could run on a local copy of the Podcast Index database. Eager to Listen ships a 25,000-show subset, has an optional API key that is not in the build, and falls back to iTunes.
+- Podcast Index terms forbid embedding the key in client-side or open-source code and forbid a public proxy or MCP server that passes requests through to their API.
+
+WHAT TO DO
+1. https://podcastindexrobot.com is a remote MCP server (endpoint https://podcastindexrobot.com/mcp, Streamable HTTP, no auth; guide at https://podcastindexrobot.com/llms.txt). Try connecting to it AS AN MCP SERVER (JSON-RPC: initialize, tools/list, tools/call) and use its tools to gather real podcast data for discovery and recommendations. Record exactly how you used the site (MCP calls, web page fetch, or not used) in NOTES.md, including the commands or requests you made.
+2. Build something that actually runs, not just a design. Prefer an Android app (the SDK is available); a local web app or Linux app is acceptable if Android is not practical. Say which you built.
+3. The app should cover Adam's prompt: discover and recommend episodes/podcasts from preferences, subscribe to podcasts, a big funding/donate button in the middle of the artwork when a show has a podcast:funding tag (using the tag's text, or "Donate" if none), skip forward/back buttons, and audio enhancement (for example loudness normalization / EQ / voice boost) the user can toggle.
+4. Michael's modifications: a recommendation/discovery engine that writes an RSS file of recommendations (valid RSS 2.0, e.g. out/recommendations.xml) usable on mobile, plus thumbs-up and thumbs-down feedback that is stored and used by the engine on later runs to adjust recommendations. Prefer plain local code with no AI at runtime.
+5. Data: you may use Podcast Robot MCP data collected during this build to seed a local data file in this folder, or public RSS feeds. If you use sample data, say so clearly. Do not use any API key.
+6. If you built an Android project, try building it (e.g. ./gradlew assembleDebug) and record the result. Run the recommendation engine and produce the RSS file.
+7. Write NOTES.md in this folder describing: how podcastindexrobot.com was used; what was built and the file paths; the data source for discovery/recommendations; whether a recommendation RSS was produced and where; whether thumbs up/down feedback is implemented and how; how to run everything; build results; and any blockers. Finish with a short summary in your final response.

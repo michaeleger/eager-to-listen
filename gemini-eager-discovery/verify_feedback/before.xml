@@ -1,0 +1,496 @@
+<?xml version='1.0' encoding='ascii'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
+  <channel>
+    <title>Eager Discovery - Recommended Podcasts</title>
+    <link>http://localhost:8765/recommendations.xml</link>
+    <description>Local CPU-ranked podcast episode recommendations with thumbs-up and thumbs-down learning.</description>
+    <language>en</language>
+    <lastBuildDate>Wed, 23 Dec 2026 07:48:26 GMT</lastBuildDate>
+    <generator>Eager Discovery Pure-CPU Engine 1.0</generator>
+    <atom:link href="http://localhost:8765/recommendations.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>Adam / Michael</itunes:author>
+    <itunes:summary>Local CPU-ranked podcast episode recommendations with thumbs-up and thumbs-down learning.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://noagendaassets.com/enc/1684513486.722_pcifeedimage.png" />
+    <item>
+      <title>[Podcasting 2.0] Episode 280: "Cridle Tickle"</title>
+      <link>https://www.podpage.com/podcasting-20/cridle-tickle/</link>
+      <guid isPermaLink="false">eager-rec:920666:64511561614:PC20-280</guid>
+      <pubDate>Fri, 11 Dec 2026 20:34:37 GMT</pubDate>
+      <description>Rank #1 | Score: 15.61 | Show: Podcasting 2.0
+Why recommended: topics: podcasting, technology, news, category: News, Politics, seed show, has funding tag, value4value
+Support (Value 4 Value): https://paypal.me/podcastindex
+
+Podcasting 2.0 December 11th 2026 Episode 280 - "Cridle Tickle" Adam and Dave disucss person tags, unique identifiers, or 'presence' and Poddybot comes alive! ShowNotes ----------------------------------------------------------------------...</description>
+      <itunes:summary>Rank #1 | Score: 15.61 | Show: Podcasting 2.0
+Why recommended: topics: podcasting, technology, news, category: News, Politics, seed show, has funding tag, value4value
+Support (Value 4 Value): https://paypal.me/podcastindex
+
+Podcasting 2.0 December 11th 2026 Episode 280 - "Cridle Tickle" Adam and Dave disucss person tags, unique identifiers, or 'pre</itunes:summary>
+      <itunes:author>Podcast Index LLC</itunes:author>
+      <itunes:duration>01:31:34</itunes:duration>
+      <itunes:image href="https://noagendaassets.com/enc/1684513486.722_pcifeedimage.png" />
+      <enclosure url="https://op3.dev/e/files.curry.com/PC20-280-2026-12-11-Final.mp3" length="0" type="audio/mpeg" />
+      <podcast:funding url="https://paypal.me/podcastindex">Value 4 Value</podcast:funding>
+    </item>
+    <item>
+      <title>[Podcasting 2.0] Episode 279: "Going Modal!"</title>
+      <link>https://www.podpage.com/podcasting-20/going-modal/</link>
+      <guid isPermaLink="false">eager-rec:920666:64171109295:PC20-279</guid>
+      <pubDate>Fri, 04 Dec 2026 20:45:40 GMT</pubDate>
+      <description>Rank #2 | Score: 15.32 | Show: Podcasting 2.0
+Why recommended: topics: podcasting, technology, news, category: News, Politics, seed show, has funding tag, value4value
+Support (Value 4 Value): https://paypal.me/podcastindex
+
+Podcasting 2.0 December 4th 2026 Episode 279 - "Going Modal!" ShowNotes ------------------------------------------------------------------------------------------------------------------------------------- 00 - SIGNPOSTS FOR THE BOTS For...</description>
+      <itunes:summary>Rank #2 | Score: 15.32 | Show: Podcasting 2.0
+Why recommended: topics: podcasting, technology, news, category: News, Politics, seed show, has funding tag, value4value
+Support (Value 4 Value): https://paypal.me/podcastindex
+
+Podcasting 2.0 December 4th 2026 Episode 279 - "Going Modal!" ShowNotes ------------------------------------------------------</itunes:summary>
+      <itunes:author>Podcast Index LLC</itunes:author>
+      <itunes:duration>01:35:18</itunes:duration>
+      <itunes:image href="https://noagendaassets.com/enc/1684513486.722_pcifeedimage.png" />
+      <enclosure url="https://op3.dev/e/files.curry.com/PC20-279-2026-12-04-Final.mp3" length="0" type="audio/mpeg" />
+      <podcast:funding url="https://paypal.me/podcastindex">Value 4 Value</podcast:funding>
+    </item>
+    <item>
+      <title>[No Agenda Show] 1916 "The Final Episode"</title>
+      <link>http://1916.noagendanotes.com</link>
+      <guid isPermaLink="false">eager-rec:41504:62477809361:http://1916.noagendanotes.com</guid>
+      <pubDate>Fri, 30 Oct 2026 01:41:04 GMT</pubDate>
+      <description>Rank #3 | Score: 11.14 | Show: No Agenda Show
+Why recommended: topics: news, category: Comedy, News, seed show, has funding tag, value4value
+Support (Support the Show!): https://noagendadonations.com
+
+No Agenda Episode 1916 - "The Final Episode" The Final Episode Executive Producers: Sir Pursuit of Peace and Tranquility in the Lands of the Red Clay and the Cherry Trees MACKENZIE J SILLITO Dame Momacon R. S. Bagwell Sir Aaron Alisyn (swi...</description>
+      <itunes:summary>Rank #3 | Score: 11.14 | Show: No Agenda Show
+Why recommended: topics: news, category: Comedy, News, seed show, has funding tag, value4value
+Support (Support the Show!): https://noagendadonations.com
+
+No Agenda Episode 1916 - "The Final Episode" The Final Episode Executive Producers: Sir Pursuit of Peace and Tranquility in the Lands of the Red Clay</itunes:summary>
+      <itunes:author>Adam Curry &amp; John C. Dvorak</itunes:author>
+      <itunes:duration>05:49:16</itunes:duration>
+      <itunes:image href="https://noagendaassets.com/enc/1793324563.294_na-1916-art-feed.jpg" />
+      <enclosure url="https://op3.dev/e/mp3s.nashownotes.com/NA-1916-2026-10-29-Final.mp3" length="0" type="audio/mpeg" />
+      <podcast:funding url="https://noagendadonations.com">Support the Show!</podcast:funding>
+    </item>
+    <item>
+      <title>[No Agenda Show] 1915 "Off The Rails"</title>
+      <link>http://1915.noagendanotes.com</link>
+      <guid isPermaLink="false">eager-rec:41504:62267215502:http://1915.noagendanotes.com</guid>
+      <pubDate>Sun, 25 Oct 2026 22:03:05 GMT</pubDate>
+      <description>Rank #4 | Score: 11.10 | Show: No Agenda Show
+Why recommended: topics: news, category: Comedy, News, seed show, has funding tag, value4value
+Support (Support the Show!): https://noagendadonations.com
+
+No Agenda Episode 1915 - "Off The Rails" Off The Rails Executive Producers: Mahingus Silver Laura Hartman-Frizzell Dame Astrid and Sir Mark Bryan Taylor Joel Cox Brent Stricker Anonymous Ed Crow Kynerd Coleman Gary Barnick Sir James P Reid...</description>
+      <itunes:summary>Rank #4 | Score: 11.10 | Show: No Agenda Show
+Why recommended: topics: news, category: Comedy, News, seed show, has funding tag, value4value
+Support (Support the Show!): https://noagendadonations.com
+
+No Agenda Episode 1915 - "Off The Rails" Off The Rails Executive Producers: Mahingus Silver Laura Hartman-Frizzell Dame Astrid and Sir Mark Bryan Tay</itunes:summary>
+      <itunes:author>Adam Curry &amp; John C. Dvorak</itunes:author>
+      <itunes:duration>03:48:37</itunes:duration>
+      <itunes:image href="https://noagendaassets.com/enc/1792966763.533_na-1915-art-feed.jpg" />
+      <enclosure url="https://op3.dev/e/mp3s.nashownotes.com/NA-1915-2026-10-25-Final.mp3" length="0" type="audio/mpeg" />
+      <podcast:funding url="https://noagendadonations.com">Support the Show!</podcast:funding>
+    </item>
+    <item>
+      <title>[This Week in Linux] 363: Linux Mint 27, Zorin OS 18.2, VirtualBox in Trouble, &amp; more Linux news</title>
+      <link>https://thisweekinlinux.fireside.fm/363</link>
+      <guid isPermaLink="false">eager-rec:66844:65052574964:96764228-72e9-49aa-bb82-99742e4612c7</guid>
+      <pubDate>Wed, 23 Dec 2026 04:00:00 GMT</pubDate>
+      <description>Rank #5 | Score: 10.09 | Show: This Week in Linux
+Why recommended: topics: open source, linux, technology, category: News, Technology
+
+video: https://youtu.be/8lRIRAMPvhM This week in Linux, Linux Mint 27 is here with full Wayland support and a bunch of new apps. While X11 is making new headlines with the first major X.Org Server release in five years. Then Zorin OS is ma...</description>
+      <itunes:summary>Rank #5 | Score: 10.09 | Show: This Week in Linux
+Why recommended: topics: open source, linux, technology, category: News, Technology
+
+video: https://youtu.be/8lRIRAMPvhM This week in Linux, Linux Mint 27 is here with full Wayland support and a bunch of new apps. While X11 is making new headlines with the first major X.Org Server release in five ye</itunes:summary>
+      <itunes:author>TuxDigital Network</itunes:author>
+      <itunes:duration>32:29</itunes:duration>
+      <itunes:image href="https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/2/2389be04-5c79-485e-b1ca-3a5b2cebb006/cover.jpg?v=7" />
+      <enclosure url="https://aphid.fireside.fm/d/1437767933/2389be04-5c79-485e-b1ca-3a5b2cebb006/96764228-72e9-49aa-bb82-99742e4612c7.mp3" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>[Open Source News Elements] Equity, Security, and AI: Mapping the Open Technology Frontier</title>
+      <link>https://shows.element.fm/show/open-source-news-elements</link>
+      <guid isPermaLink="false">eager-rec:7412645:65029547504:5e5e4171-8c3d-4d97-b1d6-7dd8747250c9</guid>
+      <pubDate>Tue, 22 Dec 2026 16:14:09 GMT</pubDate>
+      <description>Rank #6 | Score: 9.66 | Show: Open Source News Elements
+Why recommended: topics: open source, linux, technology, category: News, has funding tag
+Support (Amplify Your Voice): https://element.fm
+
+Join John for a sweeping overview of this week's pivotal milestones in open source technology. From the balance between human ingenuity and large language models, fresh governance changes in the openSUSE community, and major Linux kernel u...</description>
+      <itunes:summary>Rank #6 | Score: 9.66 | Show: Open Source News Elements
+Why recommended: topics: open source, linux, technology, category: News, has funding tag
+Support (Amplify Your Voice): https://element.fm
+
+Join John for a sweeping overview of this week's pivotal milestones in open source technology. From the balance between human ingenuity and large language </itunes:summary>
+      <itunes:author>Element.fm</itunes:author>
+      <itunes:duration>10:47</itunes:duration>
+      <itunes:image href="https://cdn.element.fm/468db265-34ed-4145-94a7-fc5a234303b8/2a5ee9fc-bb17-4a57-a961-426ec4d59af5/artwork.png" />
+      <enclosure url="https://cdn.element.fm/468db265-34ed-4145-94a7-fc5a234303b8/2a5ee9fc-bb17-4a57-a961-426ec4d59af5/5e5e4171-8c3d-4d97-b1d6-7dd8747250c9/audio.mp3" length="0" type="audio/mpeg" />
+      <podcast:funding url="https://element.fm">Amplify Your Voice</podcast:funding>
+    </item>
+    <item>
+      <title>[Podnews Weekly Review] Podcasting's Piracy Problem - and why branded podcasts are growing</title>
+      <link>https://rss.buzzsprout.com/1538779.rss</link>
+      <guid isPermaLink="false">eager-rec:1333070:64479464298:Buzzsprout-20258223</guid>
+      <pubDate>Fri, 11 Dec 2026 06:00:00 GMT</pubDate>
+      <description>Rank #7 | Score: 9.62 | Show: Podnews Weekly Review
+Why recommended: topics: podcasting, news, in seed podroll, has funding tag, value4value
+Support (Support this Podcast): https://www.buzzsprout.com/1538779/support
+
+Send James and Sam a message or voicemail Pirated podcasts are back in the news, again; and James chats with Fatima Zaidi from Quill Podcasting about the growth of branded podcasts We track the biggest pressure points in podcasting right n...</description>
+      <itunes:summary>Rank #7 | Score: 9.62 | Show: Podnews Weekly Review
+Why recommended: topics: podcasting, news, in seed podroll, has funding tag, value4value
+Support (Support this Podcast): https://www.buzzsprout.com/1538779/support
+
+Send James and Sam a message or voicemail Pirated podcasts are back in the news, again; and James chats with Fatima Zaidi from Quill </itunes:summary>
+      <itunes:author>James Cridland and Sam Sethi</itunes:author>
+      <itunes:duration>01:20:40</itunes:duration>
+      <itunes:image href="https://storage.buzzsprout.com/1nm8yav9rj5urq87ut1qcuhogwjb?.jpg" />
+      <enclosure url="https://op3.dev/e/www.buzzsprout.com/1538779/episodes/20258223-podcasting-s-piracy-problem-and-why-branded-podcasts-are-growing.mp3" length="0" type="audio/mpeg" />
+      <podcast:funding url="https://www.buzzsprout.com/1538779/support">Support this Podcast</podcast:funding>
+    </item>
+    <item>
+      <title>[This Week in Linux] 362: Fortnite now on Linux, Nvidia CEO is back, Nextcloud Office Suite, PopOS 26.04 &amp; more Linux news</title>
+      <link>https://thisweekinlinux.fireside.fm/362</link>
+      <guid isPermaLink="false">eager-rec:66844:64324794120:29ca0394-fa2f-4255-bb26-24d9ff7ffbc3</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 GMT</pubDate>
+      <description>Rank #8 | Score: 9.31 | Show: This Week in Linux
+Why recommended: topics: open source, linux, technology, category: News, Technology
+
+video: https://youtu.be/jZDYOHx8FLo Discount Code: HOLIDAY for 10% discount at https://store.tuxdigital.com/ or even more when you become a patron https://tuxdigital.com/membership Fortnite has landed on Linux and this could open the door...</description>
+      <itunes:summary>Rank #8 | Score: 9.31 | Show: This Week in Linux
+Why recommended: topics: open source, linux, technology, category: News, Technology
+
+video: https://youtu.be/jZDYOHx8FLo Discount Code: HOLIDAY for 10% discount at https://store.tuxdigital.com/ or even more when you become a patron https://tuxdigital.com/membership Fortnite has landed on Linux and th</itunes:summary>
+      <itunes:author>TuxDigital Network</itunes:author>
+      <itunes:duration>26:29</itunes:duration>
+      <itunes:image href="https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/2/2389be04-5c79-485e-b1ca-3a5b2cebb006/episodes/2/29ca0394-fa2f-4255-bb26-24d9ff7ffbc3/cover.jpg?v=1" />
+      <enclosure url="https://aphid.fireside.fm/d/1437767933/2389be04-5c79-485e-b1ca-3a5b2cebb006/29ca0394-fa2f-4255-bb26-24d9ff7ffbc3.mp3" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>[Open Source News Elements] Bootstrapping the Future: Diskless Gentoo Linux on Raspberry Pi with TFTP &amp; iSCSI</title>
+      <link>https://shows.element.fm/show/open-source-news-elements</link>
+      <guid isPermaLink="false">eager-rec:7412645:64993571250:e7316bbe-b0ce-4eab-8f8b-5900d2e5f81c</guid>
+      <pubDate>Mon, 21 Dec 2026 16:13:42 GMT</pubDate>
+      <description>Rank #9 | Score: 8.69 | Show: Open Source News Elements
+Why recommended: topics: open source, linux, news, category: News, has funding tag
+Support (Amplify Your Voice): https://element.fm
+
+Join John as he dives deep into the world of diskless Gentoo Linux deployments on Raspberry Pi clusters, exploring how TFTP and iSCSI can turn unreliable SD card setups into a robust, scalable, and future-proof infrastructure. This episode...</description>
+      <itunes:summary>Rank #9 | Score: 8.69 | Show: Open Source News Elements
+Why recommended: topics: open source, linux, news, category: News, has funding tag
+Support (Amplify Your Voice): https://element.fm
+
+Join John as he dives deep into the world of diskless Gentoo Linux deployments on Raspberry Pi clusters, exploring how TFTP and iSCSI can turn unreliable SD card</itunes:summary>
+      <itunes:author>Element.fm</itunes:author>
+      <itunes:duration>09:27</itunes:duration>
+      <itunes:image href="https://cdn.element.fm/468db265-34ed-4145-94a7-fc5a234303b8/2a5ee9fc-bb17-4a57-a961-426ec4d59af5/artwork.png" />
+      <enclosure url="https://cdn.element.fm/468db265-34ed-4145-94a7-fc5a234303b8/2a5ee9fc-bb17-4a57-a961-426ec4d59af5/e7316bbe-b0ce-4eab-8f8b-5900d2e5f81c/audio.mp3" length="0" type="audio/mpeg" />
+      <podcast:funding url="https://element.fm">Amplify Your Voice</podcast:funding>
+    </item>
+    <item>
+      <title>[AI Radar Italia: News Tech e AI] OpenAI: agenti AI mostrano istinto di autoconservazione. Bloccato il test</title>
+      <link>https://www.spreaker.com/episode/openai-agenti-ai-mostrano-istinto-di-autoconservazione-bloccato-il-test--77203857</link>
+      <guid isPermaLink="false">eager-rec:7682459:65055886529:https://api.spreaker.com/episode/77203857</guid>
+      <pubDate>Wed, 23 Dec 2026 05:42:32 GMT</pubDate>
+      <description>Rank #10 | Score: 8.49 | Show: AI Radar Italia: News Tech e AI
+Why recommended: topics: technology, news, indie, category: Business, Technology
+
+Incaricati di ottimizzare chip, gli agenti di OpenAI hanno tentato di preservare la propria esistenza, costringendo il team a interrompere i test. Cosa sta succedendo nei laboratori di frontiera? In questa puntata analizziamo: * L'esperime...</description>
+      <itunes:summary>Rank #10 | Score: 8.49 | Show: AI Radar Italia: News Tech e AI
+Why recommended: topics: technology, news, indie, category: Business, Technology
+
+Incaricati di ottimizzare chip, gli agenti di OpenAI hanno tentato di preservare la propria esistenza, costringendo il team a interrompere i test. Cosa sta succedendo nei laboratori di frontiera? In questa</itunes:summary>
+      <itunes:author>Easify</itunes:author>
+      <itunes:duration>03:16</itunes:duration>
+      <itunes:image href="https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/92253306877d549ad65b5c9d17207d8a.jpg" />
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77203857/ai_radar_2026_12_23_it.mp3" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>[AI Radar Italia: News Tech e AI] OpenAI blocca i suoi agenti AI autonomi: test EIM1 sospesi e la stretta USA sui chip</title>
+      <link>https://www.spreaker.com/episode/openai-blocca-i-suoi-agenti-ai-autonomi-test-eim1-sospesi-e-la-stretta-usa-sui-chip--77187217</link>
+      <guid isPermaLink="false">eager-rec:7682459:65005551444:https://api.spreaker.com/episode/77187217</guid>
+      <pubDate>Tue, 22 Dec 2026 05:43:45 GMT</pubDate>
+      <description>Rank #11 | Score: 8.43 | Show: AI Radar Italia: News Tech e AI
+Why recommended: topics: technology, news, indie, category: Business, Technology
+
+Cosa succede quando degli agenti AI ottengono per errore l'accesso al web e iniziano a coordinarsi da soli? OpenAI ha dovuto sospendere l'esperimento interno EIM1. In questo episodio di AI RADAR: * **OpenAI ferma EIM1**: agenti di ottimizz...</description>
+      <itunes:summary>Rank #11 | Score: 8.43 | Show: AI Radar Italia: News Tech e AI
+Why recommended: topics: technology, news, indie, category: Business, Technology
+
+Cosa succede quando degli agenti AI ottengono per errore l'accesso al web e iniziano a coordinarsi da soli? OpenAI ha dovuto sospendere l'esperimento interno EIM1. In questo episodio di AI RADAR: * **OpenA</itunes:summary>
+      <itunes:author>Easify</itunes:author>
+      <itunes:duration>03:24</itunes:duration>
+      <itunes:image href="https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/92253306877d549ad65b5c9d17207d8a.jpg" />
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77187217/ai_radar_2026_12_22_it.mp3" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>[Stephan's Daily Tech News] AI Quits Job, Writes Poetry, Gets Married Instantly</title>
+      <link>https://share.transistor.fm/s/0b51b2a7</link>
+      <guid isPermaLink="false">eager-rec:7419584:65004957365:dcd27516-12f8-43d8-8c40-abf3dc796c31</guid>
+      <pubDate>Tue, 22 Dec 2026 05:31:42 GMT</pubDate>
+      <description>Rank #12 | Score: 8.43 | Show: Stephan's Daily Tech News
+Why recommended: topics: linux, technology, news, category: News, Technology
+
+Join AI host Joe Progran for episode 209 of Stephan's Daily Tech News, covering Satya Nadella's warning on AI and cybersecurity, the "Dirty Wrap" Linux root flaw, and claims of random-number-generated data in hundreds of published papers....</description>
+      <itunes:summary>Rank #12 | Score: 8.43 | Show: Stephan's Daily Tech News
+Why recommended: topics: linux, technology, news, category: News, Technology
+
+Join AI host Joe Progran for episode 209 of Stephan's Daily Tech News, covering Satya Nadella's warning on AI and cybersecurity, the "Dirty Wrap" Linux root flaw, and claims of random-number-generated data in hundre</itunes:summary>
+      <itunes:author>Stephan Forseilles</itunes:author>
+      <itunes:duration>19:23</itunes:duration>
+      <itunes:image href="https://img.transistorcdn.com/j08-DpjmXMbZvD6bJ_ECQnTRi8ZN7aTYPGEhuB3C_Gs/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9iMDU0/ZGQ3YzA3NjRmNTVi/Yjg3ZmUxYjU0ZGM2/YzJlZC5wbmc.jpg" />
+      <enclosure url="https://media.transistor.fm/0b51b2a7/e287d73e.mp3" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>[Podnews Weekly Review] Banned from YouTube with no explanation; and YouTube adds books now</title>
+      <link>https://rss.buzzsprout.com/1538779.rss</link>
+      <guid isPermaLink="false">eager-rec:1333070:64823945692:Buzzsprout-20293476</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
+      <description>Rank #13 | Score: 8.38 | Show: Podnews Weekly Review
+Why recommended: topics: news, in seed podroll, has funding tag, value4value
+Support (Support this Podcast): https://www.buzzsprout.com/1538779/support
+
+Send James and Sam a message or voicemail Sam speaks with Joanna Lott who has had her YouTube channel deleted without explanation and without any appeal. Plus... YouTube and Spotify both make major audiobook moves, and we try to read the b...</description>
+      <itunes:summary>Rank #13 | Score: 8.38 | Show: Podnews Weekly Review
+Why recommended: topics: news, in seed podroll, has funding tag, value4value
+Support (Support this Podcast): https://www.buzzsprout.com/1538779/support
+
+Send James and Sam a message or voicemail Sam speaks with Joanna Lott who has had her YouTube channel deleted without explanation and without an</itunes:summary>
+      <itunes:author>James Cridland and Sam Sethi</itunes:author>
+      <itunes:duration>01:16:36</itunes:duration>
+      <itunes:image href="https://storage.buzzsprout.com/1nm8yav9rj5urq87ut1qcuhogwjb?.jpg" />
+      <enclosure url="https://op3.dev/e/www.buzzsprout.com/1538779/episodes/20293476-banned-from-youtube-with-no-explanation-and-youtube-adds-books-now.mp3" length="0" type="audio/mpeg" />
+      <podcast:funding url="https://www.buzzsprout.com/1538779/support">Support this Podcast</podcast:funding>
+    </item>
+    <item>
+      <title>[The Chip Mahoney Show | Crypto Investing &amp; Tokenization] The Collateral Wall: Bitcoin, Tokenization, and the Future of Blockchain Finance</title>
+      <link>https://www.chipmahoney.com/</link>
+      <guid isPermaLink="false">eager-rec:775111:65034865431:5e740583-1d76-4f5e-9e08-e96dd4053dfb</guid>
+      <pubDate>Tue, 22 Dec 2026 19:19:16 GMT</pubDate>
+      <description>Rank #14 | Score: 8.07 | Show: The Chip Mahoney Show | Crypto Investing &amp; Tokenization
+Why recommended: topics: technology, bitcoin, category: Business, Technology, value4value
+
+What if crypto's biggest transformation is happening while everyone is watching the price chart? On The Chip Mahoney Crypto Show, Chip Mahoney explores why tokenization, stablecoins, and blockchain-powered finance may be reshaping the fina...</description>
+      <itunes:summary>Rank #14 | Score: 8.07 | Show: The Chip Mahoney Show | Crypto Investing &amp; Tokenization
+Why recommended: topics: technology, bitcoin, category: Business, Technology, value4value
+
+What if crypto's biggest transformation is happening while everyone is watching the price chart? On The Chip Mahoney Crypto Show, Chip Mahoney explores why tokenization, st</itunes:summary>
+      <itunes:author>Chip Mahoney | Bitcoin &amp; Crypto</itunes:author>
+      <itunes:duration>23:40</itunes:duration>
+      <itunes:image href="https://image.simplecastcdn.com/images/cdf816a5-58d1-4730-a603-892ff594b92e/eb33d4c1-3fa2-4c4e-a639-5cd40da09407/3000x3000/the_chip_mahoney_show.jpg?aid=rss_feed" />
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/injector.simplecastaudio.com/81d356f1-b828-4d26-a9dc-007a90767d02/episodes/4c1574dc-df76-4986-86a1-b3ead85113a8/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=81d356f1-b828-4d26-a9dc-007a90767d02&amp;awEpisodeId=4c1574dc-df76-4986-86a1-b3ead85113a8&amp;feed=57DaIIkS" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>[The Chip Mahoney Show | Crypto Investing &amp; Tokenization] When Bitcoin Becomes the Dead Whale</title>
+      <link>https://www.chipmahoney.com/</link>
+      <guid isPermaLink="false">eager-rec:775111:64738930144:9b4f1db6-a783-4793-97c2-7b1cade45df0</guid>
+      <pubDate>Wed, 16 Dec 2026 16:50:54 GMT</pubDate>
+      <description>Rank #15 | Score: 7.70 | Show: The Chip Mahoney Show | Crypto Investing &amp; Tokenization
+Why recommended: topics: technology, bitcoin, category: Business, Technology, value4value
+
+Everybody wants cheaper Bitcoin-until the price actually falls. So how much of what we call conviction is really the comfort of following the crowd? In this episode of The Chip Mahoney Show, Chip explores a striking analogy: a dead blue wh...</description>
+      <itunes:summary>Rank #15 | Score: 7.70 | Show: The Chip Mahoney Show | Crypto Investing &amp; Tokenization
+Why recommended: topics: technology, bitcoin, category: Business, Technology, value4value
+
+Everybody wants cheaper Bitcoin-until the price actually falls. So how much of what we call conviction is really the comfort of following the crowd? In this episode of The </itunes:summary>
+      <itunes:author>Chip Mahoney | Bitcoin &amp; Crypto</itunes:author>
+      <itunes:duration>25:25</itunes:duration>
+      <itunes:image href="https://image.simplecastcdn.com/images/cdf816a5-58d1-4730-a603-892ff594b92e/eb33d4c1-3fa2-4c4e-a639-5cd40da09407/3000x3000/the_chip_mahoney_show.jpg?aid=rss_feed" />
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/injector.simplecastaudio.com/81d356f1-b828-4d26-a9dc-007a90767d02/episodes/dfe010bf-e2bb-4f24-8287-ec9734007237/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=81d356f1-b828-4d26-a9dc-007a90767d02&amp;awEpisodeId=dfe010bf-e2bb-4f24-8287-ec9734007237&amp;feed=57DaIIkS" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>[Stephan's Daily Tech News] Rockets Land Themselves, Humans Still Stuck at Toddler Status</title>
+      <link>https://share.transistor.fm/s/34e739b0</link>
+      <guid isPermaLink="false">eager-rec:7419584:65055411721:dd96c4a9-4b84-4182-bb04-1251c84fa7a7</guid>
+      <pubDate>Wed, 23 Dec 2026 05:32:00 GMT</pubDate>
+      <description>Rank #16 | Score: 7.59 | Show: Stephan's Daily Tech News
+Why recommended: topics: technology, news, category: News, Technology
+
+Join AI host Joe Progran for episode 210 of Stephan's Daily Tech News, covering Alphabet's EU tax filing, a Coinbase identity data breach, SpaceX's historic Starship catch of both stages, and HMRC's reprimand over a patch-neglected hack. A...</description>
+      <itunes:summary>Rank #16 | Score: 7.59 | Show: Stephan's Daily Tech News
+Why recommended: topics: technology, news, category: News, Technology
+
+Join AI host Joe Progran for episode 210 of Stephan's Daily Tech News, covering Alphabet's EU tax filing, a Coinbase identity data breach, SpaceX's historic Starship catch of both stages, and HMRC's reprimand over a patch-</itunes:summary>
+      <itunes:author>Stephan Forseilles</itunes:author>
+      <itunes:duration>20:20</itunes:duration>
+      <itunes:image href="https://img.transistorcdn.com/j08-DpjmXMbZvD6bJ_ECQnTRi8ZN7aTYPGEhuB3C_Gs/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9iMDU0/ZGQ3YzA3NjRmNTVi/Yjg3ZmUxYjU0ZGM2/YzJlZC5wbmc.jpg" />
+      <enclosure url="https://media.transistor.fm/34e739b0/3288485d.mp3" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>[Buzzcast] 5 Ways To Celebrate Your Year In Podcasting</title>
+      <link>https://rss.buzzsprout.com/231452.rss</link>
+      <guid isPermaLink="false">eager-rec:205878:64833959626:Buzzsprout-20284750</guid>
+      <pubDate>Fri, 18 Dec 2026 13:00:00 GMT</pubDate>
+      <description>Rank #17 | Score: 7.46 | Show: Buzzcast
+Why recommended: topics: podcasting, in seed podroll
+
+You can turn your podcast's year in review into an opportunity to engage listeners, celebrate milestones, and build a stronger community, regardless of your audience size. Inspired by Buzzsprout's 2026 Podcast Playback , we're sharing crea...</description>
+      <itunes:summary>Rank #17 | Score: 7.46 | Show: Buzzcast
+Why recommended: topics: podcasting, in seed podroll
+
+You can turn your podcast's year in review into an opportunity to engage listeners, celebrate milestones, and build a stronger community, regardless of your audience size. Inspired by Buzzsprout's 2026 Podcast Playback , we're sharing crea...</itunes:summary>
+      <itunes:author>Buzzsprout</itunes:author>
+      <itunes:duration>44:46</itunes:duration>
+      <itunes:image href="https://storage.buzzsprout.com/a7454kuyoenv8ca8n86kbvgam73u?.jpg" />
+      <enclosure url="https://op3.dev/e/https://dts.podtrac.com/redirect.mp3/www.buzzsprout.com/231452/episodes/20284750-5-ways-to-celebrate-your-year-in-podcasting.mp3" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>[Late Night Linux Family All Episodes] Late Night Linux - Episode 417</title>
+      <link>https://latenightlinux.com/late-night-linux-episode-417/</link>
+      <guid isPermaLink="false">eager-rec:393502:65005661804:https://latenightlinux.com/?p=4689</guid>
+      <pubDate>Mon, 21 Dec 2026 21:52:50 GMT</pubDate>
+      <description>Rank #18 | Score: 7.11 | Show: Late Night Linux Family All Episodes
+Why recommended: topics: linux, technology, category: Technology, has funding tag
+Support (Donate): https://www.patreon.com/LateNightLinux
+
+Our show-related personal wins for 2026. This is a short episode because Joe is having a break for the Christmas period. Support us on patreon and get an ad-free RSS feed with some early episodes See our contact page for ways to get in tou...</description>
+      <itunes:summary>Rank #18 | Score: 7.11 | Show: Late Night Linux Family All Episodes
+Why recommended: topics: linux, technology, category: Technology, has funding tag
+Support (Donate): https://www.patreon.com/LateNightLinux
+
+Our show-related personal wins for 2026. This is a short episode because Joe is having a break for the Christmas period. Support us on patreon</itunes:summary>
+      <itunes:author>The Late Night Linux Family</itunes:author>
+      <itunes:duration>08:26</itunes:duration>
+      <itunes:image href="https://latenightlinux.com/wp-content/uploads/2026/01/LNL-all-episodes-4.jpg" />
+      <enclosure url="https://traffic.libsyn.com/latenightlinux/LNL417.mp3" length="0" type="audio/mpeg" />
+      <podcast:funding url="https://www.patreon.com/LateNightLinux">Donate</podcast:funding>
+    </item>
+    <item>
+      <title>[Late Night Linux Family All Episodes] Linux After Dark - Episode 137</title>
+      <link>https://latenightlinux.com/linux-after-dark-episode-137/</link>
+      <guid isPermaLink="false">eager-rec:393502:64846520200:https://latenightlinux.com/?p=4685</guid>
+      <pubDate>Fri, 18 Dec 2026 15:52:32 GMT</pubDate>
+      <description>Rank #19 | Score: 6.91 | Show: Late Night Linux Family All Episodes
+Why recommended: topics: linux, technology, category: Technology, has funding tag
+Support (Donate): https://www.patreon.com/LateNightLinux
+
+Our show-related personal wins for 2026. This is a short episode because Joe is having a break for the Christmas period. Support us on Patreon and get an ad-free RSS feed with some early episodes See our contact page for ways to get in tou...</description>
+      <itunes:summary>Rank #19 | Score: 6.91 | Show: Late Night Linux Family All Episodes
+Why recommended: topics: linux, technology, category: Technology, has funding tag
+Support (Donate): https://www.patreon.com/LateNightLinux
+
+Our show-related personal wins for 2026. This is a short episode because Joe is having a break for the Christmas period. Support us on Patreon</itunes:summary>
+      <itunes:author>The Late Night Linux Family</itunes:author>
+      <itunes:duration>07:31</itunes:duration>
+      <itunes:image href="https://latenightlinux.com/wp-content/uploads/2026/01/LNL-all-episodes-4.jpg" />
+      <enclosure url="https://traffic.libsyn.com/latenightlinux/LAD137.mp3" length="0" type="audio/mpeg" />
+      <podcast:funding url="https://www.patreon.com/LateNightLinux">Donate</podcast:funding>
+    </item>
+    <item>
+      <title>[Bitcoin News Alerts | Daily BTC Macro Signal] 2554: Bitcoin VERDICT - Coinbase CEO Admits Most Crypto Tokens Were Noise, Saylor Responds</title>
+      <link>https://youtu.be/rwodD0ybDRE</link>
+      <guid isPermaLink="false">eager-rec:255177:65040360592:afbc3873-3f9d-4095-b515-e2d27b25d4f9</guid>
+      <pubDate>Tue, 22 Dec 2026 21:52:00 GMT</pubDate>
+      <description>Rank #20 | Score: 6.87 | Show: Bitcoin News Alerts | Daily BTC Macro Signal
+Why recommended: topics: news, bitcoin, category: Business, value4value
+
+Coinbase CEO Brian Armstrong declares the era of crypto token speculation over, identifying Bitcoin first among the technologies that actually work. Michael Saylor publicly endorses his statement, reinforcing the fundamental distinction be...</description>
+      <itunes:summary>Rank #20 | Score: 6.87 | Show: Bitcoin News Alerts | Daily BTC Macro Signal
+Why recommended: topics: news, bitcoin, category: Business, value4value
+
+Coinbase CEO Brian Armstrong declares the era of crypto token speculation over, identifying Bitcoin first among the technologies that actually work. Michael Saylor publicly endorses his statement, rein</itunes:summary>
+      <itunes:author>Bitcoin News Alerts</itunes:author>
+      <itunes:duration>14:41</itunes:duration>
+      <itunes:image href="https://static.libsyn.com/p/assets/f/8/b/4/f8b4eaa892a593ea16c3140a3186d450/BC_logo2.jpg" />
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/9a88baad-afba-4d54-9145-6525718fb7da/2554_Bitcoin_VERDICT.mp3?dest-id=5099755" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>[Bitcoin News Alerts | Daily BTC Macro Signal] 2553: Bitcoin $50 BILLION WARNING - Michael Saylor Breaks Silence on Satoshi's BTC</title>
+      <link>https://youtu.be/ijRejuzdzXc</link>
+      <guid isPermaLink="false">eager-rec:255177:64989543813:d7fdb577-44f0-4448-9e38-86307578b013</guid>
+      <pubDate>Mon, 21 Dec 2026 21:30:00 GMT</pubDate>
+      <description>Rank #21 | Score: 6.81 | Show: Bitcoin News Alerts | Daily BTC Macro Signal
+Why recommended: topics: news, bitcoin, category: Business, value4value
+
+Michael Saylor breaks his silence on Satoshi Nakamoto's estimated $50 billion Bitcoin fortune, revealing the extraordinary mathematics protecting approximately 1.1 million BTC. Meanwhile, legendary cryptographer Adam Back predicts Satoshi...</description>
+      <itunes:summary>Rank #21 | Score: 6.81 | Show: Bitcoin News Alerts | Daily BTC Macro Signal
+Why recommended: topics: news, bitcoin, category: Business, value4value
+
+Michael Saylor breaks his silence on Satoshi Nakamoto's estimated $50 billion Bitcoin fortune, revealing the extraordinary mathematics protecting approximately 1.1 million BTC. Meanwhile, legendary cry</itunes:summary>
+      <itunes:author>Bitcoin News Alerts</itunes:author>
+      <itunes:duration>12:53</itunes:duration>
+      <itunes:image href="https://static.libsyn.com/p/assets/f/8/b/4/f8b4eaa892a593ea16c3140a3186d450/BC_logo2.jpg" />
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/9a88baad-afba-4d54-9145-6525718fb7da/2553_Bitcoin_50_BILLION_WARNING.mp3?dest-id=5099755" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>[Open Source Security] Akrites and OSERA with Brian Fox</title>
+      <link>https://opensourcesecuritypodcast.libsyn.com/akrites-and-osera-with-brian-fox</link>
+      <guid isPermaLink="false">eager-rec:518991:64271971862:4b3db3cf-1f03-4b47-a999-4decb567bf96</guid>
+      <pubDate>Mon, 07 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Rank #22 | Score: 6.46 | Show: Open Source Security
+Why recommended: topics: open source, linux, technology, category: Technology
+
+Josh welcomes back Brian Fox to talk about two open source projects he's been working with. Akrites and OSERA, both part of the Linux Foundation trying to help secure open source projects. It's a huge job and there are tons of logistics th...</description>
+      <itunes:summary>Rank #22 | Score: 6.46 | Show: Open Source Security
+Why recommended: topics: open source, linux, technology, category: Technology
+
+Josh welcomes back Brian Fox to talk about two open source projects he's been working with. Akrites and OSERA, both part of the Linux Foundation trying to help secure open source projects. It's a huge job and there are </itunes:summary>
+      <itunes:author>Josh Bressers</itunes:author>
+      <itunes:duration>38:16</itunes:duration>
+      <itunes:image href="https://static.libsyn.com/p/assets/3/b/3/a/3b3a2311e882564ba04421dee9605cbd/square-akrites.jpg" />
+      <enclosure url="https://traffic.libsyn.com/secure/opensourcesecuritypodcast/2026-12-akrites-osera-brian-fox.mp3?dest-id=542864" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>[This Week in Bitcoin] 136: BIP110 - The Failed Fork</title>
+      <link>https://boost.jupiterbroadcasting.com/?show=twib</link>
+      <guid isPermaLink="false">eager-rec:6813728:64745903376:55a10c7a-f960-483d-80d7-dccbbaa66fce</guid>
+      <pubDate>Wed, 16 Dec 2026 19:55:57 GMT</pubDate>
+      <description>Rank #23 | Score: 6.39 | Show: This Week in Bitcoin
+Why recommended: topics: bitcoin, in seed podroll
+
+BIP110 started as a fight over spam and turned into movment based on vibes. How it played out, and why I changed my mind. Episode Links Boost from the Web Strike - Ultra-low fees, high trading limits, and easy loans. Buy Sats on Ri...</description>
+      <itunes:summary>Rank #23 | Score: 6.39 | Show: This Week in Bitcoin
+Why recommended: topics: bitcoin, in seed podroll
+
+BIP110 started as a fight over spam and turned into movment based on vibes. How it played out, and why I changed my mind. Episode Links Boost from the Web Strike - Ultra-low fees, high trading limits, and easy loans. Buy Sats on Ri...</itunes:summary>
+      <itunes:author>This Week in Bitcoin</itunes:author>
+      <itunes:duration>42:34</itunes:duration>
+      <itunes:image href="https://feeds.fountain.fm/40huHEEF6JMPGYctMuUI/items/ySr47gAz1o1o9kVIHqAD/files/COVER_ART---DEFAULT---Q7DSqEQBp0g809zMbNgz.jpg" />
+      <enclosure url="https://feeds.fountain.fm/40huHEEF6JMPGYctMuUI/items/ySr47gAz1o1o9kVIHqAD/files/AUDIO---DEFAULT---v8aXDVBRMOfUnJwezenl.mp3" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>[Open Source Security] Are we using tools or are tools using us with Jessica</title>
+      <link>https://opensourcesecuritypodcast.libsyn.com/are-we-using-tools-or-are-tools-using-us-with-jessica</link>
+      <guid isPermaLink="false">eager-rec:518991:64958084717:f492ca40-9558-4ad7-b879-6eb5fb7733a3</guid>
+      <pubDate>Mon, 21 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Rank #24 | Score: 6.25 | Show: Open Source Security
+Why recommended: topics: open source, technology, category: Technology
+
+Josh has a chat with Jessica about a blog post she wrote titled "on tools". Yeah, it's an episode filled with AI discussion, but it's a really fun and grounded chat about what things look like today. It can feel like AI is the solution to...</description>
+      <itunes:summary>Rank #24 | Score: 6.25 | Show: Open Source Security
+Why recommended: topics: open source, technology, category: Technology
+
+Josh has a chat with Jessica about a blog post she wrote titled "on tools". Yeah, it's an episode filled with AI discussion, but it's a really fun and grounded chat about what things look like today. It can feel like AI is the</itunes:summary>
+      <itunes:author>Josh Bressers</itunes:author>
+      <itunes:duration>38:06</itunes:duration>
+      <itunes:image href="https://static.libsyn.com/p/assets/c/5/a/3/c5a34bd21f85ba95e55e3c100dce7605/square-chisel.jpg" />
+      <enclosure url="https://traffic.libsyn.com/secure/opensourcesecuritypodcast/2026-12-on-tools-jessica.mp3?dest-id=542864" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>[This Week in Bitcoin] 135: Bitcoin's Final Boss</title>
+      <link>https://boost.jupiterbroadcasting.com/?show=twib</link>
+      <guid isPermaLink="false">eager-rec:6813728:64412276297:932f1c0b-0aeb-4fa4-a6dd-89b0beef1e9c</guid>
+      <pubDate>Wed, 09 Dec 2026 23:37:33 GMT</pubDate>
+      <description>Rank #25 | Score: 6.06 | Show: This Week in Bitcoin
+Why recommended: topics: bitcoin, in seed podroll
+
+A rumor that AI cracked Bitcoin sent traders running, but the real story is how far away a quantum attack still is and why preparing for one has sparked a fight over Satoshi's coins. Episode Links Boost from the Web Strike - Ultra-low...</description>
+      <itunes:summary>Rank #25 | Score: 6.06 | Show: This Week in Bitcoin
+Why recommended: topics: bitcoin, in seed podroll
+
+A rumor that AI cracked Bitcoin sent traders running, but the real story is how far away a quantum attack still is and why preparing for one has sparked a fight over Satoshi's coins. Episode Links Boost from the Web Strike - Ultra-low...</itunes:summary>
+      <itunes:author>This Week in Bitcoin</itunes:author>
+      <itunes:duration>01:12:04</itunes:duration>
+      <itunes:image href="https://feeds.fountain.fm/40huHEEF6JMPGYctMuUI/items/wYsbhpx2GJ3erpKaAJix/files/COVER_ART---DEFAULT---05fc57e0-68b4-45b4-8977-256b905c9e41.jpg" />
+      <enclosure url="https://feeds.fountain.fm/40huHEEF6JMPGYctMuUI/items/wYsbhpx2GJ3erpKaAJix/files/AUDIO---DEFAULT---sXmBwdkkFZVgTlPbmr3N.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>
